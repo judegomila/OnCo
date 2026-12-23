@@ -6,8 +6,16 @@ All notable changes to OnCo are recorded here. The format follows [Keep a Change
 
 Regenerated from the commit log each time the site ships (`scripts/changelog-sync.ts`); the version sections below are written by hand when a release is cut.
 
+### 23 December 2026
+- Hologen: the London medical AI startup, from its own website
+- chore: refresh preprint tracker from Europe PMC (#605)
+- chore: refresh universe lists (NCI drugs and types, NCI centres, OECI, NHS alliances, NLM journals, OpenAlex, KEGG, ChEMBL, ClinicalTrials.gov, FDA OCE) (#587)
+- chore: check regional approvals against the EMA register (#586)
+- chore: refresh FDA approvals feed (OCE notifications, openFDA drugsfda) (#604)
+- chore: draft change proposals that need review (#603)
+- chore: EU regional rows read from the EMA register pages (#602)
+
 ### 22 December 2026
-- Rare disease pages: 664 more from the open model, each treatment list read, 21 held back
 - Rare disease pages: 172 more from the open model, each treatment list read, 5 held back
 - Rare batch: wait for a missing model instead of failing diseases, and a pause file
 - chore: list new AI models for the record-writing run (#599)

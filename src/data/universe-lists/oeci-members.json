@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-23",
  "source": {
   "label": "OECI: Member Profiles",
   "url": "https://www.oeci.eu/MemberList.aspx"
@@ -109,6 +109,7 @@
    "membership": "Full Member",
    "leaders": [
     "Frank Vermassen",
+    "Peter De Paepe",
     "Veerle Duprez",
     "Gwen Sys",
     "Karen Geboes"
@@ -165,6 +166,7 @@
    "website": "https://bjcn.bg/",
    "membership": "Associate Member",
    "leaders": [
+    "Asya Konsoulova",
     "Dimitar Kalev",
     "Margarita Guenova",
     "Valeria Kaleva"
@@ -644,8 +646,8 @@
    "leaders": [
     "Nicolas Penel",
     "Céline Etchetto",
-    "Frederique Boyer",
-    "Pierre Soubeyran"
+    "Pierre Soubeyran",
+    "Frederique Boyer"
    ]
   },
   {
@@ -806,10 +808,16 @@
    "membership": "Full Member",
    "leaders": [
     "Laurent Zelek",
+    "Nathalie Ganne",
     "Arnaud Giraudet",
     "Anne Kleiss",
     "Arnaud Février",
-    "Nathalie Ganne"
+    "Benedicte Isabey",
+    "Axel Julien",
+    "Nathan Judais",
+    "Emmanuel Martinod",
+    "Corinne Fremond",
+    "Alexandra Andro-Melin"
    ]
   },
   {
@@ -1267,7 +1275,6 @@
    "membership": "Full Member",
    "leaders": [
     "Patrizia Simionato",
-    "Antonio Rosato",
     "Vinicio Danzi"
    ]
   },
@@ -1305,7 +1312,9 @@
    "leaders": [
     "Alessandro Delle Donne",
     "Raffaella Massafra",
-    "Michele Guida"
+    "Carmelinda Angrisani",
+    "Michele Guida",
+    "Vito Campanile"
    ]
   },
   {
@@ -1385,8 +1394,8 @@
    "membership": "Associate Member",
    "leaders": [
     "Livio De Angelis",
-    "Maria Concetta Fargnoli",
     "Laura Figorilli",
+    "Maria Concetta Fargnoli",
     "Costanza Cavuto"
    ]
   },
@@ -1459,8 +1468,7 @@
    "website": "https://stradini.lv/lv",
    "membership": "Full Member",
    "leaders": [
-    "Lauris Vidzis",
-    "Aija Gerina-Berzina"
+    "Aija Gerina"
    ]
   },
   {
@@ -1489,10 +1497,10 @@
   },
   {
    "id": "158",
-   "name": "Vilnius University Hospital Santaros Klinikos",
+   "name": "Vilnius University Hospital Santaros Klinikos – National Cancer Centre",
    "altName": "Vilniaus universiteto ligoninė Santaros klinikos",
    "country": "Lithuania",
-   "website": "https://www.santa.lt",
+   "website": "https://nvc.lt/",
    "membership": "Full Member",
    "leaders": [
     "Tomas Jovaiša",
@@ -2117,9 +2125,8 @@
    "website": "http://www.skane.se",
    "membership": "Full Member",
    "leaders": [
-    "Pamela Buchwald",
-    "Josefin Holm",
-    "Bjorn Lovgren-Ekmehag",
+    "Mef Nilbert",
+    "Karin Svedberg",
     "Oskar Hammar"
    ]
   },
@@ -2185,7 +2192,7 @@
    "id": "16b",
    "name": "Stockholm Gotland Comprehensive Cancer Network – SGCCN",
    "country": "Sweden",
-   "website": "https://cancercentrum.se/omrcc/kontaktochorganisation/rccstockholmgotland.1334.html",
+   "website": "https://cancercentrum.se/omrcc/kontaktochorganisation/rccstockholmgotland/stockholmgotlandcomprehensivecancernetworksgccn.13638.html",
    "membership": "Linked Institution",
    "leaders": []
   },

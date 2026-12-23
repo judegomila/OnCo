@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-23",
  "source": {
   "label": "European Medicines Agency: medicines report (centrally authorised human medicines)",
   "url": "https://www.ema.europa.eu/en/medicines/download-medicine-data"
  },
  "method": "EMA's daily 'Medicines output: medicines report' spreadsheet (https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx): human medicines whose status is authorised, that are neither generics nor biosimilars, and whose ATC code is L01 or L02 (antineoplastic or endocrine therapy) or whose therapeutic area (MeSH) names a neoplasm, carcinoma, leukaemia, lymphoma, myeloma, melanoma, sarcoma, glioma, blastoma, myelodysplasia, tumour or cancer. One item per medicine (brand); several brands can share one active substance. Reproduced with acknowledgement of the European Medicines Agency, as its legal notice requires.",
- "total": 269,
- "substances": 250,
+ "total": 270,
+ "substances": 251,
  "licence": "EMA legal notice: reproduction authorised with the source acknowledged",
  "items": [
   {
@@ -242,7 +242,7 @@
   {
    "name": "Ayvakyt",
    "inn": "avapritinib",
-   "holder": "Blueprint Medicines (Netherlands) B.V.",
+   "holder": "Sanofi-Aventis Ireland Limited",
    "authorised": "2020-09-24",
    "conditional": true,
    "orphan": true,
@@ -816,6 +816,17 @@
    "atc": "L01FA03",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gazyvaro",
    "indication": "Chronic lymphocytic leukaemia (CLL)&nbsp;Gazyvaro in combination with chlorambucil is indicated for the treatment of adult patients with previously untreated chronic lymphocytic leukaemia (CLL) and with comorbidities making them unsuitable for full-dose fludarabine based therapy."
+  },
+  {
+   "name": "Gevalka",
+   "inn": "ensartinib",
+   "holder": "SFL Pharmaceuticals Deutschland GmbH",
+   "authorised": "2026-11-16",
+   "conditional": false,
+   "orphan": false,
+   "atc": "L01ED06",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka",
+   "indication": "Gevalka is indicated as monotherapy: for the treatment of adult patients with anaplastic lymphoma kinase (ALK) positive advanced non small cell lung cancer (NSCLC) previously not treated with an ALK inhibitor; for the treatment of adult patients with ALK positive advanced NSCLC p"
   },
   {
    "name": "Giotrif",
@@ -1668,7 +1679,7 @@
    "holder": "Les Laboratoires Servier",
    "authorised": "2016-10-14",
    "conditional": false,
-   "orphan": true,
+   "orphan": false,
    "atc": "L01CE02",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/onivyde-pegylated-liposomal",
    "indication": "ONIVYDE pegylated liposomal is indicated:- in combination with oxaliplatin, 5 fluorouracil (5 FU) and leucovorin (LV) for the first-line treatment of adult patients with metastatic adenocarcinoma of the pancreas,- in combination with 5-FU and LV for the treatment of metastatic ad"
@@ -2072,7 +2083,7 @@
    "holder": "Novartis Europharm Limited",
    "authorised": "2016-12-08",
    "conditional": false,
-   "orphan": true,
+   "orphan": false,
    "atc": "V09IX",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/somakit-toc",
    "indication": "This medicinal product is for diagnostic use only. After radiolabelling with gallium (68Ga) chloride solution, the solution of gallium (68Ga) edotreotide obtained is indicated for Positron Emission Tomography (PET) imaging of somatostatin receptor overexpression in adult patients"
@@ -2185,7 +2196,7 @@
    "orphan": false,
    "atc": "L01XK04",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/talzenna",
-   "indication": "Treatment with Talzenna should be initiated and supervised by a physician experienced in the use of anticancer medicinal products. Patient selection Breast cancer: Patients should be selected for the treatment of breast cancer with Talzenna based on the presence of deleterious or"
+   "indication": "Breast cancer Talzenna is indicated as monotherapy for the treatment of adult patients with germline BRCA1/2‑mutations, who have HER2-negative locally advanced or metastatic breast cancer. Patients should have been previously treated with an anthracycline and/or a taxane in the ("
   },
   {
    "name": "Tarceva",
@@ -2469,7 +2480,7 @@
    "orphan": false,
    "atc": "L01EH03",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tukysa",
-   "indication": "Tukysa is indicated in combination with trastuzumab and capecitabine for the treatment of adult patients with HER2?positive locally advanced or metastatic breast cancer who have received at least 2 prior anti-HER2 treatment regimens."
+   "indication": "HER2-positive breast cancer&nbsp; Tukysa is indicated in combination with trastuzumab and pertuzumab for the maintenance treatment of adult patients with unresectable or metastatic HER2-positive breast cancer following first-line chemotherapy.&nbsp;&nbsp; Tukysa is indicated in c"
   },
   {
    "name": "Tuznue",

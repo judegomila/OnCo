@@ -1,15 +1,15 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-23",
  "source": {
   "label": "FDA Oncology Center of Excellence: approval notifications",
   "url": "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications"
  },
  "method": "Sponsor named in brackets in each FDA OCE oncology approval notification on the current page, grouped after removing corporate suffixes. Covers the notifications the page still lists (see window), so it is a floor for 'companies with a recent FDA oncology approval'.",
- "total": 81,
- "notifications": 212,
+ "total": 82,
+ "notifications": 215,
  "window": {
   "from": "2023-01-19",
-  "to": "2026-12-03"
+  "to": "2026-12-21"
  },
  "items": [
   {
@@ -20,9 +20,9 @@
   },
   {
    "name": "Janssen Biotech, Inc.",
-   "approvals": 14,
+   "approvals": 16,
    "first": "2023-08-09",
-   "last": "2026-11-05"
+   "last": "2026-12-10"
   },
   {
    "name": "Genentech, Inc.",
@@ -377,6 +377,12 @@
    "approvals": 1,
    "first": "2025-12-04",
    "last": "2025-12-04"
+  },
+  {
+   "name": "Kite Pharma, Inc.",
+   "approvals": 1,
+   "first": "2026-12-21",
+   "last": "2026-12-21"
   },
   {
    "name": "Kura Oncology, Inc.",

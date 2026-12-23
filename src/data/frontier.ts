@@ -522,7 +522,7 @@ const frontierRadical: EntityInput[] = [
     principle: "A model predicts each participant's counterfactual outcome under control therapy; the prediction is used as a covariate or replaces part of the control arm.",
     strengths: ["Fewer patients randomised to the inferior arm", "Faster, cheaper trials in rare subgroups", "Uses data already collected"],
     limitations: ["Bias when standard of care changes between eras", "Regulatory acceptance is case by case", "Model failure is invisible without a real control arm"],
-    technologies: ["ai-trial-matching", "pathology-foundation-model"], terms: ["real-world-evidence", "basket-umbrella-platform"], companies: ["tempus", "owkin", "foundation-medicine", "concr"],
+    technologies: ["ai-trial-matching", "pathology-foundation-model"], terms: ["real-world-evidence", "basket-umbrella-platform"], companies: ["tempus", "owkin", "foundation-medicine", "concr", "hologen"],
     tags: ["frontier", "promising"],
     links: [{ label: "FDA guidance: externally controlled trials", url: "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-design-and-conduct-externally-controlled-trials-drug-and-biological-products" }],
   },

@@ -393,6 +393,7 @@ import { companiesInvictus, drugsInvictus } from "./companies-invictus";
 import { portfolioMonitorDrugs, portfolioMonitorTrials } from "./products-portfolio-monitors";
 import { companiesNew2026DxAi } from "./companies-new-2026-dx-ai";
 import { companies202612, papers202612, tests202612 } from "./companies-2026-12";
+import { companiesHologen } from "./companies-2026-12-hologen";
 import { companiesNew2026Sponsors } from "./companies-new-2026-sponsors";
 import { monitorsEdgarA } from "./companies-monitors-2026-11-edgar-a";
 import { monitorsEdgarB } from "./companies-monitors-2026-11-edgar-b";
@@ -708,7 +709,7 @@ const RAW_INPUTS: EntityInput[] = [
   ...companiesMakersWave4,
   ...companiesNew2026Antibodies, ...companiesNew2026Radiopharma, ...companiesNew2026CellGene, ...companiesNew2026SmallMolecule, ...companiesNew2026DxAi, ...companiesNew2026Sponsors, ...companiesPortfolioMonitors, ...companiesInvictus,
   ...clovesTerms, ...clovesTrials, ...clovesPapers, ...tscOrganTerms, ...tscOrganPapers, ...tscCoreTerms, ...tscPapers, ...tscCareEntities, ...generatedTerms, rareHub,
-  ...companies202612, ...tests202612, ...papers202612,
+  ...companies202612, ...tests202612, ...papers202612, ...companiesHologen,
   ...hereditarySyndromesGaps2026, ...hereditaryTestCompaniesGaps2026, ...hereditaryTestsGaps2026,
   ...monitorsEdgarA, ...monitorsEdgarB, ...monitorsOrphans, ...monitorsSbirA, ...monitorsSbirB, ...monitorsSbirC, ...monitorsSbirD,
   ...prometheusGapTechnologies, ...prometheusGapDrugs, ...institutionsPrometheusGaps, ...collectionsPrometheusGaps, ...termsPrometheusGaps, ...companiesPrometheusGapsA, ...companiesPrometheusGapsB,

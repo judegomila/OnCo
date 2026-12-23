@@ -1,0 +1,1 @@
+{"id":"cyclizine","kind":"drug","name":"Cyclizine","query":"(TITLE:\"Cyclizine\" OR ABSTRACT:\"Cyclizine\" OR TITLE:\"Valoid\" OR ABSTRACT:\"Valoid\") AND (cancer OR tumor OR tumour OR oncology OR carcinoma OR lymphoma OR leukemia OR leukaemia OR myeloma OR sarcoma OR melanoma OR glioma)","fetched":"2026-12-23","windowDays":90,"count":0,"preprints":[],"nowPublished":[]}

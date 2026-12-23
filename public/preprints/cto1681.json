@@ -1,0 +1,1 @@
+{"id":"cto1681","kind":"drug","name":"CTO1681","query":"(TITLE:\"CTO1681\" OR ABSTRACT:\"CTO1681\" OR TITLE:\"GP1681\" OR ABSTRACT:\"GP1681\") AND (cancer OR tumor OR tumour OR oncology OR carcinoma OR lymphoma OR leukemia OR leukaemia OR myeloma OR sarcoma OR melanoma OR glioma)","fetched":"2026-12-23","windowDays":90,"count":0,"preprints":[],"nowPublished":[]}

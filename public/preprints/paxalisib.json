@@ -1,0 +1,1 @@
+{"id":"paxalisib","kind":"drug","name":"Paxalisib","query":"(TITLE:\"Paxalisib\" OR ABSTRACT:\"Paxalisib\" OR TITLE:\"GDC-0084\" OR ABSTRACT:\"GDC-0084\") AND (cancer OR tumor OR tumour OR oncology OR carcinoma OR lymphoma OR leukemia OR leukaemia OR myeloma OR sarcoma OR melanoma OR glioma)","fetched":"2026-12-23","windowDays":90,"count":0,"preprints":[],"nowPublished":[]}

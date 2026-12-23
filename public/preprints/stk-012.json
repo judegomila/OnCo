@@ -1,0 +1,1 @@
+{"id":"stk-012","kind":"drug","name":"STK-012","query":"(TITLE:\"STK-012\" OR ABSTRACT:\"STK-012\") AND (cancer OR tumor OR tumour OR oncology OR carcinoma OR lymphoma OR leukemia OR leukaemia OR myeloma OR sarcoma OR melanoma OR glioma)","fetched":"2026-12-23","windowDays":90,"count":0,"preprints":[],"nowPublished":[]}

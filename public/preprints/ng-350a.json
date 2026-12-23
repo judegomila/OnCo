@@ -1,0 +1,1 @@
+{"id":"ng-350a","kind":"drug","name":"NG-350A","query":"(TITLE:\"NG-350A\" OR ABSTRACT:\"NG-350A\" OR TITLE:\"NG350A\" OR ABSTRACT:\"NG350A\") AND (cancer OR tumor OR tumour OR oncology OR carcinoma OR lymphoma OR leukemia OR leukaemia OR myeloma OR sarcoma OR melanoma OR glioma)","fetched":"2026-12-23","windowDays":90,"count":0,"preprints":[],"nowPublished":[]}

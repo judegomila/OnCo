@@ -1,0 +1,1 @@
+{"id":"tb-bs1","kind":"drug","name":"TB-Bs1","query":"(TITLE:\"TB-Bs1\" OR ABSTRACT:\"TB-Bs1\") AND (cancer OR tumor OR tumour OR oncology OR carcinoma OR lymphoma OR leukemia OR leukaemia OR myeloma OR sarcoma OR melanoma OR glioma)","fetched":"2026-12-23","windowDays":90,"count":0,"preprints":[],"nowPublished":[]}

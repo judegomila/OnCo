@@ -1,0 +1,1 @@
+{"id":"bbi-825","kind":"drug","name":"BBI-825","query":"(TITLE:\"BBI-825\" OR ABSTRACT:\"BBI-825\") AND (cancer OR tumor OR tumour OR oncology OR carcinoma OR lymphoma OR leukemia OR leukaemia OR myeloma OR sarcoma OR melanoma OR glioma)","fetched":"2026-12-23","windowDays":90,"count":0,"preprints":[],"nowPublished":[]}

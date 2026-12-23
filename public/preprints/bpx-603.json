@@ -1,0 +1,1 @@
+{"id":"bpx-603","kind":"drug","name":"BPX-603","query":"(TITLE:\"BPX-603\" OR ABSTRACT:\"BPX-603\") AND (cancer OR tumor OR tumour OR oncology OR carcinoma OR lymphoma OR leukemia OR leukaemia OR myeloma OR sarcoma OR melanoma OR glioma)","fetched":"2026-12-23","windowDays":90,"count":0,"preprints":[],"nowPublished":[]}

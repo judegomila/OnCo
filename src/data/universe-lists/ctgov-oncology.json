@@ -1,16 +1,16 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-23",
  "source": {
   "label": "ClinicalTrials.gov: interventional studies, condition 'cancer'",
   "url": "https://clinicaltrials.gov/search?cond=cancer&aggFilters=studyType:int"
  },
  "method": "ClinicalTrials.gov API v2 with query.cond=cancer and countTotal=true: interventional studies; of those, phase 3; of those, recruiting. Sponsors: distinct lead sponsor names (class INDUSTRY) across all phase 3 interventional cancer studies, so subsidiaries and name variants count separately.",
- "total": 98666,
- "phase3": 11135,
- "recruiting": 14391,
+ "total": 98926,
+ "phase3": 11164,
+ "recruiting": 14447,
  "industryPhase3": {
-  "studies": 4310,
-  "sponsors": 946
+  "studies": 4327,
+  "sponsors": 948
  },
  "items": [
   {
@@ -39,7 +39,7 @@
   },
   {
    "name": "GlaxoSmithKline",
-   "studies": 104
+   "studies": 107
   },
   {
    "name": "Amgen",
@@ -158,6 +158,10 @@
    "studies": 16
   },
   {
+   "name": "BeOne Medicines",
+   "studies": 16
+  },
+  {
    "name": "Biocad",
    "studies": 16
   },
@@ -174,20 +178,16 @@
    "studies": 15
   },
   {
+   "name": "CSPC Megalith Biopharmaceutical Co.,Ltd.",
+   "studies": 15
+  },
+  {
    "name": "Endo USA Inc., a Keenova Therapeutics Company",
    "studies": 15
   },
   {
    "name": "Jazz Pharmaceuticals",
    "studies": 15
-  },
-  {
-   "name": "BeOne Medicines",
-   "studies": 14
-  },
-  {
-   "name": "CSPC Megalith Biopharmaceutical Co.,Ltd.",
-   "studies": 14
   },
   {
    "name": "Exelixis",
@@ -250,6 +250,10 @@
    "studies": 11
   },
   {
+   "name": "Hansoh BioMedical R&D Company",
+   "studies": 11
+  },
+  {
    "name": "LEO Pharma",
    "studies": 11
   },
@@ -286,6 +290,10 @@
    "studies": 9
   },
   {
+   "name": "Jiangsu Simcere Pharmaceutical Co., Ltd.",
+   "studies": 9
+  },
+  {
    "name": "Pharmacyclics LLC.",
    "studies": 9
   },
@@ -298,15 +306,7 @@
    "studies": 9
   },
   {
-   "name": "Hansoh BioMedical R&D Company",
-   "studies": 8
-  },
-  {
    "name": "Helsinn Healthcare SA",
-   "studies": 8
-  },
-  {
-   "name": "Jiangsu Simcere Pharmaceutical Co., Ltd.",
    "studies": 8
   },
   {
@@ -466,6 +466,10 @@
    "studies": 6
   },
   {
+   "name": "Summit Therapeutics",
+   "studies": 6
+  },
+  {
    "name": "Swedish Orphan Biovitrum",
    "studies": 6
   },
@@ -555,10 +559,6 @@
   },
   {
    "name": "SecuraBio",
-   "studies": 5
-  },
-  {
-   "name": "Summit Therapeutics",
    "studies": 5
   },
   {
@@ -666,6 +666,10 @@
    "studies": 4
   },
   {
+   "name": "Lepu Biopharma Co., Ltd.",
+   "studies": 4
+  },
+  {
    "name": "mAbxience Research S.L.",
    "studies": 4
   },
@@ -767,6 +771,10 @@
   },
   {
    "name": "Beijing Health Guard Biotechnology, Inc",
+   "studies": 3
+  },
+  {
+   "name": "Beijing Mabworks Biotech Co., Ltd.",
    "studies": 3
   },
   {
@@ -902,10 +910,6 @@
    "studies": 3
   },
   {
-   "name": "Lepu Biopharma Co., Ltd.",
-   "studies": 3
-  },
-  {
    "name": "MacroGenics",
    "studies": 3
   },
@@ -979,6 +983,10 @@
   },
   {
    "name": "Shandong Lanjin Pharmaceuticals Co.,Ltd",
+   "studies": 3
+  },
+  {
+   "name": "Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd.",
    "studies": 3
   },
   {
@@ -1123,10 +1131,6 @@
   },
   {
    "name": "Bausch Health Americas, Inc.",
-   "studies": 2
-  },
-  {
-   "name": "Beijing Mabworks Biotech Co., Ltd.",
    "studies": 2
   },
   {
@@ -1430,6 +1434,10 @@
    "studies": 2
   },
   {
+   "name": "Multitude Therapeutics Inc.",
+   "studies": 2
+  },
+  {
    "name": "Mylan Inc.",
    "studies": 2
   },
@@ -1579,10 +1587,6 @@
   },
   {
    "name": "Sesen Bio, Inc.",
-   "studies": 2
-  },
-  {
-   "name": "Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd.",
    "studies": 2
   },
   {
@@ -2058,6 +2062,10 @@
    "studies": 1
   },
   {
+   "name": "Blueprint Medicines, a Sanofi Company",
+   "studies": 1
+  },
+  {
    "name": "Bradmer Pharmaceuticals Inc.",
    "studies": 1
   },
@@ -2275,6 +2283,10 @@
   },
   {
    "name": "EDAP TMS S.A.",
+   "studies": 1
+  },
+  {
+   "name": "Eddingpharm (Zhuhai) Co., Ltd.",
    "studies": 1
   },
   {
@@ -2987,10 +2999,6 @@
   },
   {
    "name": "Morphotek",
-   "studies": 1
-  },
-  {
-   "name": "Multitude Therapeutics Inc.",
    "studies": 1
   },
   {

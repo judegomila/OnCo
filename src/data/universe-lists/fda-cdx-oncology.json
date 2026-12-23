@@ -1,15 +1,41 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-23",
  "source": {
   "label": "FDA: List of Cleared or Approved Companion Diagnostic Devices (In Vitro and Imaging Tools)",
   "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-fda-authorized-companion-diagnostic-devices-in-vitro-and-imaging-tools"
  },
  "method": "Every row of the FDA list whose indication or drug names a cancer (the list also holds a few non-cancer rows, which are excluded). One item per row: a device, an indication and sample type, the drug or drugs it selects for, and the PMA, 510(k) or De Novo number with its date. The tables at the foot of the page that claim a class of drugs rather than one are kept and marked group 'class'. Public domain (US government work).",
- "total": 236,
- "rowsAll": 244,
+ "total": 238,
+ "rowsAll": 246,
  "devices": 69,
  "licence": "Public domain (US government work)",
  "items": [
+  {
+   "device": "Oncomine Dx Express Test",
+   "maker": "Life Technologies Corporation",
+   "indication": "Non-Small Cell Lung Cancer (NSCLC) - Plasma",
+   "drugs": [
+    "sevabertinib"
+   ],
+   "drugText": "HYRNUO (sevabertinib) NDA 219972",
+   "biomarker": "ERBB2 (HER2): ERBB2/HER2 activating mutations (SNVs in exons 18-21 within the tyrosine kinase domain and exon 20 insertions)",
+   "pma": "P260014 (12/02/2026)",
+   "date": "2026-12-02",
+   "group": "drug"
+  },
+  {
+   "device": "FoundationOne Liquid CDx",
+   "maker": "Foundation Medicine, Inc.",
+   "indication": "Breast Cancer - Plasma",
+   "drugs": [
+    "giredestrant"
+   ],
+   "drugText": "WILSERDLY (giredestrant) NDA 220791 in combination with everolimus",
+   "biomarker": "ESR1: ESR1 missense mutations occurring within amino acids 310-547",
+   "pma": "P190032/S031 (11/16/2026)",
+   "date": "2026-11-16",
+   "group": "drug"
+  },
   {
    "device": "OncoMate MSI Dx Analysis System",
    "maker": "Promega Corporation",

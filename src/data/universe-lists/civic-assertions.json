@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-23",
  "source": {
   "label": "CIViC: accepted assertions",
   "url": "https://civicdb.org/assertions/home"
  },
  "method": "CIViC GraphQL API (https://civicdb.org/api/graphql): every assertion with status accepted, the curated summary claims (predictive, diagnostic, prognostic, oncogenic, predisposing) built from several evidence items, with AMP/ASCO/CAP tier where given. One item per assertion: molecular profile, genes, disease and therapies. CC0 1.0.",
- "total": 197,
+ "total": 235,
  "licence": "CC0 1.0",
  "items": [
   {
@@ -2355,6 +2355,19 @@
    "therapies": []
   },
   {
+   "id": 239,
+   "name": "AID239",
+   "url": "https://civicdb.org/assertions/239/summary",
+   "type": "ONCOGENIC",
+   "significance": "LIKELY_ONCOGENIC",
+   "profile": "EGFR T790M",
+   "genes": [
+    "EGFR"
+   ],
+   "disease": "Lung Non-small Cell Carcinoma",
+   "therapies": []
+  },
+  {
    "id": 240,
    "name": "AID240",
    "url": "https://civicdb.org/assertions/240/summary",
@@ -2493,6 +2506,19 @@
    ]
   },
   {
+   "id": 274,
+   "name": "AID274",
+   "url": "https://civicdb.org/assertions/274/summary",
+   "type": "ONCOGENIC",
+   "significance": "ONCOGENIC",
+   "profile": "EGFR L858R",
+   "genes": [
+    "EGFR"
+   ],
+   "disease": "Lung Non-small Cell Carcinoma",
+   "therapies": []
+  },
+  {
    "id": 277,
    "name": "AID277",
    "url": "https://civicdb.org/assertions/277/summary",
@@ -2542,6 +2568,34 @@
     "BRAF"
    ],
    "disease": "Melanoma",
+   "therapies": []
+  },
+  {
+   "id": 282,
+   "name": "AID282",
+   "url": "https://civicdb.org/assertions/282/summary",
+   "type": "ONCOGENIC",
+   "significance": "LIKELY_ONCOGENIC",
+   "profile": "LRRC71::NTRK1 Fusion",
+   "genes": [
+    "LRRC71",
+    "NTRK1"
+   ],
+   "disease": "Lung Squamous Cell Carcinoma",
+   "therapies": []
+  },
+  {
+   "id": 284,
+   "name": "AID284",
+   "url": "https://civicdb.org/assertions/284/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "CCDC171::NTRK1 Fusion",
+   "genes": [
+    "CCDC171",
+    "NTRK1"
+   ],
+   "disease": "Undifferentiated Pleomorphic Sarcoma",
    "therapies": []
   },
   {
@@ -2855,6 +2909,452 @@
     "H3-3B"
    ],
    "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 361,
+   "name": "AID361",
+   "url": "https://civicdb.org/assertions/361/summary",
+   "type": "ONCOGENIC",
+   "significance": "LIKELY_BENIGN",
+   "profile": "H3C10 D82D",
+   "genes": [
+    "H3C10"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 362,
+   "name": "AID362",
+   "url": "https://civicdb.org/assertions/362/summary",
+   "type": "ONCOGENIC",
+   "significance": "LIKELY_BENIGN",
+   "profile": "H3C2 n109n",
+   "genes": [
+    "H3C2"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 363,
+   "name": "AID363",
+   "url": "https://civicdb.org/assertions/363/summary",
+   "type": "ONCOGENIC",
+   "significance": "LIKELY_BENIGN",
+   "profile": "H3-3B Q109G",
+   "genes": [
+    "H3-3B"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 364,
+   "name": "AID364",
+   "url": "https://civicdb.org/assertions/364/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C2 N109H",
+   "genes": [
+    "H3C2"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 365,
+   "name": "AID365",
+   "url": "https://civicdb.org/assertions/365/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C3 V36A",
+   "genes": [
+    "H3C3"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 366,
+   "name": "AID366",
+   "url": "https://civicdb.org/assertions/366/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C2 E51D",
+   "genes": [
+    "H3C2"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 367,
+   "name": "AID367",
+   "url": "https://civicdb.org/assertions/367/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3-3B V118Afs*21",
+   "genes": [
+    "H3-3B"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 368,
+   "name": "AID368",
+   "url": "https://civicdb.org/assertions/368/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3-3B T81I",
+   "genes": [
+    "H3-3B"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 369,
+   "name": "AID369",
+   "url": "https://civicdb.org/assertions/369/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C3 T4R",
+   "genes": [
+    "H3C3"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 370,
+   "name": "AID370",
+   "url": "https://civicdb.org/assertions/370/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C2 Q86*",
+   "genes": [
+    "H3C2"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 371,
+   "name": "AID371",
+   "url": "https://civicdb.org/assertions/371/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3-3B G103S",
+   "genes": [
+    "H3-3B"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 372,
+   "name": "AID372",
+   "url": "https://civicdb.org/assertions/372/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C3 K15N",
+   "genes": [
+    "H3C3"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 373,
+   "name": "AID373",
+   "url": "https://civicdb.org/assertions/373/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3-3A R43K",
+   "genes": [
+    "H3-3A"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 374,
+   "name": "AID374",
+   "url": "https://civicdb.org/assertions/374/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C3 A22P",
+   "genes": [
+    "H3C3"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 375,
+   "name": "AID375",
+   "url": "https://civicdb.org/assertions/375/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C2 D124H",
+   "genes": [
+    "H3C2"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 376,
+   "name": "AID376",
+   "url": "https://civicdb.org/assertions/376/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3-3A R54C",
+   "genes": [
+    "H3-3A"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 377,
+   "name": "AID377",
+   "url": "https://civicdb.org/assertions/377/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C3 R132S",
+   "genes": [
+    "H3C3"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 378,
+   "name": "AID378",
+   "url": "https://civicdb.org/assertions/378/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C13 F105L",
+   "genes": [
+    "H3C13"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 379,
+   "name": "AID379",
+   "url": "https://civicdb.org/assertions/379/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3-3B C139S",
+   "genes": [
+    "H3-3B"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 380,
+   "name": "AID380",
+   "url": "https://civicdb.org/assertions/380/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C1 S87G",
+   "genes": [
+    "H3C1"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 381,
+   "name": "AID381",
+   "url": "https://civicdb.org/assertions/381/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C8 A128G",
+   "genes": [
+    "H3C8"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 382,
+   "name": "AID382",
+   "url": "https://civicdb.org/assertions/382/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3-3B G106D",
+   "genes": [
+    "H3-3B"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 383,
+   "name": "AID383",
+   "url": "https://civicdb.org/assertions/383/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C3 A25T",
+   "genes": [
+    "H3C3"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 384,
+   "name": "AID384",
+   "url": "https://civicdb.org/assertions/384/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C3 P67S",
+   "genes": [
+    "H3C3"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 385,
+   "name": "AID385",
+   "url": "https://civicdb.org/assertions/385/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C2 M91I",
+   "genes": [
+    "H3C2"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 386,
+   "name": "AID386",
+   "url": "https://civicdb.org/assertions/386/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C3 P39S",
+   "genes": [
+    "H3C3"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 387,
+   "name": "AID387",
+   "url": "https://civicdb.org/assertions/387/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3-3B A128S",
+   "genes": [
+    "H3-3B"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 388,
+   "name": "AID388",
+   "url": "https://civicdb.org/assertions/388/summary",
+   "type": "ONCOGENIC",
+   "significance": "UNCERTAIN_SIGNIFICANCE",
+   "profile": "H3C3 R3C",
+   "genes": [
+    "H3C3"
+   ],
+   "disease": "Glioma",
+   "therapies": []
+  },
+  {
+   "id": 389,
+   "name": "AID389",
+   "url": "https://civicdb.org/assertions/389/summary",
+   "type": "DIAGNOSTIC",
+   "significance": "POSITIVE",
+   "ampLevel": "TIER_I_LEVEL_A",
+   "profile": "H3-3A G35R",
+   "genes": [
+    "H3-3A"
+   ],
+   "disease": "DIffuse Hemispheric Glioma, H3 G34-mutant",
+   "therapies": []
+  },
+  {
+   "id": 390,
+   "name": "AID390",
+   "url": "https://civicdb.org/assertions/390/summary",
+   "type": "DIAGNOSTIC",
+   "significance": "POSITIVE",
+   "ampLevel": "TIER_I_LEVEL_A",
+   "profile": "H3-3A G35V",
+   "genes": [
+    "H3-3A"
+   ],
+   "disease": "DIffuse Hemispheric Glioma, H3 G34-mutant",
+   "therapies": []
+  },
+  {
+   "id": 391,
+   "name": "AID391",
+   "url": "https://civicdb.org/assertions/391/summary",
+   "type": "PROGNOSTIC",
+   "significance": "POOR_OUTCOME",
+   "ampLevel": "NA",
+   "profile": "H3-3A G35R",
+   "genes": [
+    "H3-3A"
+   ],
+   "disease": "DIffuse Hemispheric Glioma, H3 G34-mutant",
+   "therapies": []
+  },
+  {
+   "id": 392,
+   "name": "AID392",
+   "url": "https://civicdb.org/assertions/392/summary",
+   "type": "PROGNOSTIC",
+   "significance": "POOR_OUTCOME",
+   "ampLevel": "NA",
+   "profile": "H3-3A G35V",
+   "genes": [
+    "H3-3A"
+   ],
+   "disease": "DIffuse Hemispheric Glioma, H3 G34-mutant",
+   "therapies": []
+  },
+  {
+   "id": 393,
+   "name": "AID393",
+   "url": "https://civicdb.org/assertions/393/summary",
+   "type": "ONCOGENIC",
+   "significance": "ONCOGENIC",
+   "profile": "H3-3A G35R",
+   "genes": [
+    "H3-3A"
+   ],
+   "disease": "DIffuse Hemispheric Glioma, H3 G34-mutant",
+   "therapies": []
+  },
+  {
+   "id": 394,
+   "name": "AID394",
+   "url": "https://civicdb.org/assertions/394/summary",
+   "type": "ONCOGENIC",
+   "significance": "ONCOGENIC",
+   "profile": "H3-3A G35V",
+   "genes": [
+    "H3-3A"
+   ],
+   "disease": "DIffuse Hemispheric Glioma, H3 G34-mutant",
    "therapies": []
   }
  ]

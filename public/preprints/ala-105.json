@@ -1,0 +1,1 @@
+{"id":"ala-105","kind":"drug","name":"ALA-105","query":"(TITLE:\"ALA-105\" OR ABSTRACT:\"ALA-105\" OR TITLE:\"CLDN18.2-iNKT\" OR ABSTRACT:\"CLDN18.2-iNKT\") AND (cancer OR tumor OR tumour OR oncology OR carcinoma OR lymphoma OR leukemia OR leukaemia OR myeloma OR sarcoma OR melanoma OR glioma)","fetched":"2026-12-23","windowDays":90,"count":0,"preprints":[],"nowPublished":[]}

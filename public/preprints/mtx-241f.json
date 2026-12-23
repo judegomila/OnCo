@@ -1,0 +1,1 @@
+{"id":"mtx-241f","kind":"drug","name":"MTX-241F","query":"(TITLE:\"MTX-241F\" OR ABSTRACT:\"MTX-241F\" OR TITLE:\"MTX-241\" OR ABSTRACT:\"MTX-241\") AND (cancer OR tumor OR tumour OR oncology OR carcinoma OR lymphoma OR leukemia OR leukaemia OR myeloma OR sarcoma OR melanoma OR glioma)","fetched":"2026-12-23","windowDays":90,"count":0,"preprints":[],"nowPublished":[]}

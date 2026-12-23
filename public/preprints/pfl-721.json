@@ -1,0 +1,1 @@
+{"id":"pfl-721","kind":"drug","name":"PFL-721","query":"(TITLE:\"PFL-721\" OR ABSTRACT:\"PFL-721\" OR TITLE:\"STX-721\" OR ABSTRACT:\"STX-721\") AND (cancer OR tumor OR tumour OR oncology OR carcinoma OR lymphoma OR leukemia OR leukaemia OR myeloma OR sarcoma OR melanoma OR glioma)","fetched":"2026-12-23","windowDays":90,"count":0,"preprints":[],"nowPublished":[]}

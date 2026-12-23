@@ -1,0 +1,1 @@
+{"id":"tac-003","kind":"drug","name":"TAC-003","query":"(TITLE:\"TAC-003\" OR ABSTRACT:\"TAC-003\" OR TITLE:\"Nectin-4 TRAAC\" OR ABSTRACT:\"Nectin-4 TRAAC\") AND (cancer OR tumor OR tumour OR oncology OR carcinoma OR lymphoma OR leukemia OR leukaemia OR myeloma OR sarcoma OR melanoma OR glioma)","fetched":"2026-12-23","windowDays":90,"count":0,"preprints":[],"nowPublished":[]}

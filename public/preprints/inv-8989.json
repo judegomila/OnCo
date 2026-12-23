@@ -1,0 +1,1 @@
+{"id":"inv-8989","kind":"drug","name":"INV-8989","query":"(TITLE:\"INV-8989\" OR ABSTRACT:\"INV-8989\") AND (cancer OR tumor OR tumour OR oncology OR carcinoma OR lymphoma OR leukemia OR leukaemia OR myeloma OR sarcoma OR melanoma OR glioma)","fetched":"2026-12-23","windowDays":90,"count":0,"preprints":[],"nowPublished":[]}

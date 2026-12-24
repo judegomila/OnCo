@@ -1,3 +1,4 @@
+import { ANALYSIS_UNITS, ASSESSMENT_READERS, FollowUpSchema, PaperResultSchema, SPATIAL_COMPARTMENTS } from "./paper-result";
 import { z } from "zod";
 import { EVIDENCE_TIERS, KINDS, MACHINE_FAMILIES, PROTOCOL_ACTORS, PROTOCOL_DOMAINS, PROTOCOL_PLACES, STATUSES, TARGET_DISTRIBUTIONS, TARGET_ROLES, TARGET_SPECIFICITIES } from "./kinds";
 import { DATE_PRECISIONS, YEAR_EVENT_GROUPS } from "./year-groups";
@@ -23,6 +24,8 @@ export type { Kind, Status, RelField, TargetRole, EvidenceTier, TargetSpecificit
 
 const id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "ids are kebab-case");
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "YYYY-MM-DD");
+/** A paper's data cutoff, to the day or, as many publications print it, to the month. */
+const paperCutoff = z.string().regex(/^\d{4}-\d{2}(-\d{2})?$/, "YYYY-MM or YYYY-MM-DD");
 const url = z.string().url();
 
 export const ExternalLinkSchema = z.object({
@@ -40,6 +43,20 @@ export const TimelineEventSchema = z.object({
 });
 export type TimelineEvent = z.infer<typeof TimelineEventSchema>;
 
+/** An indexed article names this subject in its title or has it as a major MeSH topic. */
+export const SubjectArticleSchema = z.object({
+  title: z.string().min(1),
+  pmid: z.string().regex(/^\d+$/).optional(),
+  doi: z.string().optional(),
+  pmcid: z.string().regex(/^PMC\d+$/).optional(),
+  publicationTypes: z.array(z.string()),
+  /** PubMed MeSH descriptors for organisms and research models, as indexed. */
+  indexedStudyTerms: z.array(z.string()).optional(),
+  basis: z.enum(["title", "major-mesh"]),
+  term: z.string().min(1),
+}).refine(article => article.pmid || article.doi, "An article requires a PMID or DOI");
+export type SubjectArticle = z.infer<typeof SubjectArticleSchema>;
+
 const Base = z.object({
   id,
   kind: z.enum(KINDS),
@@ -53,6 +70,7 @@ const Base = z.object({
   asOf: isoDate,
   wikipedia: url.optional(),
   links: z.array(ExternalLinkSchema).default([]),
+  subjectArticles: z.array(SubjectArticleSchema).optional(),
   tags: z.array(z.string()).default([]),
   /** Free-form related entity ids (any kind). */
   related: z.array(id).default([]),
@@ -405,6 +423,110 @@ export const TrialAlternateParticipationSchema = z.object({
 });
 export type TrialAlternateParticipation = z.infer<typeof TrialAlternateParticipationSchema>;
 
+/** Primary or non-ClinicalTrials.gov registry identifier (ISRCTN, EudraCT, ChiCTR, national registry or linked NCT). */
+const StudyRegistrationSchema = z.strictObject({
+  registry: z.string().min(1),
+  id: z.string().min(1),
+  url: url.optional(),
+  relation: z.enum(["primary-study", "parent-trial", "preclinical-basis", "sister-trial"]).optional(),
+});
+
+/** How patients or samples were allocated, as the publication or registry states it. */
+const StudyAllocationSchema = z.strictObject({
+  /** "partly-randomized" when patients were randomized only while more than one cohort was open, as in KEYNOTE-173. */
+  method: z.enum(["randomized", "non-randomized", "partly-randomized"]),
+  /** "1:1", "2:1", "1:1:1". */
+  ratio: z.string().regex(/^\d+(:\d+)+$/).optional(),
+  masking: z.enum(["open-label", "single-blind", "double-blind", "triple-blind"]).optional(),
+  stratifiedBy: z.array(z.string().min(1)).min(1).optional(),
+  designType: z.enum(["parallel", "factorial", "crossover", "single-arm", "window-of-opportunity", "dose-escalation", "adaptive-platform", "cohort", "case-control", "case-report"]).optional(),
+  /** Factorial design axes, e.g. needle gauge by coaxial guidance. */
+  factors: z.array(z.strictObject({ name: z.string().min(1), levels: z.array(z.string().min(1)).min(2) })).min(1).optional(),
+  /** Unit of randomization or assignment when not individual patients (e.g. "biopsies", "lesions"). */
+  unitRandomized: z.string().min(1).optional(),
+  sites: z.number().int().positive().optional(),
+  country: z.string().min(1).optional(),
+  sampling: z.enum(["consecutive", "extreme-outcome", "convenience", "registry", "population-based"]).optional(),
+  retrospective: z.boolean().optional(),
+  biomarkerBlinded: z.boolean().optional(),
+  /** Enrolment calendar window as printed, e.g. "2013 to 2023". */
+  period: z.string().min(1).optional(),
+  /** Window-of-opportunity exposure duration and planned subsequent definitive therapy. */
+  window: z.strictObject({ duration: z.string().min(1), priorTo: z.string().min(1) }).optional(),
+  /** Non-standard allocation or entry-path note, as printed. */
+  assignmentNote: z.string().min(1).optional(),
+});
+
+/** The arms or treatment groups as designed, each with its role, size and regimen. */
+const StudyArmsSchema = z.array(z.strictObject({
+  name: z.string().min(1),
+  role: z.enum(["experimental", "active-comparator", "placebo-comparator", "no-intervention", "single-arm"]),
+  kind: z.enum(["regimen", "strategy", "procedure", "observation"]).optional(),
+  description: z.string().min(1).optional(),
+  n: z.number().int().positive().optional(),
+  /** Calendar period for this group when comparator and intervention arms come from different eras. */
+  period: z.string().min(1).optional(),
+  regimen: z.array(z.strictObject({
+    agent: z.string().min(1),
+    drugId: id.optional(),
+    dose: z.string().min(1).optional(),
+    route: z.string().min(1).optional(),
+    schedule: z.string().min(1).optional(),
+    duration: z.string().min(1).optional(),
+    timing: z.string().min(1).optional(),
+  })).min(1).optional(),
+  crossover: z.strictObject({ allowed: z.boolean(), trigger: z.string().min(1).optional() }).optional(),
+})).min(1);
+
+/** The planned sample size, power and design assumptions behind a trial or analysis. */
+const StudySampleSizeSchema = z.strictObject({
+  target: z.number().int().positive().optional(),
+  powerPercent: z.number().positive().max(100).optional(),
+  alpha: z.number().positive().max(1).optional(),
+  sidedness: z.enum(["one-sided", "two-sided"]).optional(),
+  /** The effect the trial was sized to detect, as printed: "pCR from 40% to 55%", "HR 0.70". */
+  assumption: z.string().min(1).optional(),
+  /** Simon two-stage, 3+3 dose escalation, Bayesian adaptive randomisation. */
+  design: z.string().min(1).optional(),
+  prespecified: z.boolean().optional(),
+  powered: z.boolean().optional(),
+  multiplicityControl: z.string().min(1).optional(),
+  nullRatePercent: z.number().min(0).max(100).optional(),
+  alternativeRatePercent: z.number().min(0).max(100).optional(),
+  /** Stage sizes and minimum responder thresholds for two-stage single-arm designs (e.g. Simon two-stage). */
+  stages: z.array(z.strictObject({ n: z.number().int().positive(), minResponders: z.number().int().nonnegative().optional() })).min(1).optional(),
+  /** Prespecified non-inferiority or equivalence margin used to size the study. */
+  margin: z.number().optional(),
+  marginScale: z.enum(["percentage-points", "hazard-ratio", "odds-ratio", "risk-difference", "ratio", "difference"]).optional(),
+});
+
+/** Structured eligibility, disease definition and population scope, as stated in the publication or protocol. */
+const StudyEligibilitySchema = z.strictObject({
+  scope: z.enum(["single-tumor-type", "multiple-tumor-types", "tumor-agnostic"]).optional(),
+  diseaseDefinition: z.string().min(1).optional(),
+  ageRange: z.strictObject({ min: z.number().nonnegative().optional(), max: z.number().positive().optional() }).optional(),
+  stage: z.string().min(1).optional(),
+  performanceStatus: z.string().min(1).optional(),
+  inclusion: z.array(z.string().min(1)).min(1).optional(),
+  exclusion: z.array(z.string().min(1)).min(1).optional(),
+  /** Exposure rules for a named treatment, including any response, line or timing condition on the rule. */
+  priorTreatmentCriteria: z.array(z.strictObject({
+    treatment: z.string().min(1),
+    requirement: z.enum(["required", "excluded"]),
+    qualification: z.string().min(1).optional(),
+  })).min(1).optional(),
+  selectionRisks: z.array(z.string().min(1)).min(1).optional(),
+  relevantSubgroupReported: z.boolean().optional(),
+  cancerMix: z.array(z.strictObject({ cancer: z.string().min(1), cancerId: id.optional(), n: z.number().int().positive() })).min(1).optional(),
+});
+
+const FollowUpSpreadSchema = z.strictObject({
+  type: z.enum(["iqr", "range", "confidence-interval"]),
+  lower: z.number().nonnegative(),
+  upper: z.number().nonnegative(),
+}).refine(s => s.lower <= s.upper, "Reversed follow-up spread");
+const FollowUpMethodSchema = z.enum(["reverse-kaplan-meier", "survivors-only", "all-patients", "not-stated"]);
+
 export const TrialSchema = Base.extend({
   kind: z.literal("trial"),
   nct: z.string().optional(),
@@ -447,6 +569,9 @@ export const TrialSchema = Base.extend({
   /** Structured outcomes; values in the arm's unit (months, percent). Enables pictograms and comparisons. */
   outcomes: z.array(z.object({
     endpoint: z.string(),
+    /** Data cutoff and median observation time for the analysis reporting this outcome. */
+    dataCutoff: z.iso.date().optional(),
+    medianFollowUpMonths: z.number().nonnegative().optional(),
     primary: z.boolean().optional(),
     unit: z.string().optional(),
     /** Size of this specific analysis population, with its source on the outcome. Not overall trial enrolment. */
@@ -459,6 +584,16 @@ export const TrialSchema = Base.extend({
   })).default([]),
   /** Has an independent trial or real-world study confirmed the effect? */
   replication: z.string().optional(),
+  /** How patients were allocated, as the primary publication or registry states it. */
+  allocation: StudyAllocationSchema.optional(),
+  /** The arms as designed, each with what it gave. Doses, routes and schedules are kept as printed; `drugId` links the agent when the corpus holds it. */
+  arms: StudyArmsSchema.optional(),
+  /** The planned sample size and the assumptions behind it. */
+  sampleSize: StudySampleSizeSchema.optional(),
+  /** Non-NCT or secondary registry identifiers (EudraCT, ISRCTN, ChiCTR, national registries). */
+  registrations: z.array(StudyRegistrationSchema).min(1).optional(),
+  /** Structured eligibility criteria and population scope, as stated in the publication or protocol. */
+  eligibility: StudyEligibilitySchema.optional(),
 });
 
 export const PairingSchema = Base.extend({
@@ -510,6 +645,12 @@ export const IdeaSchema = Base.extend({
   horizonYears: z.number().int().min(0).max(30).optional(),
 });
 
+/** Other reported follow-up estimates for the same analysis, such as a minimum or a median among survivors. */
+const additionalPaperFollowUp = z.array(FollowUpSchema.extend({
+  population: z.string().min(1),
+  source: z.strictObject({ location: z.string().min(1), text: z.string().min(1).max(700) }),
+})).min(1).optional();
+
 /** A key paper: a landmark publication explained. One page each: what it found, what it means, and what to be careful about. */
 export const PaperSchema = Base.extend({
   kind: z.literal("paper"),
@@ -519,7 +660,285 @@ export const PaperSchema = Base.extend({
   pmid: z.string().optional(),
   /** "Surname A, Surname B, et al." */
   authors: z.string(),
-  paperType: z.enum(["rct", "meta-analysis", "observational", "real-world", "basic", "translational", "review", "guideline", "methods"]),
+  /** Timing of the analysis described in this publication. */
+  analysisTiming: z.union([
+    z.object({
+      dataCutoff: paperCutoff.optional(),
+      medianFollowUpMonths: z.number().nonnegative(),
+      spread: FollowUpSpreadSchema.optional(),
+      method: FollowUpMethodSchema.optional(),
+      population: z.string().min(1).optional(),
+      additionalFollowUp: additionalPaperFollowUp,
+    }),
+    z.object({
+      dataCutoff: paperCutoff.optional(),
+      method: FollowUpMethodSchema.optional(),
+      population: z.string().min(1).optional(),
+      additionalFollowUp: additionalPaperFollowUp,
+      arms: z.array(z.object({
+        name: z.string(),
+        medianFollowUpMonths: z.number().nonnegative(),
+        spread: FollowUpSpreadSchema.optional(),
+        method: FollowUpMethodSchema.optional(),
+      })).min(2),
+    }),
+    /** A cutoff stated without a median follow-up. Last, and strict, so the arms variant is tried first. */
+    z.strictObject({ dataCutoff: paperCutoff, additionalFollowUp: additionalPaperFollowUp }),
+    /** Follow-up printed only in weeks or years with no cutoff. Months are never converted from it. */
+    z.strictObject({ additionalFollowUp: additionalPaperFollowUp.unwrap() }),
+  ]).optional(),
+  /** Controlled publication types and registry accessions indexed by PubMed for this article. */
+  pubmedIndex: z.object({
+    pmid: z.string().regex(/^\d+$/),
+    doi: z.string().optional(),
+    publicationTypes: z.array(z.string()),
+    registrations: z.array(z.string().regex(/^NCT\d{8}$/)),
+    pmcid: z.string().regex(/^PMC\d+$/).optional(),
+  }).optional(),
+  /** "computational" is analysis of existing public data with no new samples: a signature built on TCGA and METABRIC. */
+  paperType: z.enum(["rct", "nonrandomized-trial", "meta-analysis", "observational", "real-world", "basic", "translational", "computational", "review", "guideline", "methods", "case-report"]),
+  /**
+   * What this publication is relative to the study it reports. A biomarker substudy of a randomized trial inherits the
+   * randomization only for the arms; its marker groups were measured, not assigned. The study itself is in `trials`.
+   */
+  studyRole: z.enum(["primary-report", "updated-analysis", "secondary-analysis", "biomarker-substudy", "pooled-analysis"]).optional(),
+  reportedResults: z.array(PaperResultSchema).optional(),
+  /** Who was screened, enrolled, analysed and left out, in order, as the publication counts them. */
+  sampleFlow: z.array(z.strictObject({
+    stage: z.string().min(1),
+    n: z.number().int().nonnegative(),
+    unit: z.enum(ANALYSIS_UNITS).optional(),
+    excluded: z.array(z.strictObject({ reason: z.string().min(1), n: z.number().int().positive().optional() })).min(1).optional(),
+  })).min(1).optional(),
+  /** Cohorts and dataset breakdowns in this publication, with sizes and case mix when stated. */
+  cohorts: z.array(z.strictObject({
+    name: z.string().min(1),
+    role: z.enum(["discovery", "training", "validation", "external-validation", "comparison", "study-cohort", "reanalysis"]),
+    /** The trial, registry or public dataset the cohort comes from. */
+    from: z.string().min(1).optional(),
+    /** Public repository accession when stated, such as "GSE169246" or "EGAS00001005173". */
+    accession: z.string().min(1).optional(),
+    /** Repository hosting the cohort, such as "GEO", "TCGA", "EGA" or "UCSC Xena". */
+    repository: z.string().min(1).optional(),
+    /** Cohort population, regimen or purpose of the reanalysis, as stated. */
+    description: z.string().min(1).optional(),
+    n: z.number().int().positive().optional(),
+    unit: z.enum(ANALYSIS_UNITS).optional(),
+    /** Treatment setting or endpoint context when it differs across cohorts, such as "adjuvant" or "neoadjuvant". */
+    setting: z.string().min(1).optional(),
+    dataType: z.string().min(1).optional(),
+    period: z.string().min(1).optional(),
+    composition: z.string().min(1).optional(),
+    regimen: z.string().min(1).optional(),
+    subgroups: z.array(z.strictObject({ label: z.string().min(1), n: z.number().int().nonnegative() })).min(1).optional(),
+  }).refine(c => c.n !== undefined || c.role === "external-validation" || c.role === "reanalysis", "A study cohort needs its size"))
+    .min(1).refine(cs => cs.length >= 2 || ["reanalysis", "study-cohort"].includes(cs[0]?.role), "List the separate study cohorts").optional(),
+  /** Disease or subtype shares of a pooled study population when results combine more than one group. */
+  populationComposition: z.array(z.strictObject({
+    label: z.string().min(1),
+    n: z.number().int().positive(),
+    percent: z.number().min(0).max(100).optional(),
+    cancerId: id.optional(),
+  })).min(2).optional(),
+  /**
+   * The biomarkers the results group patients by, as this publication measured them. The same name can mean different
+   * tests: PD-L1 by 22C3 combined positive score is not PD-L1 by SP142 on immune cells, and a cutoff chosen on the
+   * cohort it is then tested in will look better than it is.
+   */
+  biomarkerDefinitions: z.array(z.strictObject({
+    name: z.string().min(1),
+    /** Assay, platform, antibody clone or vendor test, as printed: "PD-L1 IHC 22C3 pharmDx", "Myriad myChoice HRD". */
+    method: z.string().min(1),
+    /** Corpus `biomarker` record id when the readout matches one (for example `ki-67-index`, `pd-l1-cps`, `hrd-positive`). */
+    biomarkerId: id.optional(),
+    /** Corpus `technology` record id for the assay platform when one exists (for example `histopathology-ihc`, `imaging-mass-cytometry`). */
+    technologyId: id.optional(),
+    /** Number of genes, antibodies or targets in the assay panel, when stated. */
+    panelSize: z.number().int().positive().optional(),
+    specimen: z.string().min(1).optional(),
+    timepoint: z.string().min(1).optional(),
+    /** Cohort or model this definition applies to, when a marker is measured two ways or with different cutoffs across cohorts. */
+    cohort: z.string().min(1).optional(),
+    /** Whether the assay was read centrally, locally or by automated analysis. */
+    reader: z.enum(ASSESSMENT_READERS).optional(),
+    /** Spatial tissue compartments measured separately by this assay, when applicable. */
+    compartments: z.array(z.enum(SPATIAL_COMPARTMENTS)).min(1).optional(),
+    /** Tissue sampling format and any stated scope or representation limitation (such as TMA core selection or unmeasured cell types). */
+    sampling: z.string().min(1).optional(),
+    /** The positivity rule as printed: "CPS of 10 or more", "HRD score of 42 or more, or a BRCA1/2 mutation". */
+    positivity: z.string().min(1).optional(),
+    /** established: a published or regulatory cutoff; prespecified: fixed in this study's plan; data-derived: chosen from this cohort's results; cohort-percentile: a median, tertile or quartile of this cohort; qualitative: visual, gating or semiquantitative level without a numeric cutoff; not-stated: cutoff used without stating how it was chosen. */
+    cutoffBasis: z.enum(["established", "prespecified", "data-derived", "cohort-percentile", "qualitative", "not-stated"]).optional(),
+  })).min(1).optional(),
+  /** Laboratory models, for preclinical work: what was grown or implanted, and in what. */
+  experimentalModels: z.array(z.strictObject({
+    system: z.enum(["cell-line", "cell-line-xenograft", "patient-derived-xenograft", "syngeneic", "genetically-engineered", "organoid", "ex-vivo-patient-cells"]),
+    name: z.string().min(1),
+    host: z.string().min(1).optional(),
+  })).min(1).optional(),
+  /** Engineered therapeutic products evaluated in the paper: CAR cells, ADCs, antibodies or vaccines, as built. */
+  productSpecifications: z.array(z.strictObject({
+    name: z.string().min(1),
+    modality: z.enum(["car-t", "car-nk", "tcr-t", "adc", "antibody", "bispecific", "vaccine", "other"]),
+    /** Target antigen(s) or epitope(s), as printed. */
+    targets: z.array(z.string().min(1)).min(1),
+    /** Binder or antigen-recognition element: scFv clone and species, antibody, ligand or peptide epitopes. */
+    binder: z.string().min(1).optional(),
+    /** Intracellular or structural domains: costimulatory, signaling, hinge or logic gate. */
+    domains: z.array(z.string().min(1)).min(1).optional(),
+    /** Delivery vector or conjugation chemistry: lentivirus, retrovirus, mRNA electroporation or linker chemistry. */
+    vectorOrConjugation: z.string().min(1).optional(),
+    /** Cell source, subset or formulation: autologous 1:1 CD8:CD4, healthy donor PBMCs, cord blood NK or CD4+ only. */
+    cellSource: z.string().min(1).optional(),
+    /** Cytotoxic or immune payloads with drug-antibody ratio or linker, for ADCs and conjugates. */
+    payloads: z.array(z.strictObject({
+      drug: z.string().min(1),
+      linker: z.string().min(1).optional(),
+      drugAntibodyRatio: z.string().min(1).optional(),
+    })).min(1).optional(),
+    /** Safety switches, transduction markers, armoring genes, gene edits or adjuvants. */
+    modifications: z.array(z.string().min(1)).min(1).optional(),
+    /** Key manufacturing parameters as printed: expansion duration, transduction efficiency or culture conditions. */
+    manufacturing: z.string().min(1).optional(),
+    /** Structural variants compared head-to-head when the paper tested construct design choices. */
+    designVariants: z.array(z.string().min(1)).min(1).optional(),
+  })).min(1).optional(),
+  /** Causal or mechanistic relationships tested in the paper, with the experimental evidence supporting each link. */
+  mechanisticClaims: z.array(z.strictObject({
+    from: z.string().min(1),
+    to: z.string().min(1),
+    relation: z.enum(["activates", "inhibits", "binds", "modifies", "requires", "promotes", "suppresses"]),
+    evidence: z.array(z.enum(["knockout", "knockdown", "depletion", "rescue", "overexpression", "pharmacological", "chip", "imaging", "correlative"])).min(1),
+    model: z.string().min(1).optional(),
+    note: z.string().min(1).optional(),
+  })).min(1).optional(),
+  /** Safety, toxicity or normal-tissue selectivity assessments reported in preclinical models. */
+  preclinicalSafety: z.array(z.strictObject({
+    agent: z.string().min(1),
+    model: z.string().min(1),
+    readouts: z.array(z.string().min(1)).min(1),
+    outcome: z.enum(["no-toxicity-observed", "mild-toxicity", "severe-or-lethal-toxicity", "minimal-normal-cell-activity", "not-assessed"]),
+    /** Brief factual summary of what was observed, noting figure-only or unshown data. */
+    finding: z.string().min(1),
+    /** Whether the model can test human on-target, off-tumour risk. */
+    onTargetOffTumourAssessed: z.boolean().optional(),
+  })).min(1).optional(),
+  /** Funders as the publication names them, whether any is a company with an interest in the result, and any stated sponsor role. */
+  fundedBy: z.strictObject({
+    sources: z.array(z.string().min(1)).min(1),
+    industry: z.boolean(),
+    sponsorRole: z.strictObject({
+      involved: z.boolean(),
+      roles: z.array(z.enum(["design", "data-collection", "analysis", "writing", "publication-decision", "drug-supply", "proprietary-platform"])).min(1).optional(),
+      note: z.string().min(1).optional(),
+    }).refine(r => r.involved || !r.roles, "A sponsor with no involvement has no roles").optional(),
+  }).optional(),
+  dataAvailability: z.enum(["public-repository", "in-supplement", "on-request", "restricted", "not-stated", "in-article", "not-shared"]).optional(),
+  /** Study-level design, arms, sample size, eligibility, unmeasured confounders and protocol departures for studies without a separate trial record or needing paper-level context. */
+  studyDesign: z.strictObject({
+    allocation: StudyAllocationSchema.optional(),
+    arms: StudyArmsSchema.optional(),
+    sampleSize: StudySampleSizeSchema.optional(),
+    eligibility: StudyEligibilitySchema.optional(),
+    unmeasuredConfounders: z.array(z.string().min(1)).min(1).optional(),
+    protocolDeviations: z.array(z.strictObject({
+      item: z.string().min(1),
+      referenceTrial: id.optional(),
+      sharePercent: z.number().min(0).max(100).optional(),
+      note: z.string().min(1).optional(),
+    })).min(1).optional(),
+  }).optional(),
+  /** Published numbers still at risk at labelled times, grouped by survival endpoint and figure panel. */
+  riskSets: z.array(z.strictObject({
+    endpoint: z.string().min(1),
+    location: z.string().min(1),
+    timeUnit: z.enum(["days", "weeks", "months", "years"]),
+    groups: z.array(z.strictObject({
+      name: z.string().min(1),
+      observations: z.array(z.strictObject({
+        time: z.number().nonnegative(),
+        nAtRisk: z.number().int().nonnegative(),
+      })).min(1),
+    })).min(1),
+  })).min(1).optional(),
+  /** Stated patient overlap with other publications from the same trial or cohort, to avoid double-counting evidence. */
+  cohortOverlap: z.array(z.strictObject({
+    paper: z.string().min(1),
+    paperId: id.optional(),
+    nPatients: z.number().int().positive().optional(),
+    percent: z.number().min(0).max(100).optional(),
+    note: z.string().min(1).optional(),
+  })).min(1).optional(),
+  /** Endpoints defined, amended or explicitly left unassessed in this publication: role, surrogate status, definition, clock start, composite components, assessment window and stopping rule. */
+  endpoints: z.array(z.strictObject({
+    name: z.string().min(1),
+    role: z.enum(["primary", "co-primary", "secondary", "exploratory", "post-hoc", "not-assessed"]).optional(),
+    endpointType: z.enum(["clinical", "surrogate", "patient-reported", "safety", "biomarker", "preclinical"]).optional(),
+    surrogateFor: z.string().min(1).optional(),
+    definition: z.string().min(1).optional(),
+    /** How the endpoint or its analysis population was established: prespecified, amended after enrolment, data-derived or retrospective. */
+    definedBy: z.enum(["prespecified", "amended", "data-derived", "retrospective"]).optional(),
+    clockStart: z.string().min(1).optional(),
+    components: z.array(z.string().min(1)).min(1).optional(),
+    assessmentWindow: z.string().min(1).optional(),
+    stoppingRule: z.string().min(1).optional(),
+    population: z.string().min(1).optional(),
+    rationale: z.string().min(1).optional(),
+  })).min(1).optional(),
+  /** Whether the reported analysis was interim, prespecified or amended after enrolment began. */
+  analysisStatus: z.strictObject({
+    interim: z.boolean().optional(),
+    prespecified: z.boolean().optional(),
+    amendedAfterEnrolment: z.boolean().optional(),
+    note: z.string().min(1).optional(),
+  }).optional(),
+  /** Whether and how this publication reports safety or adverse events, distinguishing unreported or supplement-only safety from zero events. */
+  safetyReporting: z.strictObject({
+    status: z.enum(["tabulated", "qualitative", "in-supplement", "not-reported", "not-assessed"]),
+    note: z.string().min(1).optional(),
+  }).optional(),
+  /** Named gene panels or expression signatures derived or defined in this publication. */
+  geneSignatures: z.array(z.strictObject({
+    name: z.string().min(1),
+    /** Number of genes in the panel as stated by the authors. */
+    geneCount: z.number().int().positive(),
+    /** Gene symbols when the panel is small enough to print in the article. */
+    genes: z.array(z.string().min(1)).min(1).optional(),
+    /** Corpus target ids for genes in this signature. */
+    targetIds: z.array(id).min(1).optional(),
+    /** The outcome or biological question the signature was designed to study. */
+    purpose: z.string().min(1),
+    /** How the authors selected the panel members. */
+    derivation: z.string().min(1).optional(),
+    /** Cohorts in which the authors assessed the signature or classification. */
+    validatedIn: z.array(z.string().min(1)).min(1).optional(),
+  })).min(1).optional(),
+  /** Molecular subtypes, transcriptional programs, spatial clusters or cellular ecotypes defined by this publication. */
+  molecularClassifications: z.array(z.strictObject({
+    name: z.string().min(1),
+    /** What is being classified, from cell states to whole tumours. */
+    level: z.enum(["tumour-subtype", "cell-program", "cell-state", "spatial-cluster", "ecotype", "other"]),
+    /** Measurements used to define the classes. */
+    basis: z.string().min(1),
+    /** Total number of classes defined, when not every class is enumerated in `classes`. */
+    classCount: z.number().int().positive().optional(),
+    /** Selected classes described in the article. */
+    classes: z.array(z.strictObject({
+      /** Class identifier within this paper. */
+      id: z.string().min(1),
+      /** Descriptive name or compartment for the class. */
+      label: z.string().min(1),
+      /** Genes or marker families highlighted by the authors. */
+      markers: z.array(z.string().min(1)).min(1).optional(),
+      targetIds: z.array(id).min(1).optional(),
+      /** Corresponding subtype in a previously published classification. */
+      mapsTo: z.string().min(1).optional(),
+      /** Observed association, including its clinical setting. */
+      clinicalAssociation: z.string().min(1).optional(),
+    })).min(1).optional(),
+    /** Cohorts in which the authors assessed the signature or classification. */
+    validatedIn: z.array(z.string().min(1)).min(1).optional(),
+  }).refine(c => c.classCount !== undefined || (c.classes !== undefined && c.classes.length > 0), "Provide classCount or classes")).min(1).optional(),
   /** The key results, one per item, with the numbers. */
   findings: z.array(z.string()).default([]),
   /** Plain English: what this changes for patients, clinicians or the field. */
@@ -530,6 +949,63 @@ export const PaperSchema = Base.extend({
   changedPractice: z.boolean().optional(),
   /** Roughly how many participants, for trials and cohorts. */
   participants: z.number().int().optional(),
+  /** Repository accessions, controlled-access or refusal reasons, and materials sharing conditions as stated in the article. */
+  dataAccess: z.strictObject({
+    accessions: z.array(z.string().min(1)).min(1).optional(),
+    restrictionReason: z.string().min(1).optional(),
+    materialsAvailability: z.enum(["public", "on-request", "mta-required", "restricted", "not-shared"]).optional(),
+  }).refine(d => d.accessions !== undefined || d.restrictionReason !== undefined || d.materialsAvailability !== undefined,
+    "State an accession, a restriction reason or materials availability").optional(),
+  /** Author competing interests as declared in the article, separating an explicit declaration of no conflicts from an omitted disclosure. */
+  competingInterests: z.strictObject({
+    status: z.enum(["none-declared", "declared", "not-stated"]),
+    items: z.array(z.strictObject({
+      kind: z.enum(["patent", "employment", "equity", "board-or-leadership", "consulting-or-advisory", "personal-fees", "research-funding", "royalties", "speaker", "other"]),
+      party: z.string().min(1).optional(),
+      companyId: id.optional(),
+      authors: z.string().min(1).optional(),
+      scope: z.enum(["this-study", "outside-submitted-work"]).optional(),
+      detail: z.string().min(1).optional(),
+    })).min(1).optional(),
+  }).refine(c => c.status === "declared" ? (c.items?.length ?? 0) > 0 : c.items === undefined,
+    "Declared competing interests need at least one item; none-declared and not-stated carry none").optional(),
+  /** Study registry identifiers printed in the article (ClinicalTrials.gov, ISRCTN, EudraCT, ChiCTR or national registries), noting any internal discrepancy between sections. */
+  registrations: z.array(StudyRegistrationSchema.extend({
+    registry: StudyRegistrationSchema.shape.registry.optional(),
+    statedIn: z.enum(["abstract", "methods", "trial-registration", "discussion", "multiple"]).optional(),
+    conflictsWith: z.string().min(1).optional(),
+    note: z.string().min(1).optional(),
+  })).min(1).optional(),
+  /** Clinical trials this article bears on without reporting their results, such as a preclinical safety warning, preclinical rationale or supporting safety reference. */
+  relatedTrials: z.array(z.strictObject({
+    trialId: id.optional(),
+    registration: z.string().min(1).optional(),
+    relation: z.enum(["warns", "preclinical-rationale", "supports-safety", "contextual-comparison"]),
+    note: z.string().min(1),
+  }).refine(t => t.trialId !== undefined || t.registration !== undefined, "Name a corpus trialId or a registry identifier")).min(1).optional(),
+  /** Claims the article asserts without showing the underlying data in the main text (data not shown, supplement only, planned for later or not assessed), kept apart from reportedResults. */
+  unshownClaims: z.array(z.strictObject({
+    claim: z.string().min(1),
+    status: z.enum(["data-not-shown", "in-supplement-only", "planned-not-reported", "not-assessed"]),
+    quote: z.string().min(1).max(700),
+  })).min(1).optional(),
+  /** Self-reported methodological and generalizability limits typed for filtering alongside the plain-English caveats. */
+  studyLimitations: z.array(z.strictObject({
+    kind: z.enum([
+      "retrospective",
+      "single-centre",
+      "small-sample",
+      "short-follow-up",
+      "selection-bias",
+      "no-external-validation",
+      "regimen-generalizability",
+      "unblinded-or-unrandomized",
+      "preclinical-model-mismatch",
+      "incomplete-data",
+      "hypothesis-generating",
+    ]),
+    detail: z.string().min(1).optional(),
+  })).min(1).optional(),
 });
 
 /** A journal or publication venue: where the evidence is published, with its stance, access model and the key papers it carried. */

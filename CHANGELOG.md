@@ -6,7 +6,14 @@ All notable changes to OnCo are recorded here. The format follows [Keep a Change
 
 Regenerated from the commit log each time the site ships (`scripts/changelog-sync.ts`); the version sections below are written by hand when a release is cut.
 
+### 24 December 2026
+- Rare disease pages: 23 held pages corrected and released, 6 still held
+- chore: refresh pulse, abstract and citation snapshots (#606)
+- chore: weekly roadmap registry check (public/roadmap-watch.json)
+- chore: refresh institution research output from OpenAlex (#589)
+
 ### 23 December 2026
+- Rare disease pages: 23 held pages corrected and released, 6 still held
 - Hologen: the London medical AI startup, from its own website
 - chore: refresh preprint tracker from Europe PMC (#605)
 - chore: refresh universe lists (NCI drugs and types, NCI centres, OECI, NHS alliances, NLM journals, OpenAlex, KEGG, ChEMBL, ClinicalTrials.gov, FDA OCE) (#587)

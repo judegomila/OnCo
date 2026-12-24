@@ -1,0 +1,725 @@
+{
+  "orpha": "157846",
+  "slug": "neuroferritinopathy",
+  "name": "Neuroferritinopathy",
+  "synonyms": [
+    "Adult basal ganglia disease",
+    "Ferritin-related neurodegeneration",
+    "Hereditary ferritinopathy"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:157846",
+      "url": "https://www.orpha.net/en/disease/detail/157846",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kumar 2016: Neuroferritinopathy: Pathophysiology, Presentation, Differential Diagnoses and Management",
+      "url": "https://doi.org/10.7916/d8kk9bhf",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Muhoberac 2019: Iron, Ferritin, Hereditary Ferritinopathy, and Neurodegeneration",
+      "url": "https://doi.org/10.3389/fnins.2019.01195",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Cozzi 2021: Pathogenic mechanism and modeling of neuroferritinopathy",
+      "url": "https://doi.org/10.1007/s00018-020-03747-w",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Chinnery 2007: Clinical features and natural history of neuroferritinopathy caused by the FTL1 460InsA mutation",
+      "url": "https://doi.org/10.1093/brain/awl319",
+      "kind": "study"
+    },
+    "S6": {
+      "label": "NCT05522374: TIRCON International NBIA Registry",
+      "url": "https://clinicaltrials.gov/study/NCT05522374",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Neuroferritinopathy is a rare, inherited movement disorder that causes iron to build up in the brain, mainly in the basal ganglia. It usually starts in adulthood and can lead to involuntary movements and speech problems.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Neuroferritinopathy (NF) is a rare autosomal dominant disease caused by mutations in the ferritin light chain 1 (FTL1) gene leading to abnormal excessive iron accumulation in the brain, predominantly in the basal ganglia."
+      },
+      {
+        "src": "S2",
+        "quote": "NF usually presents in the second to fifth decade of life with the mean age of onset being around 40 years."
+      },
+      {
+        "src": "S2",
+        "quote": "Chorea and dystonia are the most common presenting symptoms in NF."
+      },
+      {
+        "src": "S2",
+        "quote": "Dysarthria and dysphagia have been reported in many patients."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Neuroferritinopathy is a rare, autosomal dominant condition caused by mutations in the FTL gene, which encodes the light chain of ferritin, a protein that stores iron in cells. The mutation causes the ferritin molecule to malfunction, leading to an accumulation of free, toxic iron in the brain, particularly in the basal ganglia. This iron buildup causes oxidative stress and damage to brain cells, resulting in a progressive movement disorder.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neuroferritinopathy (NF) is a rare autosomal dominant disease caused by mutations in the ferritin light chain 1 (FTL1) gene leading to abnormal excessive iron accumulation in the brain, predominantly in the basal ganglia."
+        },
+        {
+          "src": "S4",
+          "quote": "Neuroferritinopathy is a rare autosomal dominant inherited movement disorder caused by alteration of the L-ferritin gene that results in the production of a ferritin molecule that is unable to properly manage iron, leading to the presence of free redox-active iron in the cytosol."
+        },
+        {
+          "src": "S4",
+          "quote": "This form of iron has detrimental effects on cells, particularly severe for neuronal cells, which are highly sensitive to oxidative stress."
+        },
+        {
+          "src": "S2",
+          "quote": "The NBIAs present as a progressive extrapyramidal syndrome with abnormally increased iron deposition in the brain, particularly affecting the basal ganglia."
+        }
+      ]
+    },
+    {
+      "text": "The condition is part of a group of disorders known as neurodegeneration with brain iron accumulation (NBIA). It is one of only two disorders in this group caused by a mutation in a gene directly involved in iron metabolism. The disease is characterized by a progressive extrapyramidal syndrome, which means it affects the parts of the brain that control movement, leading to symptoms like dystonia (involuntary muscle contractions) and chorea (jerky, dance-like movements).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NF belongs to the group of disorders collectively known as neurodegeneration with brain iron accumulation (NBIA)."
+        },
+        {
+          "src": "S2",
+          "quote": "NF is one of only two disorders in this expanding group of NBIAs caused by a mutation in genes directly involved in iron metabolism; the other being aceruloplasminemia."
+        },
+        {
+          "src": "S2",
+          "quote": "The NBIAs present as a progressive extrapyramidal syndrome with abnormally increased iron deposition in the brain, particularly affecting the basal ganglia."
+        },
+        {
+          "src": "S2",
+          "quote": "Chorea and dystonia are the most common presenting symptoms in NF."
+        }
+      ]
+    },
+    {
+      "text": "The disease typically presents in adulthood, with a mean age of onset around 40 years. The clinical presentation is highly variable, even within the same family. Chorea and dystonia are the most common initial symptoms. As the disease progresses, it can affect speech, swallowing, and cognitive function. The progression is generally gradual and steady.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NF usually presents in the second to fifth decade of life with the mean age of onset being around 40 years."
+        },
+        {
+          "src": "S2",
+          "quote": "Chorea and dystonia are the most common presenting symptoms in NF."
+        },
+        {
+          "src": "S5",
+          "quote": "The disease progressed relentlessly, becoming generalized over a 5-10 year period, eventually leading to aphonia, dysphagia and severe motor disability with subcortical/frontal cognitive dysfunction as a late feature."
+        },
+        {
+          "src": "S3",
+          "quote": "The clinical presentation of the disease may be highly variable not only between families but also within a family, suggesting that a heterogeneous presentation may be a characteristic of HF (Ory-Magne et al., )."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal dominant pattern. It is thought to be fully penetrant by the age of 60, meaning that by that age, people with the mutation are expected to show signs of the disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        },
+        {
+          "src": "S2",
+          "quote": "The disorder is thought to be fully penetrant by the age of 60."
+        }
+      ]
+    },
+    {
+      "text": "The long-term prognosis is poor, as the disease is progressive. Patients may eventually develop severe motor disability, difficulty with speech and swallowing, and cognitive decline. The most common cause of death is aspiration pneumonia, which occurs when food or liquid is accidentally inhaled into the lungs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease progressed relentlessly, becoming generalized over a 5-10 year period, eventually leading to aphonia, dysphagia and severe motor disability with subcortical/frontal cognitive dysfunction as a late feature."
+        },
+        {
+          "src": "S2",
+          "quote": "Patients usually die of aspiration pneumonia."
+        }
+      ]
+    },
+    {
+      "text": "Research is ongoing to better understand the disease and to develop new treatments. A global registry, the TIRCON International NBIA Registry, is currently recruiting to help define the natural history of the disorder and to inform the design of future clinical trials.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "TIRCON-reg aims to * continue the provision of a global registry and natural history study for NBIA disorders * harmonize and cover existing national and single site registries * enable participation of countries and single sites that so far have no access to an NBIA registry * join forces in order to recruit sufficient numbers of patients * define the natural history of NBIA disorders * define the most appropriate outcome measures * inform the design and facilitate the conduction of clinical trials"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Neuroferritinopathy is a rare inherited movement disorder. It is passed from a parent to a child. A change in the FTL gene causes it. This change makes too much iron build up in the brain. The iron mostly builds up in the basal ganglia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neuroferritinopathy (NF) is a rare autosomal dominant disease caused by mutations in the ferritin light chain 1 (FTL1) gene leading to abnormal excessive iron accumulation in the brain, predominantly in the basal ganglia."
+        }
+      ],
+      "value": "Rare, inherited movement disorder"
+    },
+    {
+      "text": "The condition is characterized by an abnormal buildup of iron in the brain, particularly in the basal ganglia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neuroferritinopathy (NF) is a rare autosomal dominant disease caused by mutations in the ferritin light chain 1 (FTL1) gene leading to abnormal excessive iron accumulation in the brain, predominantly in the basal ganglia."
+        }
+      ],
+      "value": "Iron buildup in the brain"
+    },
+    {
+      "text": "The disease is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "value": "Autosomal dominant"
+    },
+    {
+      "text": "There is currently no cure, and treatment is focused on managing symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the absence of a disease-specific treatment, symptomatic drug therapy for specific movement disorders may be used, although with variable success."
+        }
+      ],
+      "value": "No cure"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the FTL gene makes the ferritin protein work badly. The protein cannot manage iron properly. This leaves free iron in the cell that has detrimental effects.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Neuroferritinopathy is a rare autosomal dominant inherited movement disorder caused by alteration of the L-ferritin gene that results in the production of a ferritin molecule that is unable to properly manage iron, leading to the presence of free redox-active iron in the cytosol."
+        },
+        {
+          "src": "S4",
+          "quote": "This form of iron has detrimental effects on cells, particularly severe for neuronal cells, which are highly sensitive to oxidative stress."
+        }
+      ]
+    },
+    {
+      "text": "This leads to an accumulation of iron in the brain, particularly in the basal ganglia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neuroferritinopathy (NF) is a rare autosomal dominant disease caused by mutations in the ferritin light chain 1 (FTL1) gene leading to abnormal excessive iron accumulation in the brain, predominantly in the basal ganglia."
+        }
+      ]
+    },
+    {
+      "text": "The excess iron has detrimental effects on brain cells, which are highly sensitive to oxidative stress.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "This form of iron has detrimental effects on cells, particularly severe for neuronal cells, which are highly sensitive to oxidative stress."
+        }
+      ]
+    },
+    {
+      "text": "This damage leads to a movement disorder, with symptoms like dystonia and chorea.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Chorea and dystonia are the most common presenting symptoms in NF."
+        },
+        {
+          "src": "S4",
+          "quote": "Neuroferritinopathy is a rare autosomal dominant inherited movement disorder caused by alteration of the L-ferritin gene that results in the production of a ferritin molecule that is unable to properly manage iron, leading to the presence of free redox-active iron in the cytosol."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the disease can affect other parts of the brain, leading to speech, swallowing, and cognitive problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease progressed relentlessly, becoming generalized over a 5-10 year period, eventually leading to aphonia, dysphagia and severe motor disability with subcortical/frontal cognitive dysfunction as a late feature."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease typically starts in the second to fifth decade of life, with a mean age of onset around 40 years.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NF usually presents in the second to fifth decade of life with the mean age of onset being around 40 years."
+        }
+      ],
+      "age": "Second to fifth decade (mean age 40)",
+      "title": "Onset of symptoms"
+    },
+    {
+      "text": "In the early stages, cognitive changes are usually absent or subtle.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "unlike Huntington's disease, cognitive changes are absent or subtle in the early stages."
+        }
+      ],
+      "age": "Early stages",
+      "title": "Early symptoms"
+    },
+    {
+      "text": "As the disease progresses, it can become generalized, affecting more parts of the body. Speech and swallowing problems can develop.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease progressed relentlessly, becoming generalized over a 5-10 year period, eventually leading to aphonia, dysphagia and severe motor disability with subcortical/frontal cognitive dysfunction as a late feature."
+        }
+      ],
+      "age": "Progression (5-10 years)",
+      "title": "Progression of symptoms"
+    },
+    {
+      "text": "In the late stages, severe motor disability and cognitive decline can occur.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease progressed relentlessly, becoming generalized over a 5-10 year period, eventually leading to aphonia, dysphagia and severe motor disability with subcortical/frontal cognitive dysfunction as a late feature."
+        }
+      ],
+      "age": "Late stages",
+      "title": "Late-stage symptoms"
+    }
+  ],
+  "body": [
+    {
+      "text": "The basal ganglia are the main part of the brain affected. Iron builds up in these areas.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neuroferritinopathy (NF) is a rare autosomal dominant disease caused by mutations in the ferritin light chain 1 (FTL1) gene leading to abnormal excessive iron accumulation in the brain, predominantly in the basal ganglia."
+        }
+      ],
+      "part": "Basal ganglia",
+      "name": "Main affected area"
+    },
+    {
+      "text": "Unsteady gait and repeated falls may appear early in the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although unsteady gait and repeated falls may appear early in NF, , the majority of patients remain mobile even after 20 years of disease onset."
+        }
+      ],
+      "part": "Cerebellum",
+      "name": "Gait and balance"
+    },
+    {
+      "text": "The disease can spread to involve cortical functions in the later stages.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disease progresses gradually, first involving basal ganglionic and/or cerebellar functions, and spreads to involve cortical functions in the late stages."
+        }
+      ],
+      "part": "Cortex",
+      "name": "Cortical functions"
+    },
+    {
+      "text": "The disease can lead to problems with speech and swallowing.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease progressed relentlessly, becoming generalized over a 5-10 year period, eventually leading to aphonia, dysphagia and severe motor disability with subcortical/frontal cognitive dysfunction as a late feature."
+        }
+      ],
+      "part": "Brainstem",
+      "name": "Speech and swallowing"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A genetic test can confirm the diagnosis. The test looks for a change in the FTL gene on chromosome 19q13.3.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Genetic testing for the FTL1 gene mutation on chromosome 19q13.3 is confirmatory."
+        }
+      ]
+    },
+    {
+      "text": "Serum ferritin levels are often low, which can be a useful screening test.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Depressed serum ferritin is common and provides a useful screening test in routine practice, and gradient echo brain MRI will identify all symptomatic cases."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be mistaken for other movement disorders, such as Huntington's disease. Low serum ferritin and specific MRI findings can help point to the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "NF must be considered in patients presenting clinically as a progressive movement disorder with variable phenotype and imaging evidence of iron deposition within the brain, decreased serum ferritin, and negative genetic testing for other more common movement disorders such as Huntington's disease."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Neuroferritinopathy can be mistaken for Huntington's disease. However, in neuroferritinopathy, cognitive changes are usually absent or subtle in the early stages, unlike in Huntington's disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "unlike Huntington's disease, cognitive changes are absent or subtle in the early stages."
+        }
+      ],
+      "name": "Huntington's disease"
+    },
+    {
+      "text": "Isolated parkinsonism is unusual in neuroferritinopathy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "isolated parkinsonism is unusual in neuroferritinopathy"
+        }
+      ],
+      "name": "Parkinson's disease"
+    },
+    {
+      "text": "Other conditions can look like neuroferritinopathy. MRI findings can help tell these conditions apart.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although MRI features may overlap with other NBIAs, basal ganglia cavitation and cortical “pencil-lining” on susceptibility-weighted imaging favors NF."
+        }
+      ],
+      "name": "Other NBIA disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "There is no cure for neuroferritinopathy. Treatment is focused on managing symptoms.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In the absence of a disease-specific treatment, symptomatic drug therapy for specific movement disorders may be used, although with variable success."
+        }
+      ],
+      "name": "Symptomatic treatment",
+      "use": "To manage symptoms",
+      "watch": "Effectiveness is variable",
+      "standing": "In use"
+    },
+    {
+      "text": "Anticholinergics, such as trihexyphenidyl, may be used to treat dystonia, but their effectiveness is variable.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dystonia either showed some , , , or no , , , improvement with anticholinergics such as trihexyphenidyl."
+        }
+      ],
+      "name": "Anticholinergics (e.g., trihexyphenidyl)",
+      "use": "To treat dystonia",
+      "watch": "Effectiveness is variable",
+      "standing": "In use"
+    },
+    {
+      "text": "Tetrabenazine, a dopamine-depleting agent, may be used to treat chorea and tics. It has been reported to be effective in some patients, but it can cause side effects such as sedation, parkinsonism, and depression.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While variable improvement in chorea, tics, and stereotypy were reported with sulpiride (D2 receptor blocker) and tetrabenazine (dopamine depleting agent) in some patients, the latter is associated with complications including sedation, parkinsonism, and depression."
+        }
+      ],
+      "name": "Tetrabenazine",
+      "use": "To treat chorea and tics",
+      "watch": "Can cause sedation, parkinsonism, and depression",
+      "standing": "In use"
+    },
+    {
+      "text": "Sulpiride, a D2 receptor blocker, may be used to treat chorea and tics, with variable improvement reported in some patients.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "While variable improvement in chorea, tics, and stereotypy were reported with sulpiride (D2 receptor blocker) and tetrabenazine (dopamine depleting agent) in some patients, the latter is associated with complications including sedation, parkinsonism, and depression."
+        }
+      ],
+      "name": "Sulpiride",
+      "use": "To treat chorea and tics",
+      "watch": "Effectiveness is variable",
+      "standing": "In use"
+    },
+    {
+      "text": "Levodopa, a treatment for Parkinson's disease, has shown either no or only initial benefit in neuroferritinopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Parkinsonian symptoms of NF showed either no , , or only some initial benefit , with levodopa."
+        }
+      ],
+      "name": "Levodopa",
+      "use": "To treat parkinsonian symptoms",
+      "watch": "Effectiveness is variable",
+      "standing": "In use"
+    },
+    {
+      "text": "Some medicines called benzodiazepines, like diazepam, clonazepam, and lorazepam, may help with muscle twisting. They helped a small number of people, but did not help others.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Benzodiazepines (diazepam, clonazepam, and lorazepam) have been shown to improve dystonia in a few patients, , but not in others."
+        }
+      ],
+      "name": "Benzodiazepines (e.g., diazepam, clonazepam, lorazepam)",
+      "use": "To treat dystonia",
+      "watch": "Effectiveness is variable",
+      "standing": "In use"
+    },
+    {
+      "text": "Baclofen, a muscle relaxant, has given either partial or no benefit in treating dystonia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Muscle relaxants, like baclofen, gave either partial or no , benefit in treating dystonia."
+        }
+      ],
+      "name": "Baclofen",
+      "use": "To treat dystonia",
+      "watch": "Effectiveness is variable",
+      "standing": "In use"
+    },
+    {
+      "text": "Botulinum toxin has been reported to give moderate benefits for dystonia affecting the neck, orofacial region, and extremities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Moderate benefits have been reported with the use of botulinum toxin for dystonia affecting the neck, orofacial region (including blepharospasm), and extremities."
+        }
+      ],
+      "name": "Botulinum toxin",
+      "use": "To treat dystonia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Iron chelation therapy, which aims to remove excess iron from the body, has not been shown to be effective in neuroferritinopathy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Iron chelation therapy with desferrioxamine (4,000 mg weekly subcutaneously for up to 14 months) and deferiprone (15 mg/kg/day for 6 months) have not been effective."
+        }
+      ],
+      "name": "Iron chelation therapy (e.g., desferrioxamine, deferiprone)",
+      "use": "To remove excess iron from the body",
+      "watch": "Not effective",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Eating less iron did not help after six months.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A low-iron diet did not show benefit after 6 months of its institution."
+        }
+      ],
+      "name": "Low-iron diet",
+      "use": "To reduce iron levels",
+      "watch": "Not effective",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Monthly venesection (blood removal) has not been shown to be effective.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "No improvement was seen with monthly venesection."
+        }
+      ],
+      "name": "Monthly venesection",
+      "use": "To reduce iron levels",
+      "watch": "Not effective",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Speech amplification may help with a weak voice (hypophonia).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Speech amplification may help hypophonia."
+        }
+      ],
+      "name": "Speech amplification",
+      "use": "To help with a weak voice",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Non-invasive positive pressure ventilation can be used to treat sleep apnea.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other symptomatic treatments include non-invasive positive pressure ventilation for sleep apnea and percutaneous endoscopic gastrostomy feeding for severe weight loss due to dysphagia."
+        }
+      ],
+      "name": "Non-invasive positive pressure ventilation",
+      "use": "To treat sleep apnea",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Percutaneous endoscopic gastrostomy (PEG) feeding can be used for severe weight loss due to difficulty swallowing (dysphagia).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Other symptomatic treatments include non-invasive positive pressure ventilation for sleep apnea and percutaneous endoscopic gastrostomy feeding for severe weight loss due to dysphagia."
+        }
+      ],
+      "name": "Percutaneous endoscopic gastrostomy (PEG) feeding",
+      "use": "To treat severe weight loss due to difficulty swallowing",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Trouble swallowing needs checking. Doctors should test how the person swallows and change their food.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dysphagia should be monitored and managed with swallowing assessment and dietary modification."
+        }
+      ],
+      "name": "Swallowing assessment and dietary modification",
+      "use": "To manage difficulty swallowing",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Neuroferritinopathy is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "What is the chance of my child inheriting the condition?"
+    },
+    {
+      "text": "It is thought to be fully penetrant by the age of 60, meaning that by that age, people with the mutation are expected to show signs of the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The disorder is thought to be fully penetrant by the age of 60."
+        }
+      ],
+      "q": "If I have the mutation, will I definitely get the disease?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The disease can affect a person's ability to perform daily activities, especially as it progresses.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease progressed relentlessly, becoming generalized over a 5-10 year period, eventually leading to aphonia, dysphagia and severe motor disability with subcortical/frontal cognitive dysfunction as a late feature."
+        }
+      ],
+      "title": "Work and daily activities"
+    },
+    {
+      "text": "Swallowing problems can develop. Swallowing assessment and dietary modification can be helpful.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dysphagia should be monitored and managed with swallowing assessment and dietary modification."
+        }
+      ],
+      "title": "Speech and swallowing"
+    },
+    {
+      "text": "Cognitive problems can occur in the later stages of the disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The disease progressed relentlessly, becoming generalized over a 5-10 year period, eventually leading to aphonia, dysphagia and severe motor disability with subcortical/frontal cognitive dysfunction as a late feature."
+        }
+      ],
+      "title": "Cognitive and mental health"
+    },
+    {
+      "text": "Walking unsteadily and falling often can happen early in the disease. However, most people can still move around even 20 years after the disease starts.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although unsteady gait and repeated falls may appear early in NF, , the majority of patients remain mobile even after 20 years of disease onset."
+        }
+      ],
+      "title": "Mobility"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What tests do I need to confirm the diagnosis?",
+        "What do the MRI results mean?",
+        "Is genetic testing available for my family?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the goals of treatment?",
+        "What are the side effects of the medications?",
+        "How often should I have my symptoms reviewed?"
+      ]
+    },
+    {
+      "when": "Support",
+      "qs": [
+        "What support services are available?",
+        "How can I manage the emotional impact of the diagnosis?",
+        "Who can I contact for more information?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not know if a test for ferritin in spinal fluid can track this disease. More research is needed to find out.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Additional studies are needed to establish whether CSF ferritin levels could be used as a novel biomarker for HF."
+        }
+      ]
+    },
+    {
+      "text": "The long-term response to iron-modulating therapies has yet to be studied.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although no benefit has been reported in the short term with iron-modulating therapies, the long-term response has yet to be studied."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,573 @@
+{
+  "orpha": "905",
+  "slug": "wilson-disease",
+  "name": "Wilson disease",
+  "synonyms": [
+    "Hepatolenticular degeneration"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:905",
+      "url": "https://www.orpha.net/en/disease/detail/905",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Mulligan 2020: Wilson Disease: An Overview and Approach to Management",
+      "url": "https://doi.org/10.1016/j.ncl.2020.01.005",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Roberts 2018: Update on the Diagnosis and Management of Wilson Disease",
+      "url": "https://doi.org/10.1007/s11894-018-0660-7",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Mohr 2019: Current anti-copper therapies in management of Wilson disease",
+      "url": "https://doi.org/10.21037/atm.2019.02.48",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Saroli 2019: Clinical practice guidelines in Wilson disease",
+      "url": "https://doi.org/10.21037/atm.2018.12.53",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Członkowska 2018: Wilson disease",
+      "url": "https://doi.org/10.1038/s41572-018-0018-3",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Chang 2017: The genetics of Wilson disease",
+      "url": "https://doi.org/10.1016/b978-0-444-63625-6.00003-3",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Dusek 2019: Neurologic impairment in Wilson disease",
+      "url": "https://doi.org/10.21037/atm.2019.02.43",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Teschke 2024: Wilson Disease: Copper-Mediated Cuproptosis, Iron-Related Ferroptosis, and Clinical Highlights, with Comprehensive and Critical Analysis Update",
+      "url": "https://doi.org/10.3390/ijms25094753",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Schilsky 2017: Wilson Disease: Diagnosis, Treatment, and Follow-up",
+      "url": "https://doi.org/10.1016/j.cld.2017.06.011",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Aggarwal 2018: Advances in Treatment of Wilson Disease",
+      "url": "https://doi.org/10.7916/d841881d",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Scheiber 2017: Pathogenesis of Wilson disease",
+      "url": "https://doi.org/10.1016/b978-0-444-63625-6.00005-7",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Gomes 2016: Geographic distribution of ATP7B mutations in Wilson disease",
+      "url": "https://doi.org/10.3109/03014460.2015.1051492",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Brewer 2006: Treatment of Wilson disease with ammonium tetrathiomolybdate: IV. Comparison of tetrathiomolybdate and trientine in a double-blind study of treatment of the neurologic presentation of Wilson disease",
+      "url": "https://doi.org/10.1001/archneur.63.4.521",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Saito 1987: Presenting symptoms and natural history of Wilson disease",
+      "url": "https://doi.org/10.1007/bf00716470",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Schilsky 2022: Trientine tetrahydrochloride versus penicillamine for maintenance therapy in Wilson disease (CHELATE): a randomised, open-label, non-inferiority, phase 3 trial",
+      "url": "https://doi.org/10.1016/s2468-1253(22)00270-9",
+      "kind": "study"
+    },
+    "S43": {
+      "label": "FDA label: Penicillamine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01e79d8f-8c74-4f48-b761-9f225fabf93d",
+      "kind": "label"
+    },
+    "S44": {
+      "label": "FDA label: Syprine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ed52ecf-cda9-4a06-bacc-2c2827cc8967",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Wilson disease is an inherited condition in which the body cannot remove extra copper, so it builds up in the liver, brain and other organs. It can cause liver damage, movement problems and mental health changes, but treatment can stop it getting worse.",
+    "evidence": [
+      {
+        "src": "S6",
+        "quote": "Wilson disease (WD) is a potentially treatable, inherited disorder of copper metabolism that is characterized by the pathological accumulation of copper. WD is caused by mutations in ATP7B, which encodes a transmembrane copper-transporting ATPase, leading to impaired copper homeostasis and copper overload in the liver, brain and other organs."
+      },
+      {
+        "src": "S2",
+        "quote": "Copper overload can lead to a variety of clinical presentations, including neurologic symptoms, liver failure, and/or psychiatric manifestations."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Wilson disease is an autosomal recessive disorder caused by mutations in the ATP7B gene, which impairs copper homeostasis and leads to copper overload in the liver, brain and other organs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S6",
+          "quote": "WD is caused by mutations in ATP7B, which encodes a transmembrane copper-transporting ATPase, leading to impaired copper homeostasis and copper overload in the liver, brain and other organs."
+        }
+      ]
+    },
+    {
+      "text": "The condition is potentially treatable and can be prevented from progressing if diagnosed early. Without treatment, the disease is fatal, but with proper management, most patients can lead normal lives.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Without treatment the disease is invariably fatal. Though treatments for WD have been available since the 1950s, the disease continues to be associated with considerable morbidity and mortality because of missed diagnosis, and delayed or inadequate treatment."
+        },
+        {
+          "src": "S12",
+          "quote": "The survey shows that if WD is properly treated, in most patients the liver can be stabilized, even severe neurological disability reversed, and patients can resume normal lives."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be challenging due to the wide variation in symptoms and age of onset. It typically involves a combination of clinical assessment, biochemical tests, and genetic testing of the ATP7B gene.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Due to the marked heterogeneity in age of onset and clinical presentation, the diagnosis of Wilson disease remains challenging to physicians today."
+        },
+        {
+          "src": "S6",
+          "quote": "WD is diagnosed using diagnostic algorithms that incorporate clinical symptoms and signs, measures of copper metabolism and DNA analysis of ATP7B."
+        }
+      ]
+    },
+    {
+      "text": "Treatment involves lifelong medical therapy to increase copper excretion or reduce copper uptake. The main options are copper chelators like penicillamine and trientine, and zinc salts. Liver transplantation is indicated in selected cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In all patients, lifelong medical treatment is indicated. Currently available medical regimens include the copper chelators for example D-penicillamine (DPA) or trientine (TETA), acting to increase copper excretion and zinc salts (ZS), which reduce copper uptake."
+        },
+        {
+          "src": "S6",
+          "quote": "Available treatments include chelation therapy and zinc salts, which reverse copper overload by different mechanisms. Additionally, liver transplantation is indicated in selected cases."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Worldwide: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 in 100,000"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: ATP7B."
+        }
+      ],
+      "value": "ATP7B"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "A very frequent sign",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Kayser-Fleischer ring: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Kayser-Fleischer ring"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A mutation in the ATP7B gene means the body cannot move copper out of the liver into the bile.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Wilson disease is an autosomal-recessive disorder originating from a genetic defect in the copper-transporting ATPase ATP7B that is required for biliary copper secretion and loading of ceruloplasmin with copper."
+        }
+      ]
+    },
+    {
+      "text": "Copper builds up in the liver and eventually spills over into the blood.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Copper accumulation in the liver is due to impaired biliary excretion of copper caused by the inheritable malfunctioning or missing ATP7B protein. As a result, disturbed cellular homeostasis of copper prevails within the liver. Released from the liver cells due to limited storage capacity, the toxic copper enters the circulation and arrives at other organs, causing local accumulation and cell injury."
+        }
+      ]
+    },
+    {
+      "text": "The extra copper travels to other organs, including the brain, kidneys, eyes, heart, muscles, and bones.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "This explains why copper injures not only the liver, but also the brain, kidneys, eyes, heart, muscles, and bones, explaining the multifaceted clinical features of Wilson disease."
+        }
+      ]
+    },
+    {
+      "text": "The copper damages these organs, leading to symptoms like liver disease, movement problems, and mental health changes.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Copper overload can lead to a variety of clinical presentations, including neurologic symptoms, liver failure, and/or psychiatric manifestations."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Wilson disease affects children and young adults. Hepatic and osteoarthral symptoms developed early and neurological symptoms late.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Wilson disease (WD) is an inherited neurometabolic disorder that results in excessive copper deposition in the liver and the brain, affecting children and young adults."
+        },
+        {
+          "src": "S22",
+          "quote": "The mean age at onset of the disease was 12.0 years. Hepatic and osteoarthral symptoms developed early and neurological symptoms late."
+        }
+      ],
+      "age": "Childhood and young adulthood",
+      "title": "Early onset"
+    },
+    {
+      "text": "Neurological symptoms tend to appear at an older age than liver symptoms.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Neurologic symptoms in Wilson disease (WD) appear at an older age compared to hepatic symptoms"
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Later onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver is the first organ affected, with copper building up and causing damage that can range from fatty liver to acute liver failure, hepatitis, and fibrosis.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Hepatocyte dysfunction initially manifests as steatosis and later may progress to other hepatic phenotypes such as acute liver failure, hepatitis, and fibrosis."
+        }
+      ],
+      "part": "Liver",
+      "name": "Liver"
+    },
+    {
+      "text": "In the brain, copper builds up in the basal ganglia and brainstem. These are the areas most likely to be damaged by copper. Damage there can cause different mixes of movement problems and mental health issues.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "In the brain, copper accumulates in astrocytes, leading to impairment of the blood-brain barrier and consequent damage to neurons and oligodendrocytes. Basal ganglia and brainstem are the brain regions with highest susceptibility to copper toxicity and their lesions lead to various combinations of movement and psychiatric disorders."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Copper can build up in the eyes. It forms golden-brown rings in the clear front part of the eye. These rings are called Kayser-Fleischer rings. They do not cause symptoms. They are found in all people with brain symptoms. They are also found in some people with no symptoms or only liver symptoms.",
+      "evidence": [
+        {
+          "src": "S43",
+          "quote": "Copper is also deposited as characteristic, asymptomatic, golden-brown Kayser-Fleischer rings in the corneas of all patients with cerebral symptomatology and some patients who are either asymptomatic or manifest only hepatic symptomatology."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Other organs that can be affected include the kidneys, bones, and heart.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "This explains why copper injures not only the liver, but also the brain, kidneys, eyes, heart, muscles, and bones, explaining the multifaceted clinical features of Wilson disease."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Other organs"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Treatment must be checked at regular times. This includes a physical check, liver blood tests, blood counts, and tests for how the body handles copper.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Treatment monitoring must be done at regular intervals and includes clinical evaluation, liver tests and blood counts, and copper metabolic parameters."
+        }
+      ],
+      "organ": "General",
+      "test": "Clinical evaluation, liver tests, blood counts, and copper metabolic parameters",
+      "who": "Patients on treatment",
+      "start": "After diagnosis",
+      "repeat": "At regular intervals"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Wilson disease is often diagnosed late. It is diagnosed using set steps. These steps use symptoms and signs, tests for how the body handles copper, and DNA tests of the ATP7B gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is often a delay in diagnosis of Wilson disease, and awareness of the diagnosis and management is important because of the treatable nature of this condition."
+        },
+        {
+          "src": "S6",
+          "quote": "WD is diagnosed using diagnostic algorithms that incorporate clinical symptoms and signs, measures of copper metabolism and DNA analysis of ATP7B."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing for the ATP7B gene is the most sensitive confirmatory test, but it can be difficult because there are many different mutations.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Direct sequencing of the ATP7B gene is the most sensitive and widely used confirmatory testing method, and concurrent biochemical testing improves diagnostic accuracy."
+        },
+        {
+          "src": "S14",
+          "quote": "However, owing to the large gene size and vast diversity in the mutations, genetic testing can be time-consuming and tedious."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Several other conditions can look like Wilson disease. The diagnosis can be confirmed if a blood test for the copper-carrying protein ceruloplasmin is low, or if Kayser-Fleischer rings are present.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Several disorders have been identified which might qualify as WD-mimics."
+        },
+        {
+          "src": "S43",
+          "quote": "The diagnosis, if suspected on the basis of family or individual history or physical examination, can be confirmed if the plasma copper-protein ceruloplasmin ** is 250 mcg/g dry weight) or Kayser- Fleischer rings are present."
+        }
+      ],
+      "name": "Other liver and neurological conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Penicillamine is used to treat Wilson disease. It is a drug that often causes side effects. Some of these side effects can be life-threatening.",
+      "evidence": [
+        {
+          "src": "S43",
+          "quote": "Penicillamine capsules are indicated in the treatment of Wilson's disease, cystinuria, and in patients with severe, active rheumatoid arthritis who have failed to respond to an adequate trial of conventional therapy."
+        },
+        {
+          "src": "S43",
+          "quote": "Penicillamine is a drug with a high incidence of untoward reactions, some of which are potentially fatal."
+        }
+      ],
+      "name": "Penicillamine",
+      "use": "To treat Wilson's disease",
+      "watch": "High incidence of untoward reactions, some of which are potentially fatal.",
+      "standing": "Approved"
+    },
+    {
+      "text": "Syprine is used to treat people with Wilson disease who cannot take penicillamine.",
+      "evidence": [
+        {
+          "src": "S44",
+          "quote": "SYPRINE is indicated in the treatment of patients with Wilson's disease who are intolerant of penicillamine."
+        }
+      ],
+      "name": "Trientine (Syprine)",
+      "use": "To treat patients with Wilson's disease who are intolerant of penicillamine",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Zinc salts reduce how much copper the body takes in. The European Society for Paediatric Gastroenterology, Hepatology and Nutrition prefers zinc over drugs that remove copper during the maintenance phase and for people with no symptoms.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "zinc salts (ZS), which reduce copper uptake."
+        },
+        {
+          "src": "S5",
+          "quote": "ESPGHAN favors zinc over chelators in maintenance phase and for asymptomatic patients."
+        }
+      ],
+      "name": "Zinc salts",
+      "use": "To reduce copper uptake, for maintenance or in people without symptoms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Tetrathiomolybdate is a newer drug that removes copper. It is being tested in clinical trials. A double-blind study found it was a better choice than trientine for keeping brain and nerve function stable in people who have nerve symptoms.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Tetrathiomolybdate is a better choice than trientine for preserving neurologic function in patients who present with neurologic disease."
+        },
+        {
+          "src": "S6",
+          "quote": "New agents, such as tetrathiomolybdate salts, are currently being investigated in clinical trials"
+        }
+      ],
+      "name": "Tetrathiomolybdate",
+      "use": "To treat the neurologic presentation of Wilson disease",
+      "watch": "It is still being studied in clinical trials.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Wilson disease is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "It is recommended to screen first-degree relatives (parents, siblings, and children) of someone with Wilson disease, as they may be carriers or have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Screening of first-degree relatives differs in modality: clinical and genetic testing in AASLD and ESPGHAN, versus genetic testing alone in EASL."
+        }
+      ],
+      "q": "Should my family be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "With proper treatment, most people with Wilson disease can resume normal lives.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The survey shows that if WD is properly treated, in most patients the liver can be stabilized, even severe neurological disability reversed, and patients can resume normal lives."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "A low-copper diet is part of the treatment. This means avoiding foods high in copper, such as chocolate, nuts, shellfish, and liver.",
+      "evidence": [
+        {
+          "src": "S43",
+          "quote": "The first objective is attained by a daily diet that contains no more than one or two milligrams of copper. Such a diet should exclude, most importantly, chocolate, nuts, shellfish, mushrooms, liver, molasses, broccoli, and cereals and dietary supplements enriched with copper"
+        }
+      ],
+      "title": "Diet"
+    },
+    {
+      "text": "Regular check-ups and blood tests are essential to monitor the treatment and make sure the copper levels are under control.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Treatment monitoring must be done at regular intervals and includes clinical evaluation, liver tests and blood counts, and copper metabolic parameters."
+        }
+      ],
+      "title": "Monitoring"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Which treatment is best for maintenance?",
+      "a": {
+        "text": "Some guidelines favor zinc over chelators for maintenance treatment and for people who have not yet developed symptoms.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "ESPGHAN favors zinc over chelators in maintenance phase and for asymptomatic patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "A randomised trial found that trientine tetrahydrochloride was non-inferior to penicillamine as oral maintenance therapy in adults with Wilson disease.",
+        "evidence": [
+          {
+            "src": "S23",
+            "quote": "The efficacy of TETA4 as oral maintenance therapy was non-inferior to penicillamine and well tolerated in adults with Wilson disease."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the best treatment plan for my child's specific symptoms?",
+        "How often will we need to have blood tests and check-ups?",
+        "What are the signs that the treatment is working, and what should we watch out for?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the possible side effects of this medication, and how can we manage them?",
+        "Are there any foods or activities we should avoid?",
+        "What should we do if my child's symptoms get worse?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Should my other children and I be tested for Wilson disease?",
+        "What are the chances of my future children having this condition?",
+        "Is there a support group or more information you can recommend?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet fully understood why some people with the same genetic mutation have very different symptoms, or why the disease starts at different ages.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Wilson disease has poor genotype-phenotype correlation, although a few possible modifiers have been proposed."
+        }
+      ]
+    },
+    {
+      "text": "Newer treatments, like tetrathiomolybdate, are currently being investigated in clinical trials.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "New agents, such as tetrathiomolybdate salts, are currently being investigated in clinical trials"
+        }
+      ]
+    }
+  ]
+}

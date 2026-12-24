@@ -1,0 +1,782 @@
+{
+  "orpha": "99828",
+  "slug": "dengue-fever",
+  "name": "Dengue fever",
+  "synonyms": [
+    "DF",
+    "Dengue virus infection"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:99828",
+      "url": "https://www.orpha.net/en/disease/detail/99828",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Yang 2025: Dengue virus infection: A systematic review of pathogenesis, diagnosis and management",
+      "url": "https://doi.org/10.1016/j.jiph.2025.102982",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Shamim 2010: Frequency, pattern and management of acute abdomen in dengue fever in Karachi, Pakistan",
+      "url": "https://doi.org/10.1016/s1015-9584(10)60019-x",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Kumar 2009: Intracranial hemorrhage in dengue fever: management and outcome: a series of 5 cases and review of literature",
+      "url": "https://doi.org/10.1016/j.surneu.2009.01.021",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Wright 2012: Update: The diagnosis and management of dengue virus infection in North America",
+      "url": "https://doi.org/10.1016/j.diagmicrobio.2012.03.021",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Das 2022: Severe Thrombocytopenia Associated with Dengue Fever: An Evidence-Based Approach to Management of Thrombocytopenia",
+      "url": "https://doi.org/10.1155/2022/3358325",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Matusali 2020: Performance of rapid tests in the management of dengue fever imported cases in Lazio, Italy 2014-2019",
+      "url": "https://doi.org/10.1016/j.ijid.2020.07.008",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Muller 2017: Clinical and Laboratory Diagnosis of Dengue Virus Infection",
+      "url": "https://doi.org/10.1093/infdis/jiw649",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Bhatt 2021: Current Understanding of the Pathogenesis of Dengue Virus Infection",
+      "url": "https://doi.org/10.1007/s00284-020-02284-w",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Malavige 2017: Pathogenesis of vascular leak in dengue virus infection",
+      "url": "https://doi.org/10.1111/imm.12748",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Khetarpal 2016: Dengue Fever: Causes, Complications, and Vaccine Strategies",
+      "url": "https://doi.org/10.1155/2016/6803098",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Tian 2019: Human T Cell Response to Dengue Virus Infection",
+      "url": "https://doi.org/10.3389/fimmu.2019.02125",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Trivedi 2022: Neurological Complications of Dengue Fever",
+      "url": "https://doi.org/10.1007/s11910-022-01213-7",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Khanam 2022: Immune-Mediated Pathogenesis in Dengue Virus Infection",
+      "url": "https://doi.org/10.3390/v14112575",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Schmidt 2011: Population density, water supply, and the risk of dengue fever in Vietnam: cohort study and spatial analysis",
+      "url": "https://doi.org/10.1371/journal.pmed.1001082",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Gordon 2019: Prior dengue virus infection and risk of Zika: A pediatric cohort in Nicaragua",
+      "url": "https://doi.org/10.1371/journal.pmed.1002726",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Basurko 2009: Maternal and fetal consequences of dengue fever during pregnancy",
+      "url": "https://doi.org/10.1016/j.ejogrb.2009.06.028",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Balmaseda 2003: Diagnosis of dengue virus infection by detection of specific immunoglobulin M (IgM) and IgA antibodies in serum and saliva",
+      "url": "https://doi.org/10.1128/cdli.10.2.317-322.2003",
+      "kind": "study"
+    },
+    "S27": {
+      "label": "Alera 2016: Incidence of Dengue Virus Infection in Adults and Children in a Prospective Longitudinal Cohort in the Philippines",
+      "url": "https://doi.org/10.1371/journal.pntd.0004337",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Sahu 2014: Neurologic complications in dengue virus infection: a prospective cohort study",
+      "url": "https://doi.org/10.1212/wnl.0000000000000935",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "Patel 2023: Clinical Safety Experience of TAK-003 for Dengue Fever: A New Tetravalent Live Attenuated Vaccine Candidate",
+      "url": "https://doi.org/10.1093/cid/ciac418",
+      "kind": "study"
+    },
+    "S31": {
+      "label": "Rathore 2022: Maternal and foetal-neonatal outcomes of dengue virus infection during pregnancy",
+      "url": "https://doi.org/10.1111/tmi.13783",
+      "kind": "study"
+    },
+    "S33": {
+      "label": "Castro 2011: Modulation of cytokine and cytokine receptor/antagonist by treatment with doxycycline and tetracycline in patients with dengue fever",
+      "url": "https://doi.org/10.1155/2011/370872",
+      "kind": "study"
+    },
+    "S35": {
+      "label": "NCT07112846: Prospective Clinical Registry for Evaluation of Exanthematous Infections and Coinfections",
+      "url": "https://clinicaltrials.gov/study/NCT07112846",
+      "kind": "trial"
+    },
+    "S38": {
+      "label": "NCT06579755: A Study of Dengue Tetravalent Vaccine (TDV) in Adults (Age 45 to 60 and >60 to 79 Years)",
+      "url": "https://clinicaltrials.gov/study/NCT06579755",
+      "kind": "trial"
+    },
+    "S42": {
+      "label": "NCT04597437: Zanamivir Treatment of Vascular Permeability in Dengue (ZAP-DENGUE)",
+      "url": "https://clinicaltrials.gov/study/NCT04597437",
+      "kind": "trial"
+    },
+    "S43": {
+      "label": "FDA label: GUNA-POLYARTHRITIS",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=394cd041-ab9d-4d25-aa42-b2ebbdfabec0",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Dengue is a mosquito-borne infection that causes fever and headache. It can progress to a severe form with bleeding and shock.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Dengue is a mosquito-transmitted infection that poses significant global health risks for travelers and individuals living in the tropics and subtropics."
+      },
+      {
+        "src": "S13",
+        "quote": "Dengue disease varies from mild fever to severe conditions of dengue hemorrhagic fever and shock syndrome."
+      },
+      {
+        "src": "S1",
+        "quote": "Fever: Very frequent (99-80%)."
+      },
+      {
+        "src": "S1",
+        "quote": "Headache: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dengue is caused by four serotypes of the dengue virus, transmitted by Aedes mosquitoes. Most infections are mild or asymptomatic, but about 5% develop a severe form. The critical phase of vascular leak typically occurs 3 to 6 days after illness onset and lasts 24 to 48 hours.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "It is caused by any of the 4 serotypes of dengue virus and is transmitted within humans through female Aedes mosquitoes."
+        },
+        {
+          "src": "S19",
+          "quote": "While the majority of DENV infections are mild or asymptomatic, approximately 5% of the cases develop a severe form of the disease that is mainly attributed to sequential infection with different DENV serotypes."
+        },
+        {
+          "src": "S12",
+          "quote": "Vascular leak typically becomes clinically evident 3-6 days after the onset of illness, which is known as the critical phase. This critical phase follows the period of peak viraemia, and lasts for 24-48 hr and usually shows rapid and complete reversal"
+        }
+      ]
+    },
+    {
+      "text": "No antiviral drug has been shown to work for dengue. Care is supportive: fluids are given to match the person's condition, vital signs are watched closely, and blood products are used carefully in severe cases. Giving platelets has not been shown to reduce serious bleeding or raise the platelet count.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Despite its impact, no specific antiviral treatments exist, and accurate diagnosis is critical for effective management."
+        },
+        {
+          "src": "S3",
+          "quote": "clinical management remains supportive, focusing on fluid resuscitation tailored to the patient's clinical status, close monitoring of vital signs, and judicious use of blood products for severe cases."
+        },
+        {
+          "src": "S8",
+          "quote": "In the setting of dengue, platelet transfusions as a treatment for thrombocytopenia have no clear benefits in reduction of severe bleeding or improvement of the platelet count."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis relies on detecting viral NS1 antigen or specific antibodies (IgM/IgG). Rapid diagnostic tests are useful for preliminary screening but confirmatory tests are necessary. Cross-reactivity with other flaviviruses can complicate diagnosis.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The combined use of NS1 and IgM/IgG RDT for the detection of acute dengue cases resulted in an overall sensitivity and specificity of 87.2% and 97.9% for Colorimetric RDT, 96.2% and 96.2% for Fluorimetric RDT."
+        },
+        {
+          "src": "S9",
+          "quote": "Confirmatory tests are, however, necessary to rule in or rule out dengue fever diagnosis."
+        },
+        {
+          "src": "S10",
+          "quote": "cross-reactivity of antibody responses among the flaviviruses has been a confounding issue in providing a differential diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "In one hospital study, 45 of the people followed developed neurological complications, an incidence of 9.26%. These included central and peripheral nervous system involvement. If a patient becomes disoriented during recovery, doctors need to consider a brain bleed, which needs immediate attention.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "Forty-five patients developed neurologic complications. Of these, 28 patients had CNS and 17 had peripheral nervous system (PNS) involvement, representing an incidence rate for neurologic complications of 9.26%."
+        },
+        {
+          "src": "S5",
+          "quote": "High index of suspicion in dengue is required especially during convalescence in those patients who are disoriented and have altered sensorium."
+        },
+        {
+          "src": "S5",
+          "quote": "It needs immediate attention and investigation."
+        }
+      ]
+    },
+    {
+      "text": "Dengue in pregnancy is linked to higher risks of stillbirth, neonatal death, and maternal death. In one study, 41% of pregnant women with dengue had premature labour.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "DENV infection in pregnancy was associated with an increased risk of maternal mortality (OR = 4.14 [95% CI, 1.17-14.73]), stillbirth (OR = 2.71 [95% CI, 1.44-5.10]), and neonatal deaths (OR = 3.03 [95% CI, 1.17-7.83]) compared with pregnant women without DENV infection."
+        },
+        {
+          "src": "S23",
+          "quote": "The principal maternal consequences were: premature labour (41%), premature birth (9.6%), haemorrhage during labour (9.3%: 5 cases) and retroplacental haematoma (1.9%: 1 case)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Global incidence",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The four dengue virus (DENV) serotypes (1-4) cause the most common mosquito-borne viral disease of humans, with 3 billion people at risk for infection and up to 100 million cases each year"
+        }
+      ],
+      "value": "Up to 100 million cases per year"
+    },
+    {
+      "text": "Severe disease risk",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "approximately 5% of the cases develop a severe form of the disease that is mainly attributed to sequential infection with different DENV serotypes"
+        }
+      ],
+      "value": "About 5%"
+    },
+    {
+      "text": "Neurological complications",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "representing an incidence rate for neurologic complications of 9.26%."
+        }
+      ],
+      "value": "9.26% of cases"
+    },
+    {
+      "text": "Vaccine availability",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Recently, Sanofi Pasteur's chimeric live-attenuated dengue vaccine candidate has been approved in Mexico, Brazil, and Philippines for usage in adults between 9 and 45 years of age."
+        }
+      ],
+      "value": "Approved in some countries"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Disorientation or altered sensorium during convalescence should not be mistaken for fever delirium and needs immediate attention and investigation.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "High index of suspicion in dengue is required especially during convalescence in those patients who are disoriented and have altered sensorium. It should not be misinterpreted as fever delirium or toxic encephalopathy. It needs immediate attention and investigation."
+        }
+      ],
+      "sign": "Disorientation or altered sensorium during recovery"
+    },
+    {
+      "text": "Acute neuromuscular weakness during or within two weeks of remission from dengue must be screened for acute inflammatory demyelinating polyneuropathy, hypokalemic paralysis, or acute myositis.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "any patient developing acute neuromuscular weakness during the course or within a fortnight of remission from dengue fever must be screened for acute inflammatory demyelinating polyneuropathy (AIDP), hypokalemic paralysis, or acute myositis."
+        }
+      ],
+      "sign": "Acute muscle weakness during or after dengue"
+    }
+  ],
+  "how": [
+    {
+      "text": "An infected Aedes mosquito bites a person and transmits the dengue virus.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "It is caused by any of the 4 serotypes of dengue virus and is transmitted within humans through female Aedes mosquitoes."
+        }
+      ]
+    },
+    {
+      "text": "Dengue illness can be mild, like a simple fever. It can also be very serious. Severe forms include dengue haemorrhagic fever and shock syndrome.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Dengue disease varies from mild fever to severe conditions of dengue hemorrhagic fever and shock syndrome."
+        }
+      ]
+    },
+    {
+      "text": "In some people, the immune response triggers inflammation that damages blood vessel walls, leading to increased vascular permeability.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Fcγ receptor-mediated antibody-dependent enhancement (ADE) results in release of cytokines from immune cells leading to vascular endothelial cell dysfunction and increased vascular permeability."
+        }
+      ]
+    },
+    {
+      "text": "In severe dengue, the lining of the blood vessels does not work properly. This causes fluid to leak out of the vessels. This leak is the key feature of the serious disease.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Endothelial dysfunction leading to vascular leak is the hallmark of severe dengue."
+        }
+      ]
+    },
+    {
+      "text": "Bleeding can occur in the gums, nose, or brain.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Gingival bleeding: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Epistaxis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral hemorrhage: Occasional (29-5%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Dengue can affect people of all ages. In areas with high transmission, it is mainly a disease of children, with symptomatic cases rare in people over 15.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: All ages."
+        },
+        {
+          "src": "S27",
+          "quote": "Our findings demonstrate that dengue is primarily a pediatric disease in areas with high force of infection."
+        },
+        {
+          "src": "S27",
+          "quote": "However, in subjects >15 years old, only one symptomatic infection occurred whereas 27 subclinical infections were identified."
+        }
+      ],
+      "age": "All ages",
+      "title": "All ages"
+    },
+    {
+      "text": "In hyperendemic areas, the average age of dengue can increase if the force of infection decreases over time, as is occurring in some countries.",
+      "evidence": [
+        {
+          "src": "S27",
+          "quote": "However, the average age of dengue could increase if force of infection decreases over time, as is occurring in some hyperendemic countries such as Thailand."
+        }
+      ],
+      "age": "Increasing in some areas",
+      "title": "Increasing in some areas"
+    }
+  ],
+  "body": [
+    {
+      "text": "Fever and headache are very frequent. Skin rash is frequent. Bleeding from gums, nose, or skin (petechiae) can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Fever: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Headache: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Skin rash: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Gingival bleeding: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Epistaxis: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Petechiae: Occasional (29-5%)."
+        }
+      ],
+      "part": "General",
+      "name": "General"
+    },
+    {
+      "text": "Abdominal pain, nausea, vomiting, and diarrhea can occur. Acute cholecystitis, appendicitis, and pancreatitis have been reported.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abdominal pain: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nausea and vomiting: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Diarrhea: Occasional (29-5%)."
+        },
+        {
+          "src": "S4",
+          "quote": "These included 26 cases of acute cholecystitis, 7 cases of acute appendicitis, 7 cases of nonspecific peritonitis, and 3 cases of acute pancreatitis."
+        }
+      ],
+      "part": "Gastrointestinal",
+      "name": "Gastrointestinal"
+    },
+    {
+      "text": "Neurological complications involve the central or peripheral nervous system. Intracranial hemorrhage is uncommon.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "A myriad of neurological syndromes has been described as a result of the involvement of the CNS, the peripheral nervous system (PNS), or both."
+        },
+        {
+          "src": "S5",
+          "quote": "We discuss the management of 5 uncommon cases of intracranial hemorrhage in dengue."
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    },
+    {
+      "text": "Low platelet counts (thrombocytopenia) and low white blood cell counts (leukopenia) are occasional.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Thrombocytopenia: Occasional (29-5%). Leukopenia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    },
+    {
+      "text": "Low blood pressure (hypotension) and an enlarged liver (hepatomegaly) can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotension: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatomegaly: Occasional (29-5%)."
+        }
+      ],
+      "part": "Circulatory and liver",
+      "name": "Circulatory and liver"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Rapid diagnostic tests can be used for preliminary screening. Confirmatory tests are needed to rule in or rule out dengue.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The use of rapid diagnostic tests (RDTs) may be of help as a preliminary user-friendly quick assay to facilitate dengue diagnosis"
+        },
+        {
+          "src": "S9",
+          "quote": "Confirmatory tests are, however, necessary to rule in or rule out dengue fever diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "Cross-reactivity with other flaviviruses, such as Zika, can cause false-positive antibody results. NS1 is the most reliable marker of acute infection. IgM can be falsely positive in other infections.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "NS1 was the most reliable marker of acute infection, while IgM resulted falsely positive in nine samples, including sera derived from 2 Zika and 4 non-arbovirus infected patients."
+        },
+        {
+          "src": "S10",
+          "quote": "cross-reactivity of antibody responses among the flaviviruses has been a confounding issue in providing a differential diagnosis."
+        }
+      ]
+    },
+    {
+      "text": "There is no single definitive diagnostic biomarker present across the entire period of illness, particularly in secondary infections. Salivary IgM has been shown to be a useful diagnostic marker with sensitivity of 90.3% and specificity of 92.0%.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "there is no single, definitive diagnostic biomarker that is present across the entire period of patient presentation, particularly in those experiencing a secondary dengue infection."
+        },
+        {
+          "src": "S24",
+          "quote": "resulting in a sensitivity of 90.3% and a specificity of 92.0% and demonstrating that salivary IgM is a useful diagnostic marker for DEN infection."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Dengue can be mistaken for chikungunya, measles, and rubella. The similar symptoms make differential diagnosis challenging, especially in areas where multiple diseases are present.",
+      "evidence": [
+        {
+          "src": "S35",
+          "quote": "These diseases present overlapping clinical symptoms, and their differential diagnosis is often challenging, which, in a context of dengue and Chikungunya epidemics like the current one, may lead to underreporting of diseases such as measles and rubella."
+        }
+      ],
+      "name": "Chikungunya, measles, rubella"
+    },
+    {
+      "text": "Testing for the NS1 protein was the most reliable way to detect a new infection. The IgM antibody test gave wrong positive results in nine samples. These included blood from two people with Zika and four people with other non-arbovirus infections.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "NS1 was the most reliable marker of acute infection, while IgM resulted falsely positive in nine samples, including sera derived from 2 Zika and 4 non-arbovirus infected patients."
+        }
+      ],
+      "name": "Zika virus"
+    },
+    {
+      "text": "If someone in an area where dengue is common has a fever with confusion or brain inflammation, dengue should be considered alongside other causes of brain inflammation, including autoimmune and SARS-CoV2-related conditions.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "DENV encephalopathy and encephalitis should be considered in the differential diagnosis of other acute febrile encephalopathies, autoimmune encephalitides, and in cases of encephalopathy/encephalitis related to SARS-CoV2 infection, especially in dengue-endemic areas."
+        }
+      ],
+      "name": "Other encephalopathies"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Care is supportive. Fluids are given to match the person's condition, vital signs are watched closely, and blood products are used carefully in severe cases.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "clinical management remains supportive, focusing on fluid resuscitation tailored to the patient's clinical status, close monitoring of vital signs, and judicious use of blood products for severe cases."
+        }
+      ],
+      "name": "Supportive care (fluids, monitoring)",
+      "use": "Supportive management of dengue",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "A study called ZAP-DENGUE is testing zanamivir. It is a small, randomised trial where some people get the drug and others get a dummy treatment. No one knows which they are getting. The drug is given through a vein for five days. The goal is to see if it is safe and works for vascular permeability syndrome. This condition is the main reason people die from dengue fever.",
+      "evidence": [
+        {
+          "src": "S42",
+          "quote": "ZAP-DENGUE is a pilot randomized, double-blind, placebo-controlled evaluation of the safety and efficacy of five days of intravenous zanamivir treatment to treat vascular permeability syndrome which is the main cause of death in dengue fever."
+        }
+      ],
+      "name": "Zanamivir",
+      "use": "For vascular permeability syndrome in dengue",
+      "watch": "Pilot study. Safety and efficacy not yet established.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Sanofi Pasteur's chimeric live-attenuated dengue vaccine has been approved in Mexico, Brazil, and the Philippines for use in people aged 9 to 45.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Recently, Sanofi Pasteur's chimeric live-attenuated dengue vaccine candidate has been approved in Mexico, Brazil, and Philippines for usage in adults between 9 and 45 years of age."
+        }
+      ],
+      "name": "Sanofi Pasteur chimeric live-attenuated dengue vaccine",
+      "use": "Prevention of dengue in people aged 9 to 45",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "TAK-003 is a tetravalent live-attenuated dengue vaccine candidate. It has shown efficacy in an ongoing phase 3 trial in children and adolescents. It was well tolerated in people aged 4 to 60, whether or not they had had dengue before.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "TAK-003, a dengue tetravalent vaccine, has demonstrated efficacy in an ongoing phase 3 trial in children and adolescents living in dengue-endemic areas, with an acceptable safety profile in both dengue-naive and dengue-exposed individuals."
+        },
+        {
+          "src": "S29",
+          "quote": "No important safety risks were identified, and TAK-003 was well tolerated irrespective of age, gender, or baseline dengue serostatus in recipients aged 4-60 years."
+        }
+      ],
+      "name": "TAK-003",
+      "use": "Prevention of dengue in children and adolescents",
+      "watch": "Ongoing phase 3 trial. Not yet approved.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Dengue is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is dengue inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Dengue in pregnancy is linked to higher risks of stillbirth, neonatal death, and maternal death. Pregnant women should be considered an at-risk group for dengue management.",
+      "evidence": [
+        {
+          "src": "S31",
+          "quote": "DENV infection in pregnancy was associated with an increased risk of maternal mortality (OR = 4.14 [95% CI, 1.17-14.73]), stillbirth (OR = 2.71 [95% CI, 1.44-5.10]), and neonatal deaths (OR = 3.03 [95% CI, 1.17-7.83]) compared with pregnant women without DENV infection."
+        },
+        {
+          "src": "S31",
+          "quote": "Hence, pregnant women should be considered an at-risk population for dengue management programmes."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Dengue is a significant risk for travelers to tropical and subtropical regions. It is now the most common cause of febrile illness in travelers.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Dengue is a mosquito-transmitted infection that poses significant global health risks for travelers and individuals living in the tropics and subtropics."
+        },
+        {
+          "src": "S7",
+          "quote": "dengue now ranking as the most common cause of febrile illness in travelers."
+        }
+      ],
+      "title": "Travel"
+    },
+    {
+      "text": "Improving water supply and vector control in areas with critical human population density for dengue transmission could increase the efficiency of control efforts. Aedes mosquitoes often breed in water storage containers used by households without tap water.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "Aedes aegypti, the major vector of dengue viruses, often breeds in water storage containers used by households without tap water supply"
+        },
+        {
+          "src": "S21",
+          "quote": "Improving water supply and vector control in areas with a human population density critical for dengue transmission could increase the efficiency of control efforts."
+        }
+      ],
+      "title": "Prevention"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is dengue primarily a pediatric or adult disease?",
+      "a": {
+        "text": "In areas with high transmission, dengue is mainly a disease of children. In one study in the Philippines, symptomatic cases were rare in people over 15.",
+        "evidence": [
+          {
+            "src": "S27",
+            "quote": "Our findings demonstrate that dengue is primarily a pediatric disease in areas with high force of infection."
+          },
+          {
+            "src": "S27",
+            "quote": "However, in subjects >15 years old, only one symptomatic infection occurred whereas 27 subclinical infections were identified."
+          }
+        ]
+      },
+      "b": {
+        "text": "The average age of dengue could rise if the force of infection falls over time. This is happening in some hyperendemic countries. Dengue now also happens more often in older people.",
+        "evidence": [
+          {
+            "src": "S27",
+            "quote": "However, the average age of dengue could increase if force of infection decreases over time, as is occurring in some hyperendemic countries such as Thailand."
+          },
+          {
+            "src": "S38",
+            "quote": "Researchers have seen that dengue fever now also happens more often in elderly persons."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of dengue test was done, and does it need confirmation?",
+        "Is this a first or second dengue infection, and does that change the risk?",
+        "What symptoms should we watch for that would mean the illness is getting worse?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How much fluid should we give, and how do we know if it is too much or too little?",
+        "When would platelet transfusion or blood products be needed?",
+        "What pain relief is safe to use, and which ones should be avoided?"
+      ]
+    },
+    {
+      "when": "After recovery",
+      "qs": [
+        "How long should we watch for neurological or other late complications?",
+        "Is there a vaccine that is suitable for our family, and when should it be given?",
+        "What steps can we take at home to prevent mosquito bites and protect others?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "No single test marker is present throughout the whole illness, especially in a second dengue infection. There are also no reliable markers that predict whether the disease will become severe.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "there is no single, definitive diagnostic biomarker that is present across the entire period of patient presentation, particularly in those experiencing a secondary dengue infection."
+        },
+        {
+          "src": "S10",
+          "quote": "especially in the absence of reliable biomarkers that provide an effective prognostic indicator of severe disease progression."
+        }
+      ]
+    },
+    {
+      "text": "The impact of the limited application of the dengue vaccine to the public health system needs to be evaluated. The possible immunological mechanisms of cross-protection between dengue and Zika, and whether dengue immunity modulates other Zika outcomes, are not yet fully understood.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "The impact of its limited application to the public health system needs to be evaluated."
+        },
+        {
+          "src": "S22",
+          "quote": "More research is needed to address the possible immunological mechanism(s) of cross-protection between ZIKV and DENV and whether DENV immunity also modulates other ZIKV infection outcomes such as neurological or congenital syndromes."
+        }
+      ]
+    },
+    {
+      "text": "Gaps persist in the understanding of dengue disease pathogenesis, and further investigations are warranted.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Although several risk factors associated with disease progression have been proposed, gaps persist in the understanding of the disease pathogenesis and further investigations are warranted."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "orpha": "1993",
+  "slug": "pai-syndrome",
+  "name": "Pai syndrome",
+  "synonyms": [
+    "Median cleft of the upper lip-corpus callosum lipoma-midline facial cutaneous polyps syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1993",
+      "url": "https://www.orpha.net/en/disease/detail/1993",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Blouet 2014: Pai syndrome: challenging prenatal diagnosis and management",
+      "url": "https://doi.org/10.1007/s00247-014-2966-4",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Morice 2019: Diagnostic criteria in Pai syndrome: results of a case series and a literature review",
+      "url": "https://doi.org/10.1016/j.ijom.2018.08.010",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Olivero 2020: Pai syndrome: a review",
+      "url": "https://doi.org/10.1007/s00381-020-04788-z",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Lehalle 2022: Toward clinical and molecular dissection of frontonasal dysplasia with facial skin polyps: From Pai syndrome to differential diagnosis through a series of 27 patients",
+      "url": "https://doi.org/10.1002/ajmg.a.62739",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Imai 2019: Mental Development and Surgical Prognosis of Pai Syndrome: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1177/1055665618771419",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Pai syndrome is a rare developmental condition that affects the midline of the face and brain. It can cause a cleft in the upper lip, small skin growths on the nose or forehead, and a fatty lump near the brain's corpus callosum.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Pai syndrome is a rare disorder that includes midline cleft lip, pericallosal lipoma and cutaneous polyp of the face."
+      },
+      {
+        "src": "S4",
+        "quote": "Pai syndrome is a rare idiopathic developmental condition characterized by midline craniofacial abnormalities."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Pai syndrome is a rare condition. It is a syndromic form of frontonasal dysplasia. It was first described as a combination of a complete cleft in the middle of the lip, skin polyps, and midline fatty lumps in the central nervous system. However, most patients do not have all three features. Instead, they show a wide range of physical differences.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pai syndrome is a rare condition, defined as a syndromic form of frontonasal dysplasia."
+        },
+        {
+          "src": "S4",
+          "quote": "It was first described by Pai et al. as “an unusual combination of three rare developmental anomalies: complete median cleft lip, cutaneous polyps, and midline lipomas of the central nervous system”."
+        },
+        {
+          "src": "S3",
+          "quote": "However, only a few patients present with the full triad, and most exhibit a wide spectrum of phenotypic variability."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no agreement on the diagnostic criteria for Pai syndrome. A study proposed a definition. It needs a birth defect of the nose and/or forehead skin, and/or a polyp in the front part of the gum. It also needs at least one other feature, such as a cleft in the middle of the lip or a fatty lump near the corpus callosum. This broad definition matched 91.6% of patients in the literature.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is no consensus regarding the diagnostic criteria of Pai syndrome up to date."
+        },
+        {
+          "src": "S3",
+          "quote": "The proposed definition of Pai syndrome is the association of (1) a congenital nasal and/or mediofrontal skin mass and/or a mid-anterior alveolar process polyp as a mandatory criterion, and at least one of the following criteria: (2) midline cleft lip and/or midline alveolar cleft, and/or (3) a pericallosal lipoma or interhemispheric lipoma in the case of corpus callosum dysgenesis."
+        },
+        {
+          "src": "S4",
+          "quote": "Overall, the most inclusive definition is the one given by Morice et al. where 91.6% of the patients matched the diagnostic criteria."
+        }
+      ]
+    },
+    {
+      "text": "Pai syndrome is usually diagnosed at birth, though it can be suspected during pregnancy using ultrasound and MRI. The condition is often underestimated in incidence. Patients require a multidisciplinary follow-up involving maxillofacial, neurosurgeons, plastics, ENT, pediatricians, pediatric neurologists, and geneticists to manage physical and neuropsychological development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is usually diagnosed at birth, and its incidence is often underestimated."
+        },
+        {
+          "src": "S2",
+          "quote": "We report a case of prenatal diagnosis using sonography and MRI."
+        },
+        {
+          "src": "S4",
+          "quote": "These patients need to be followed up in their physical and neuropsychological development, and this ideally requires a multidisciplinary approach with surgeons (maxillofacial, neurosurgeons, plastics, ENT), the pediatrician and pediatric neurologist, and a geneticist."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 in 1,000,000"
+    },
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "value": "Antenatal, Neonatal"
+    },
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        }
+      ],
+      "value": "Unknown"
+    },
+    {
+      "text": "Full triad",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Only 23 of 67 patients presented the full triad as historically described by Pai et al. (1987)."
+        }
+      ],
+      "value": "23 of 67"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During the fourth week of pregnancy, the embryological development of the lip begins. The midline is a structural point that joins individual parts in a fusion process.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The embryological development of the lip starts at the 4th week of gestation."
+        },
+        {
+          "src": "S4",
+          "quote": "The midline lies at a structural nexus that unites individual elements, in a fusion process."
+        }
+      ]
+    },
+    {
+      "text": "Problems with the midline joining process can lead to many different signs and conditions. These are all part of the frontonasal dysplasia group. One idea is that a median lip cleft happens because the middle layer of tissue does not grow into the front of the palate enough.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Defects at this point can result in a diverse range of phenotypes and clinical entities that are included in the FND spectrum."
+        },
+        {
+          "src": "S4",
+          "quote": "Veau instead asserts that a deficient mesodermal penetration in the primary palate would cause a median lip cleft."
+        }
+      ]
+    },
+    {
+      "text": "If the fonticulus frontalis or pre-nasal space remains beyond the eighth week of pregnancy, it can cause delayed bone formation in the crista galli and cribriform plate.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The persistence of the fonticulus frontalis or pre-nasal space beyond the eighth week of gestation is responsible for a delayed ossification of the “crista galli” and cribriform plate"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth: The condition can be suspected by ultrasound during pregnancy. Prenatal diagnosis can be made using ultrasound and MRI.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Some cases have been suspected by ultrasound examination in the course of pregnancy, and prenatal diagnosis was made by some authors."
+        },
+        {
+          "src": "S2",
+          "quote": "We report a case of prenatal diagnosis using sonography and MRI."
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Prenatal"
+    },
+    {
+      "text": "Newborn: The syndrome is usually diagnosed at birth. Surgery to fix midline clefts of the upper lip and remove midline polyps can be done right away.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is usually diagnosed at birth, and its incidence is often underestimated."
+        },
+        {
+          "src": "S4",
+          "quote": "Surgical correction of midline clefts of the upper lip and removal of midline polyps can be done at once, and it has to meet both functional and cosmetic requirements, restoring a normal appearance and reestablishing the orbicularis oris muscle cohesion."
+        }
+      ],
+      "age": "Neonatal",
+      "title": "Birth"
+    },
+    {
+      "text": "Cheiloplasty (surgery to correct the cleft lip) is usually performed between 3 and 6 months of age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cheiloplasty is usually performed between 3 and 6 months of age."
+        }
+      ],
+      "age": "3 to 6 months",
+      "title": "Infancy"
+    },
+    {
+      "text": "Correction of the nasal pyramids is usually postponed until after puberty. This allows the nasal bones to grow.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Correction of the nasal pyramids is usually postponed after puberty in order to allow the growth of the nasal bones."
+        }
+      ],
+      "age": "After puberty",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "Median cleft lip, cleft palate, abnormal oral frenulum morphology, bifid uvula, hypertelorism, downslanted palpebral fissures, telecanthus, iris coloboma, subcutaneous nodule, encephalocele, midline defect of the nose, depressed nasal bridge, midline central nervous system lipomas, aplasia/hypoplasia of the corpus callosum, skin tags, and nasal polyposis.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Median cleft lip: Very frequent (99-80%). Cleft palate: Very frequent (99-80%). Abnormal oral frenulum morphology: Frequent (79-30%). Bifid uvula: Frequent (79-30%). Hypertelorism: Frequent (79-30%). Downslanted palpebral fissures: Occasional (29-5%). Telecanthus: Frequent (79-30%). Iris coloboma: Occasional (29-5%). Subcutaneous nodule: Very frequent (99-80%). Encephalocele: Occasional (29-5%). Midline defect of the nose: Occasional (29-5%). Depressed nasal bridge: Very frequent (99-80%). Midline central nervous system lipomas: Very frequent (99-80%). Aplasia/Hypoplasia of the corpus callosum: Occasional (29-5%). Skin tags: Very frequent (99-80%). Nasal polyposis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Face and brain",
+      "name": "Face and brain"
+    },
+    {
+      "text": "Midline central nervous system lipomas, aplasia or hypoplasia of the corpus callosum, and encephalocele.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Midline central nervous system lipomas: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Aplasia/Hypoplasia of the corpus callosum: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Encephalocele: Occasional (29-5%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Iris coloboma: occasional (29-5%). Ocular hypertelorism, palpebral fissure abnormalities, eyebrow abnormalities, epicanthus, epibulbar dermoid, conjunctival lipoma, lacrimal duct abnormality, and micropthalmia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Iris coloboma: Occasional (29-5%)."
+        },
+        {
+          "src": "S4",
+          "quote": "Ocular Hypertelorism, palpebral fissure abnormalities, eyebrows abnormalities, epicanthus, epibulbar dermoid, conjunctival lipoma, lacrimal duct abnormality, and micropthalmia"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Enlarged earlobes, a preauricular fibrochondroma, a prominent antihelix and antitragus, and a small concha.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Auricular Enlarged earlobe(s), preauricular fibrochondroma, prominent antihelix and antitragus, and small concha"
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "Genital/Urinary: Cryptorchidism and hypospadia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Genital/Urinary Cryptorchidism and hypospadia"
+        }
+      ],
+      "part": "Genital/Urinary",
+      "name": "Genital/Urinary"
+    },
+    {
+      "text": "Interventricular communication and ventricular septal defect.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Heart Interventricular communication and ventricular septal defect"
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Brain scans should be done when a baby is born with a midline facial skin lump or cleft. This should happen along with genetic advice and genetic tests.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In particular, systematic brain imaging should be performed when a congenital midline facial skin mass or cleft is present, together with genetic counseling and genetic investigations."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Brain imaging",
+      "who": "Patients with congenital midline facial skin mass or cleft",
+      "start": "At diagnosis",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Ophthalmologic examination is justified because some patients showed ocular abnormalities.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Because some patients showed ocular abnormalities, ophthalmologic examination is also justified."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmologic examination",
+      "who": "Patients with Pai syndrome",
+      "start": "At diagnosis",
+      "repeat": "Not specified"
+    },
+    {
+      "text": "Regular follow-up is crucial because pericallosal lipomas may sometimes become symptomatic later in life causing epilepsy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pericallosal lipomas may sometimes become symptomatic later in life causing epilepsy; therefore, regular follow-up is crucial."
+        }
+      ],
+      "organ": "Brain",
+      "test": "Follow-up",
+      "who": "Patients with pericallosal lipoma",
+      "start": "At diagnosis",
+      "repeat": "Regular"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Pai syndrome is usually diagnosed at birth, and its incidence is often underestimated. There is no consensus regarding the diagnostic criteria up to date.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is usually diagnosed at birth, and its incidence is often underestimated."
+        },
+        {
+          "src": "S4",
+          "quote": "There is no consensus regarding diagnostic criteria for Pai syndrome up to date."
+        }
+      ]
+    },
+    {
+      "text": "Some cases have been suspected by ultrasound during pregnancy. Some authors have made a prenatal diagnosis. Fetal MRI as a second-level test has also been supported. It gives a more complete evaluation of the fetus’ shape and face.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Some cases have been suspected by ultrasound examination in the course of pregnancy, and prenatal diagnosis was made by some authors."
+        },
+        {
+          "src": "S4",
+          "quote": "The usefulness of fetal MRI as a second-level investigation has also been supported for a more complete evaluation of the fetus’ shape and face."
+        }
+      ]
+    },
+    {
+      "text": "A pericallosal lipoma shows a low signal on T2-weighted scans because of its fat content. It shows a high signal on T1-weighted scans without fat suppression. MRI is also useful to define the size of the lesion and any associated problems with the corpus callosum.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A pericallosal lipoma appears as a hypointense signal on T2-weighted sequences because of its fatty content, and it has a hyperintense signal on T1-weighted sequences without fat suppression ( Figs. and ) ."
+        },
+        {
+          "src": "S4",
+          "quote": "MRI is useful also to define the lesion’s dimensions and associated anomalies of the corpus callosum."
+        }
+      ]
+    },
+    {
+      "text": "In some earlier reports of Pai syndrome, chromosome tests were normal when they were carried out. However, patients with extra symptoms may have chromosome problems. This is more likely if the condition overlaps with frontonasal dysplasia (FND) or other disorders in the oculo-auriculo-frontonasal group.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "When it was performed, chromosomal analysis has been shown to be normal in some previous case reports of Pai syndrome; however, in patients with additional features, chromosomal abnormalities might be present (in particular when overlapping with FND or other conditions of the oculo-auriculo-frontonasal spectrum."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Oculoauriculofrontonasal syndrome: One or more skin growths on the face present at birth are seen in several rare conditions. These range from the well-known Pai syndrome to the less common oculoauriculofrontonasal syndrome. Because these conditions look alike, oculoauriculofrontonasal syndrome can be considered a possible alternative diagnosis for Pai syndrome, or part of the same group of conditions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Unique or multiple congenital facial skin polyps are features of several rare syndromes, from the most well-known Pai syndrome (PS), to the less recognized oculoauriculofrontonasal syndrome (OAFNS), encephalocraniocutaneous lipomatosis (ECCL), or Sakoda complex (SC)."
+        },
+        {
+          "src": "S5",
+          "quote": "Because of the phenotypic overlap between these entities, OAFNS, ECCL, and SC can be either considered as differential diagnosis of PS or part of the same spectrum."
+        }
+      ],
+      "name": "Oculoauriculofrontonasal syndrome (OAFNS)"
+    },
+    {
+      "text": "Encephalocraniocutaneous lipomatosis (ECCL) is a rare condition. It can cause one or more skin polyps on the face at birth. These polyps are also seen in other rare conditions, such as Pai syndrome. Because these conditions look similar, ECCL may be a separate condition to consider, or it may be part of the same group as Pai syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Unique or multiple congenital facial skin polyps are features of several rare syndromes, from the most well-known Pai syndrome (PS), to the less recognized oculoauriculofrontonasal syndrome (OAFNS), encephalocraniocutaneous lipomatosis (ECCL), or Sakoda complex (SC)."
+        },
+        {
+          "src": "S5",
+          "quote": "Because of the phenotypic overlap between these entities, OAFNS, ECCL, and SC can be either considered as differential diagnosis of PS or part of the same spectrum."
+        }
+      ],
+      "name": "Encephalocraniocutaneous lipomatosis (ECCL)"
+    },
+    {
+      "text": "Sakoda complex is a rare condition. It can cause one or more skin polyps on the face at birth. These polyps are also seen in other rare conditions, such as Pai syndrome. Because these conditions look similar, Sakoda complex may be a separate condition to consider, or it may be part of the same group as Pai syndrome.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Unique or multiple congenital facial skin polyps are features of several rare syndromes, from the most well-known Pai syndrome (PS), to the less recognized oculoauriculofrontonasal syndrome (OAFNS), encephalocraniocutaneous lipomatosis (ECCL), or Sakoda complex (SC)."
+        },
+        {
+          "src": "S5",
+          "quote": "Because of the phenotypic overlap between these entities, OAFNS, ECCL, and SC can be either considered as differential diagnosis of PS or part of the same spectrum."
+        }
+      ],
+      "name": "Sakoda complex (SC)"
+    },
+    {
+      "text": "Frontonasal dysplasia (FND) is a condition affecting the nose and face. The features described by Masuno and colleagues overlap with FND. This is because FND is often seen in Pai syndrome, which is a form of FND. In people with extra features, changes in chromosomes may be present. This is especially true when the condition overlaps with FND or other conditions in the oculo-auriculo-frontonasal group.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The phenotype described by Masuno et al. overlaps with frontonasal dysplasia (FND), as it is often observed in Pai syndrome, that has been defined as a syndromic form of FND."
+        },
+        {
+          "src": "S4",
+          "quote": "When it was performed, chromosomal analysis has been shown to be normal in some previous case reports of Pai syndrome; however, in patients with additional features, chromosomal abnormalities might be present (in particular when overlapping with FND or other conditions of the oculo-auriculo-frontonasal spectrum."
+        }
+      ],
+      "name": "Frontonasal dysplasia (FND)"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to fix a midline cleft of the upper lip and remove a midline polyp can be done in one operation. The operation must work well and look good. It should restore a normal appearance and bring the orbicularis oris muscle back together.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Surgical correction of midline clefts of the upper lip and removal of midline polyps can be done at once, and it has to meet both functional and cosmetic requirements, restoring a normal appearance and reestablishing the orbicularis oris muscle cohesion."
+        }
+      ],
+      "name": "Surgical correction of midline clefts and polyps",
+      "use": "To correct midline clefts of the upper lip and remove midline polyps",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Cheiloplasty is usually performed between 3 and 6 months of age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Cheiloplasty is usually performed between 3 and 6 months of age."
+        }
+      ],
+      "name": "Cheiloplasty",
+      "use": "To correct the cleft lip",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to fix the nasal pyramids is usually delayed until after puberty. This allows the nasal bones to grow.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Correction of the nasal pyramids is usually postponed after puberty in order to allow the growth of the nasal bones."
+        }
+      ],
+      "name": "Correction of the nasal pyramids",
+      "use": "To correct the nasal pyramids",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery for skull base cephaloceles can use different approaches. These include going through the skull, or a combination of going through the skull and the nose. The operation involves removing the herniated brain tissue from inside the dura. The dura is then patched. This patch should be as watertight as possible.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Surgery of the skull base cephaloceles provides for a wide spectrum of transcranial or combined transcranial-transnasal approaches already reported by our group for other cranial neurosurgical pathologies and involves an intradural resection of the herniated brain tissue, along with a duraplasty which should be watertight as far as possible."
+        }
+      ],
+      "name": "Surgery of the skull base cephaloceles",
+      "use": "To treat skull base cephaloceles",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "It is not known how Pai syndrome is passed down in families. Lees and colleagues described a family where five generations had midline cleft lips and nasal dermoids. This may support the idea that Pai syndrome is passed down in an autosomal dominant pattern. Pai syndrome has also been thought to be X-linked recessive. This is because it was reported to be more common in males in the past. Recent reviews and case series have not confirmed this.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "Lees et al. described a family with five generations affected by midline cleft lips and nasal dermoids, possibly supporting the autosomal dominant inheritance pattern theory."
+        },
+        {
+          "src": "S4",
+          "quote": "Pai syndrome has also been hypothesized to have an X-linked recessive inheritance, as its incidence has been reported to be higher in males than in females in the past; this has not been confirmed in recent reviews and case series."
+        }
+      ],
+      "q": "Is it inherited?"
+    },
+    {
+      "text": "Pai syndrome does not affect one sex more than the other. As far as we know, no risk factors have been described for Pai syndrome. This is because we need a better understanding of the condition and how it develops.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Pai syndrome has no gender preponderance."
+        },
+        {
+          "src": "S4",
+          "quote": "To our knowledge, no risk factors have been described for Pai syndrome, as a better understanding of this condition and its pathophysiology is necessary."
+        }
+      ],
+      "q": "Are there risk factors?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with Pai syndrome and a pericallosal lipoma usually have normal psychological development. They usually do not have epilepsy. This is different from other complex syndromes. This is true if there are no related chromosome changes or other callosal anomalies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients with Pai syndrome with a pericallosal lipoma usually have normal psychological development, usually without epilepsy, contrarily to other complex syndromes, if there are not associated chromosomal abnormalities, and other callosal anomalies."
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "In a case report of a patient followed from birth to age 8, an intracranial lipoma grew a little. However, neither epilepsy nor intellectual disabilities occurred. The patient did show attention-deficit/hyperactivity disorder. This is a condition affecting attention and activity. Also, her nasal airway was gradually blocked by a leftover intranasal polyp.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Here, we report a patient with Pai syndrome who was followed up from birth up to the age of 8 years."
+        },
+        {
+          "src": "S6",
+          "quote": "In our case, an intracranial lipoma grew a little, but neither epilepsy nor intellectual disabilities occurred. However, she showed attention-deficit/hyperactivity disorder. Furthermore, her nasal airway was gradually obstructed by a residual intranasal polyp."
+        }
+      ],
+      "title": "Long-term prognosis"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What are the diagnostic criteria?",
+      "a": {
+        "text": "Morice and colleagues suggested a definition. It needs a birth defect of the nose and/or forehead skin, and/or a polyp in the front part of the gum. It also needs at least one more sign: a cleft in the middle of the lip and/or gum, and/or a fatty lump near the corpus callosum if that part of the brain is underdeveloped. This broad definition fit 91.6% of the patients.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "The proposed definition of Pai syndrome is the association of (1) a congenital nasal and/or mediofrontal skin mass and/or a mid-anterior alveolar process polyp as a mandatory criterion, and at least one of the following criteria: (2) midline cleft lip and/or midline alveolar cleft, and/or (3) a pericallosal lipoma or interhemispheric lipoma in the case of corpus callosum dysgenesis."
+          },
+          {
+            "src": "S4",
+            "quote": "Overall, the most inclusive definition is the one given by Morice et al. where 91.6% of the patients matched the diagnostic criteria."
+          }
+        ]
+      },
+      "b": {
+        "text": "Castori and colleagues in 2007 defined Pai syndrome. It needs at least two of these signs: one or more hamartomatous nasal polyps, and a cleft in the middle of the face and/or a polyp in the front part of the gum. Lederer and others defined it differently. It needs a nasal polyp present at birth, plus one of three signs: a cleft in the middle of the lip, a polyp in the front part of the gum, or a fatty lump in the corpus callosum.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "In 2007, Castori et al. defined Pai syndrome as the presence of at least two criteria among: one or more hamartomatous nasal polyp(s) and the presence of a midline facial cleft and/or mid-anterior alveolar process congenital polyp."
+          },
+          {
+            "src": "S4",
+            "quote": "A more inclusive definition was given by Lederer et al. who defined Pai syndrome as the presence of a congenital nasal polyp plus one of the following three feature: midline cleft lip, mid-anterior alveolar process congenital polyp, or a lipoma of the corpus callosum."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the specific diagnostic criteria used for my child's diagnosis of Pai syndrome?",
+        "What other conditions could be mistaken for Pai syndrome, and how can we be sure of the diagnosis?",
+        "What genetic tests are recommended, and what do they look for?"
+      ]
+    },
+    {
+      "when": "Before surgery",
+      "qs": [
+        "What are the goals of the surgery, and what are the expected outcomes?",
+        "What are the risks and complications of the surgery?",
+        "When is the best time for the surgery, and why?"
+      ]
+    },
+    {
+      "when": "Long-term follow-up",
+      "qs": [
+        "What regular check-ups are needed to monitor my child's development and health?",
+        "What signs should we watch for that might indicate a change in the condition?",
+        "How can we support my child's mental and emotional well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The cause of Pai syndrome is not known. Several ideas about its genetic background have been suggested. However, there is not enough information yet to explain this.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At present, the etiology of Pai syndrome is unknown."
+        },
+        {
+          "src": "S4",
+          "quote": "Several hypotheses regarding its genetic background have been made; however, there are not enough data yet to elucidate this point."
+        }
+      ]
+    },
+    {
+      "text": "Exome and genome sequencing were done on blood DNA from 12 patients and on affected tissue from one patient. This did not find any matching changes in candidate genes. Future studies on affected tissues and multiomics studies will be needed. These will look at the role of mosaic or noncoding changes in these diseases.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Exome and/or genome sequencing from blood DNA in 12 patients and from affected tissue in one patient failed to identify any replication in candidate genes."
+        },
+        {
+          "src": "S5",
+          "quote": "Future studies on affected tissues and multiomics studies will thus be required in order to address either the contribution of mosaic or noncoding variation in these diseases."
+        }
+      ]
+    }
+  ]
+}

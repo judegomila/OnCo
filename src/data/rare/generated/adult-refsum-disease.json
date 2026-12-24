@@ -1,0 +1,605 @@
+{
+  "orpha": "773",
+  "slug": "adult-refsum-disease",
+  "name": "Adult Refsum disease",
+  "synonyms": [
+    "Classic Refsum disease",
+    "HMSN 4",
+    "HMSN IV",
+    "Hereditary motor and sensory neuropathy type 4",
+    "Hereditary motor and sensory neuropathy type IV",
+    "Heredopathia atactica polyneuritiformis",
+    "Phytanic-CoA hydroxylase deficiency"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:773",
+      "url": "https://www.orpha.net/en/disease/detail/773",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Ramachandran 2026: Diagnosis and Metabolic Management of Adult Refsum Disease: Guidance From the Medical and Scientific Committee of Global DARE (Defeat Adult Refsum Everywhere)",
+      "url": "https://doi.org/10.1002/jimd.70201",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Li 2023: Phytanic Acid Intake and Lifestyle Modifications on Quality of Life in Individuals with Adult Refsum Disease: A Retrospective Survey Analysis",
+      "url": "https://doi.org/10.3390/nu15112551",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Adult Refsum disease is an inherited condition that causes phytanic acid to build up in the body. This buildup can damage the eyes, ears, and nerves, often leading to night blindness.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Adult Refsum disease (ARD; OMIM 266510) is a degenerative autosomal recessive condition typically diagnosed in adulthood. It affects visual, auditory and nervous system function. It is characterised by plasma, neuro-ophthalmological and adipose tissue accumulation of the dietary-derived phytanic acid (PA)."
+      },
+      {
+        "src": "S2",
+        "quote": "Most people with ARD present with slowly progressive peripheral visual loss in adulthood and/or long standing impaired night vision."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Adult Refsum disease is a degenerative condition caused by genetic changes that stop the body from breaking down phytanic acid. This fatty acid builds up in tissues like the retina, myelin, and skin, causing the symptoms of the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Affected individuals are unable to catabolise the branched-chain fatty acid (BCFA), phytanic acid (3,7,11,15-tetramethyl hexadecanoic acid). This leads to accumulation of phytanic acid (PA) in critical tissues, including retina, myelin sheath, adipose and organs such as kidneys, liver and skin."
+        },
+        {
+          "src": "S2",
+          "quote": "ARD is caused by loss-of-function (LOF) variants in the PHYH or PEX7 genes required for PA catabolism via alpha-oxidation in peroxisomes."
+        }
+      ]
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern, meaning a person needs two copies of the faulty gene to develop it. Most cases are caused by changes in the PHYH gene, while a smaller number are caused by changes in the PEX7 gene.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "At least 90% of ARD cases are due to bi-allelic mutations in the gene encoding for the peroxisomal enzyme phytanoyl-CoA hydroxylase (PHYH), which, if deficient, impairs PA alpha-oxidation."
+        },
+        {
+          "src": "S2",
+          "quote": "Most of the remaining patients with ARD have biallelic LOF variants in the PEX7 gene that partially impair PEX7 protein function."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms usually develop slowly over time. The most common early signs are problems with night vision and a condition called retinitis pigmentosa. Other symptoms can include hearing loss, nerve damage in the hands and feet, and scaly skin.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most people with ARD present with slowly progressive peripheral visual loss in adulthood and/or long standing impaired night vision."
+        },
+        {
+          "src": "S2",
+          "quote": "A recent retrospective analysis of a self-reported survey of 27 ARD patients published by Coordination of Rare Diseases at Sanford (CoRDS) Registry-Global DARE Foundation confirmed retinitis pigmentosa (RP) to be the most common presenting feature, with 96% ( N = 26/27) patients reporting they had RP."
+        },
+        {
+          "src": "S2",
+          "quote": "Sensorineural hearing loss was observed in 62% patients (62%) but typically has a later onset than RP, often occurring around age 50 years."
+        },
+        {
+          "src": "S2",
+          "quote": "A slowly developing peripheral distal symmetrical axonal neuropathy with accompanying myopathic features was reported in 71% of all patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Dermatological signs, including itchy scaly skin or an overt ichthyosis, occurred in 43% of affected individuals."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis can be delayed because clinicians may not be aware of the condition. Doctors can confirm the diagnosis by testing for high levels of phytanic acid in the blood or by looking for specific genetic changes. Early diagnosis is important because starting treatment before more organs are affected gives the best chance of a good outcome.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with ARD often experience significant diagnostic delay mostly attributed to a lack of ARD awareness amongst clinicians."
+        },
+        {
+          "src": "S2",
+          "quote": "Biochemical diagnosis of ARD is made by measuring circulating PA levels. A high circulating PA level (historically > 10 times the upper limit of normal), with a concomitant low circulating PrA level, is considered diagnostic of ARD."
+        },
+        {
+          "src": "S2",
+          "quote": "Recommendation #1: Patients presenting with RP, or in any patients where ARD is considered as a differential diagnosis, should be tested for pathogenic changes in PHYH and PEX7 genes."
+        },
+        {
+          "src": "S2",
+          "quote": "Implementation of a low PA diet before further end organ involvement offers the best prognosis."
+        }
+      ]
+    },
+    {
+      "text": "The main treatment is a lifelong diet that restricts phytanic acid intake. This helps lower the levels of the fatty acid in the blood and can improve some symptoms. In times of acute illness or rapid weight loss, the levels can rise quickly, which may require a procedure called plasma exchange to quickly remove the excess from the blood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Life-long dietary therapy, along with therapeutic plasma exchange/lipoprotein apheresis during acute decompensations, remains the mainstay of management."
+        },
+        {
+          "src": "S2",
+          "quote": "The effectiveness of the low PA diet has been shown in a number of studies, including a retrospective analysis of data from 25 patients with ARD attending one centre for 10 years or more. Median baseline circulating PA levels at presentation to the clinic were 1631 (370–2911) μmol/L and declined by a mean of 89% ± 11% (median 85 range 10–1325 μmol/L)."
+        },
+        {
+          "src": "S2",
+          "quote": "Although the evidence is limited, rates and lengths of hospitalisation decrease with treatment; neuropathy, cardiac symptoms, and skin changes improve with both acute and chronic treatment; progression of eye disease and hearing loss may reduce with treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "Acute presentations typically occur secondary to a rapid rise in circulating PA levels due to catabolic states including inter-current illness, fasting and rapid weight loss."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It primarily affects visual, auditory and nervous system function and has an estimated prevalence of one in 1 million."
+        }
+      ],
+      "value": "1 in 1 million"
+    },
+    {
+      "text": "Most common eye symptom",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A recent retrospective analysis of a self-reported survey of 27 ARD patients published by Coordination of Rare Diseases at Sanford (CoRDS) Registry-Global DARE Foundation confirmed retinitis pigmentosa (RP) to be the most common presenting feature, with 96% ( N = 26/27) patients reporting they had RP."
+        }
+      ],
+      "value": "96%"
+    },
+    {
+      "text": "Average age at diagnosis",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The mean age at diagnosis was 35.5 ± 14.5 years (range 6-64) with 36.4% male and 63.6% female respondents."
+        }
+      ],
+      "value": "35.5 years"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a faulty gene, which is needed to break down phytanic acid.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "ARD is caused by loss-of-function (LOF) variants in the PHYH or PEX7 genes required for PA catabolism via alpha-oxidation in peroxisomes."
+        }
+      ]
+    },
+    {
+      "text": "Because the body cannot break it down, phytanic acid builds up in tissues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Affected individuals are unable to catabolise the branched-chain fatty acid (BCFA), phytanic acid (3,7,11,15-tetramethyl hexadecanoic acid). This leads to accumulation of phytanic acid (PA) in critical tissues, including retina, myelin sheath, adipose and organs such as kidneys, liver and skin."
+        }
+      ]
+    },
+    {
+      "text": "The buildup of phytanic acid is toxic and underlies the clinical manifestations of the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is overwhelming evidence that the toxic accumulation of PA underlies the clinical manifestations of disease."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the condition leads to the main symptoms, such as night blindness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Most people with ARD present with slowly progressive peripheral visual loss in adulthood and/or long standing impaired night vision."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Some people are diagnosed in childhood, and retinitis pigmentosa can be diagnosed as early as age 2.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult, Childhood."
+        },
+        {
+          "src": "S2",
+          "quote": "In the largest 3 historic case series on the ophthalmic and other effects of ARD, almost all cases had retinitis pigmentosa (RP) diagnosed between age 2 and 55 years."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Retinitis pigmentosa is often diagnosed in the teens or early twenties.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Similar information can be extrapolated from patient cohort and ARD registry data (September 2022) which report that 50% of patients had a diagnosis of RP by the age of 20 years, whereas only 9% had a diagnosis of ARD by 20 years."
+        }
+      ],
+      "age": "Adolescence",
+      "title": "Adolescence"
+    }
+  ],
+  "body": [
+    {
+      "text": "The most common problem is retinitis pigmentosa. Cataracts and a reduced ability of the pupil to widen are also common.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A recent retrospective analysis of a self-reported survey of 27 ARD patients published by Coordination of Rare Diseases at Sanford (CoRDS) Registry-Global DARE Foundation confirmed retinitis pigmentosa (RP) to be the most common presenting feature, with 96% ( N = 26/27) patients reporting they had RP."
+        },
+        {
+          "src": "S2",
+          "quote": "Loss of pupillary dilation and cataracts are also common ophthalmological findings."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Hearing loss is common and usually starts later than the eye problems. It is a type of hearing loss where the inner ear is affected, and many people need hearing aids or a cochlear implant.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Sensorineural hearing loss was observed in 62% patients (62%) but typically has a later onset than RP, often occurring around age 50 years."
+        },
+        {
+          "src": "S2",
+          "quote": "Most patients require the prescription of hearing aids or cochlear implant devices."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "A slow, progressive nerve damage in the hands and feet is very common. In severe cases, it can lead to a lack of coordination called ataxia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "A slowly developing peripheral distal symmetrical axonal neuropathy with accompanying myopathic features was reported in 71% of all patients."
+        },
+        {
+          "src": "S2",
+          "quote": "The peripheral neuropathy can be accompanied in severe cases by ataxia which may resolve with timely lowering of circulating PA levels; although it may progress to chronic disability if left untreated."
+        }
+      ],
+      "part": "Nerves",
+      "name": "Nerves"
+    },
+    {
+      "text": "Many people develop itchy, scaly skin, a condition known as ichthyosis. These skin changes often improve when the levels of phytanic acid in the blood are lowered.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dermatological signs, including itchy scaly skin or an overt ichthyosis, occurred in 43% of affected individuals."
+        },
+        {
+          "src": "S2",
+          "quote": "These tend to correlate with circulating PA levels and resolve with reductions in levels."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "The heart can be affected, leading to irregular heartbeats or a condition where the heart muscle becomes enlarged.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients may also present with cardiac involvement including cardiac arrhythmias, left ventricular hypertrophy/dilatation, and symptoms of heart failure."
+        }
+      ],
+      "part": "Heart",
+      "name": "Heart"
+    },
+    {
+      "text": "Some people have changes in their bones. These changes are not always present and do not seem to improve with treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Bony abnormalities, often described as pathognomic (as in the original case report), are not always present."
+        },
+        {
+          "src": "S2",
+          "quote": "To date, there is no evidence of bone changes or meaningful improvement in the perception of smell with treatment"
+        }
+      ],
+      "part": "Bones",
+      "name": "Bones"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Monitoring vitamin and mineral levels",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recommendation #8: Monitor micronutrient and vitamin levels (K, D, E, A and B 12 ) in patients on the low PA diet."
+        }
+      ],
+      "organ": "",
+      "test": "Vitamin and mineral levels",
+      "who": "Patients on the low PA diet",
+      "start": "",
+      "repeat": ""
+    },
+    {
+      "text": "Checking eye health",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It provides an overview of the clinical phenotype, reviews the clinical, biochemical, and genetic findings in ARD, and the neurological and ophthalmological investigations needed at diagnosis and during follow-up."
+        }
+      ],
+      "organ": "Eyes",
+      "test": "Ophthalmological investigations",
+      "who": "All patients",
+      "start": "At diagnosis",
+      "repeat": "During follow-up"
+    },
+    {
+      "text": "Checking nerve function",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It provides an overview of the clinical phenotype, reviews the clinical, biochemical, and genetic findings in ARD, and the neurological and ophthalmological investigations needed at diagnosis and during follow-up."
+        }
+      ],
+      "organ": "Nerves",
+      "test": "Neurological investigations",
+      "who": "All patients",
+      "start": "At diagnosis",
+      "repeat": "During follow-up"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Blood test for phytanic acid",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Biochemical diagnosis of ARD is made by measuring circulating PA levels. A high circulating PA level (historically > 10 times the upper limit of normal), with a concomitant low circulating PrA level, is considered diagnostic of ARD."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recommendation #1: Patients presenting with RP, or in any patients where ARD is considered as a differential diagnosis, should be tested for pathogenic changes in PHYH and PEX7 genes."
+        }
+      ]
+    },
+    {
+      "text": "What can be missed",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "it is becoming increasingly clear that genetically confirmed patients with ARD related RP may, in fact, have circulating PA levels within or just above the reference range."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Guillain-Barré syndrome",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "ARD is often listed as one of the possible differentials of Guillain-Barré syndrome."
+        }
+      ],
+      "name": "Guillain-Barré syndrome"
+    },
+    {
+      "text": "Zellweger spectrum disorder",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "ARD is distinctly different from infantile Refsum disease (IRD), a term formerly used to refer to milder cases of Zellweger spectrum disorder (ZSD), a peroxisome biogenesis disorder."
+        }
+      ],
+      "name": "Zellweger spectrum disorder"
+    },
+    {
+      "text": "Rhizomelic chondrodysplasia punctata type 1",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "More commonly, biallelic LOF variants in the PEX7 gene cause defects in both alpha-oxidation and plasmalogen biosynthesis and result in rhizomelic chondrodysplasia punctata type 1 (RCDP1), a disease characterised by skeletal abnormalities, intellectual disabilities, seizures and a shortened lifespan."
+        }
+      ],
+      "name": "Rhizomelic chondrodysplasia punctata type 1"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In a retrospective analysis of 25 patients, circulating phytanic acid levels declined by a mean of 89% after starting the diet, and neuropathy, cardiac symptoms, and skin changes improved with treatment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The effectiveness of the low PA diet has been shown in a number of studies, including a retrospective analysis of data from 25 patients with ARD attending one centre for 10 years or more. Median baseline circulating PA levels at presentation to the clinic were 1631 (370–2911) μmol/L and declined by a mean of 89% ± 11% (median 85 range 10–1325 μmol/L)."
+        },
+        {
+          "src": "S2",
+          "quote": "Although the evidence is limited, rates and lengths of hospitalisation decrease with treatment; neuropathy, cardiac symptoms, and skin changes improve with both acute and chronic treatment; progression of eye disease and hearing loss may reduce with treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "The recommended low PA diet is deemed adequate in micronutrients, although a study of patients on the diet found that sodium intakes were higher due to increased consumption of cured pork products, and fat-soluble vitamin levels (vitamins A, D, E, K) were possibly insufficient. Mild cobalamin (vitamin B 12 ) insufficiency based on elevated methylmalonic acid levels was also suspected."
+        }
+      ],
+      "name": "Low phytanic acid diet",
+      "use": "To lower phytanic acid levels and manage symptoms",
+      "watch": "Risk of vitamin and mineral deficiencies",
+      "standing": "In use"
+    },
+    {
+      "text": "During acute decompensations, multiple treatments 24 to 48 hours apart may be required to clear adequate levels of phytanic acid, as levels can rebound back to pre-treatment levels within that time due to redistribution from storage into circulation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Following a TPE treatment, circulating PA may rebound back to pre-treatment levels within 24–48 h due to redistribution of PA levels from storage into circulation. As a result, a series of TPE treatments may be required to achieve sustained lowering of PA plasma concentration."
+        },
+        {
+          "src": "S2",
+          "quote": "Whilst evidence for recommended frequency of TPE is limited, during an acute decompensation, multiple TPE 24–48 h apart may be required to clear adequate levels of PA."
+        }
+      ],
+      "name": "Therapeutic plasma exchange",
+      "use": "To quickly lower phytanic acid levels during acute illness",
+      "watch": "Levels can rebound within 24 to 48 hours",
+      "standing": "In use"
+    },
+    {
+      "text": "In reports, this treatment works as well as plasma exchange. It also removes far less of the body's antibodies and clotting proteins. So, in specialist centres with the right equipment, it can be a sensible choice instead of plasma exchange.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "LA has been reported to have equivalent efficacy to TPE, with the added advantage of very low loss of immunoglobulins and coagulation factors."
+        },
+        {
+          "src": "S2",
+          "quote": "Therefore, in specialist centres where facilities are available, LA is a viable alternative to TPE."
+        }
+      ],
+      "name": "Lipoprotein apheresis",
+      "use": "An alternative to plasma exchange for lowering phytanic acid levels",
+      "watch": "Only available in specialist centres",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Inheritance",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Family screening",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recommendation #4: As ARD is potentially manageable via dietary interventions, all at-risk relatives must be counselled and offered screening. This would normally include all siblings of affected patients born through a non-consanguineous partnership."
+        }
+      ],
+      "q": "Should family members be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Exercise",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recommendation #13: We recommend patients have a carbohydrate-containing meal or snack before exercising at moderate or heavy intensity, and to take a carbohydrate snack during exercise if the exercise lasts longer than 45 min."
+        }
+      ],
+      "title": "Exercise"
+    },
+    {
+      "text": "Pregnancy",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Recommendation #19: The management of ARD in pregnancy is as follows: Patients are encouraged to inform their metabolic teams of a pregnancy as soon as known to enable a detailed metabolic birth plan to be drawn up."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Mental health",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Depression symptoms were reported in 86.2% of the participants."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic cause of this condition in our family?",
+        "How will this diagnosis change the care plan for my child?",
+        "What are the first steps in managing this condition?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "How often should we check phytanic acid levels in the blood?",
+        "What are the signs of an acute metabolic decompensation?",
+        "How can we manage the diet during times of illness or stress?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the long-term effects of this condition on different parts of the body?",
+        "How can we support our child's mental health and well-being?",
+        "What are the options for family screening and genetic counseling?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism of phytanic acid toxicity",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Nevertheless, the mechanistic basis for PA toxicity has not yet been fully elucidated."
+        }
+      ]
+    },
+    {
+      "text": "The long-term effects of treatment on bone changes",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "To date, there is no evidence of bone changes or meaningful improvement in the perception of smell with treatment"
+        }
+      ]
+    }
+  ]
+}

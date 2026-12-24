@@ -1,0 +1,735 @@
+{
+  "orpha": "298",
+  "slug": "mitochondrial-neurogastrointestinal-encephalomyopathy",
+  "name": "Mitochondrial neurogastrointestinal encephalomyopathy",
+  "synonyms": [
+    "MNGIE"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:298",
+      "url": "https://www.orpha.net/en/disease/detail/298",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Filosto 2012: Course and management of allogeneic stem cell transplantation in patients with mitochondrial neurogastrointestinal encephalomyopathy",
+      "url": "https://doi.org/10.1007/s00415-012-6572-9",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Hirano 2021: Mitochondrial neurogastrointestinal encephalomyopathy (MNGIE): Position paper on diagnosis, prognosis, and treatment by the MNGIE International Network",
+      "url": "https://doi.org/10.1002/jimd.12300",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Pacitti 2018: Mitochondrial Neurogastrointestinal Encephalomyopathy: Into the Fourth Decade, What We Have Learned So Far",
+      "url": "https://doi.org/10.3389/fgene.2018.00669",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Filosto 2018: Mitochondrial Neurogastrointestinal Encephalomyopathy (MNGIE-MTDPS1)",
+      "url": "https://doi.org/10.3390/jcm7110389",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Yadak 2017: Mitochondrial Neurogastrointestinal Encephalomyopathy Caused by Thymidine Phosphorylase Enzyme Deficiency: From Pathogenesis to Emerging Therapeutic Options",
+      "url": "https://doi.org/10.3389/fncel.2017.00031",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Unal 2025: A rare cause of anejaculation: mitochondrial neurogastrointestinal encephalomyopathy (MNGIE) syndrome: case report",
+      "url": "https://doi.org/10.1038/s41443-023-00813-2",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "MNGIE is a rare inherited condition that harms the gut, nerves and brain. It is caused by a faulty gene. This stops a chemical called thymidine phosphorylase from working. That chemical helps the energy-making parts of cells. When it does not work, those parts are damaged.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Mitochondrial neurogastrointestinal encephalomyopathy (MNGIE) is a rare autosomal recessive disease caused by TYMP mutations and thymidine phosphorylase (TP) deficiency. Thymidine and deoxyuridine accumulate impairing the mitochondrial DNA maintenance and integrity. Clinically, patients show severe and progressive gastrointestinal and neurological manifestations."
+      },
+      {
+        "src": "S5",
+        "quote": "The resulting enzyme deficiency leads to a systemic accumulation of the deoxyribonucleosides thymidine and deoxyuridine, and ultimately mitochondrial failure due to a progressive acquisition of secondary mitochondrial DNA (mtDNA) mutations and mtDNA depletion."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "MNGIE is an autosomal recessive condition caused by mutations in the TYMP gene, which leads to a lack of the enzyme thymidine phosphorylase. This causes a build-up of thymidine and deoxyuridine in the blood and tissues. Over time, this causes the mitochondrial DNA to be lost or damaged, leading to cell failure in the gut, nerves and brain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mitochondrial neurogastrointestinal encephalomyopathy (MNGIE) is a rare autosomal recessive disease caused by TYMP mutations and thymidine phosphorylase (TP) deficiency. Thymidine and deoxyuridine accumulate impairing the mitochondrial DNA maintenance and integrity."
+        },
+        {
+          "src": "S5",
+          "quote": "The resulting enzyme deficiency leads to a systemic accumulation of the deoxyribonucleosides thymidine and deoxyuridine, and ultimately mitochondrial failure due to a progressive acquisition of secondary mitochondrial DNA (mtDNA) mutations and mtDNA depletion."
+        },
+        {
+          "src": "S5",
+          "quote": "Clinically, MNGIE is characterized by gastrointestinal and neurological manifestations, including cachexia, gastrointestinal dysmotility, peripheral neuropathy, leukoencephalopathy, ophthalmoplegia and ptosis."
+        }
+      ]
+    },
+    {
+      "text": "The disease usually starts in the first or second decade of life, with an average age of onset of 18.5 years. It gets steadily worse over time. The mean age at death is 37 years. Patients often face long diagnostic delays, sometimes 5 to 10 years.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The onset of MNGIE disease is usually between the first and second and decade of life, with an average age of onset at 18.5 years"
+        },
+        {
+          "src": "S5",
+          "quote": "MNGIE is a relentlessly progressive and degenerative disease, causing significant morbidity."
+        },
+        {
+          "src": "S4",
+          "quote": "The onset typically occurs in the second decade of life and mean age at death is 37 years."
+        },
+        {
+          "src": "S5",
+          "quote": "This can lead to diagnostic delays of between 5 and 10 years"
+        }
+      ]
+    },
+    {
+      "text": "The main clinical features are severe gastrointestinal dysmotility, weight loss and muscle wasting (cachexia), peripheral neuropathy, eye symptoms, and white matter changes in the brain (leukoencephalopathy). Gastrointestinal problems lead to malnutrition and severe weight loss. The brain changes are usually visible on a scan but often do not cause symptoms.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The major clinical features for the diagnosis of MNGIE are severe gastrointestinal dysmotility, cachexia, peripheral neuropathy, ocular symptoms, and asymptomatic diffuse leukoencephalopathy"
+        },
+        {
+          "src": "S5",
+          "quote": "Gastrointestinal dysfunctions eventually lead to malnutrition, cachexia and severe weight loss with averages of 15 Kg loss being reported"
+        },
+        {
+          "src": "S5",
+          "quote": "In the majority of affected individuals, this is identified as white matter lesions that remain subclinical and visible as a signal change on Magnetic Resonance Imaging (MRI) scans indicating progressive leukoencephalopathy"
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is confirmed by measuring high levels of thymidine and deoxyuridine in the blood or urine, checking for low thymidine phosphorylase activity in white blood cells, and finding two faulty copies of the TYMP gene. A brain scan showing white matter changes is a strong clue. Because the condition is rare, it is often misdiagnosed as anorexia nervosa, inflammatory bowel disease, or a nerve condition like CIDP.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although confirmation of the diagnosis by testing for thymidine and deoxyuridine in the urine and plasma, combined with Sanger sequencing of the TYMP gene is straightforward, initial identification of this rare condition often requires a clinical interdisciplinary approach"
+        },
+        {
+          "src": "S5",
+          "quote": "frequently, patients are incorrectly diagnosed with anorexia nervosa, inflammatory bowel disease, crohns disease, whipple disease, chronic intestinal pseudo-obstruction, coeliac disease, chronic inflammatory demyelinating polyneuropathy and demyelinating forms of charcot-marie-tooth disease"
+        },
+        {
+          "src": "S6",
+          "quote": "The diagnosis is confirmed by a family history consistent with autosomal recessive inheritance, plasma, urine thymidine, deoxyuridine, TP enzyme activity assays, and molecular genetic testing of the TYMP gene."
+        },
+        {
+          "src": "S6",
+          "quote": "MNGIE patients present TP enzyme activity reduced in leukocytes less than 10% of the control value and increased urine concentrations of deoxyuridine and thymidine (dThd and dUrd >3 and >5 μmol/L, respectively)."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients are either homozygous or compound heterozygous for TYMP mutations and therefore the diagnosis is made by the detection of biallelic pathogenic variants in the gene"
+        },
+        {
+          "src": "S5",
+          "quote": "White matter MRI abnormalities provide a clear indication of the disease and in its absence MNGIE disease is very unlikely"
+        }
+      ]
+    },
+    {
+      "text": "Treatment options include allogeneic hematopoietic stem cell transplantation (HSCT), which can restore enzyme function and improve gut symptoms, but can be risky in people who are already in poor medical condition. Enzyme replacement therapy using red blood cells loaded with the missing enzyme (CEETP) is used as a rescue or maintenance therapy. Liver transplantation is also an option.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although HSCT corrects biochemical abnormalities and improves gastrointestinal symptoms, the procedure can be risky in subjects already in poor medical condition as are many MNGIE patients."
+        },
+        {
+          "src": "S6",
+          "quote": "Therapeutic options are currently available in clinical practice (allogeneic hematopoietic stem cell transplantation and carrier erythrocyte entrapped thymidine phosphorylase therapy) and newer, promising therapies are expected in the near future."
+        },
+        {
+          "src": "S6",
+          "quote": "CEETP should be considered a rescue or maintenance therapy for MNGIE patients prior to the availability of a suitable allogeneic hematopoietic stem cell transplantation or liver donor or as an alternative therapy for patients who have irreversible end-stage disease and are without an optimally matched donor."
+        },
+        {
+          "src": "S6",
+          "quote": "Liver transplantation may represent a suitable alternative option for treating patients with MNGIE."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 1 000 000."
+        }
+      ],
+      "value": "1-9 in 1,000,000"
+    },
+    {
+      "text": "Typical age of onset",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The onset of MNGIE disease is usually between the first and second and decade of life, with an average age of onset at 18.5 years"
+        }
+      ],
+      "value": "18.5 years"
+    },
+    {
+      "text": "Average age at death",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The onset typically occurs in the second decade of life and mean age at death is 37 years."
+        }
+      ],
+      "value": "37 years"
+    },
+    {
+      "text": "Inheritance pattern",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two faulty copies of the TYMP gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients are either homozygous or compound heterozygous for TYMP mutations and therefore the diagnosis is made by the detection of biallelic pathogenic variants in the gene"
+        }
+      ]
+    },
+    {
+      "text": "The body cannot make enough of the enzyme thymidine phosphorylase.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Mitochondrial neurogastrointestinal encephalomyopathy (MNGIE) is a rare autosomal recessive disease caused by TYMP mutations and thymidine phosphorylase (TP) deficiency."
+        }
+      ]
+    },
+    {
+      "text": "Chemicals called thymidine and deoxyuridine build up in the body.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Thymidine and deoxyuridine accumulate impairing the mitochondrial DNA maintenance and integrity."
+        }
+      ]
+    },
+    {
+      "text": "These chemicals disrupt the process of copying the DNA inside mitochondria, causing the mitochondrial DNA to be lost or damaged.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The resulting enzyme deficiency leads to a systemic accumulation of the deoxyribonucleosides thymidine and deoxyuridine, and ultimately mitochondrial failure due to a progressive acquisition of secondary mitochondrial DNA (mtDNA) mutations and mtDNA depletion."
+        }
+      ]
+    },
+    {
+      "text": "The disease causes symptoms in the gut, nerves, eyes and brain.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinically, MNGIE is characterized by gastrointestinal and neurological manifestations, including cachexia, gastrointestinal dysmotility, peripheral neuropathy, leukoencephalopathy, ophthalmoplegia and ptosis."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The earliest reported onset is five months of age, but in most people, the first subtle symptoms appear during childhood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The earliest reported age of onset is five months of age (Garone et al., ). However, in a majority of patients, the first insidious symptoms manifest during childhood (Garone et al., )."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "The average age of onset is 18.5 years. Symptoms usually start in the first or second decade of life.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The onset of MNGIE disease is usually between the first and second and decade of life, with an average age of onset at 18.5 years"
+        }
+      ],
+      "age": "Adolescence and young adulthood",
+      "title": "Adolescence and young adulthood"
+    },
+    {
+      "text": "The disease gets steadily worse over time. The average age at death is 37 years.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The onset typically occurs in the second decade of life and mean age at death is 37 years."
+        },
+        {
+          "src": "S5",
+          "quote": "MNGIE is a relentlessly progressive and degenerative disease, causing significant morbidity."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The gut muscles and nerves are damaged, causing the gut to stop moving food along properly (dysmotility). This leads to pain, vomiting, diarrhea, and a feeling of nausea. Over time, this causes severe weight loss and muscle wasting (cachexia). Complications can include large pouches in the bowel (diverticula), a blockage, or a hole in the bowel (perforation).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Gastrointestinal dysmotility is one of the most common features of MNGIE, with patients manifesting intestinal pseudo-obstruction, abdominal cramps, enteric bacteria overgrowth, nausea, vomiting, borborygmy, diarrhea, dysphagia, and gastroparesis"
+        },
+        {
+          "src": "S5",
+          "quote": "Gastrointestinal dysfunctions eventually lead to malnutrition, cachexia and severe weight loss with averages of 15 Kg loss being reported"
+        },
+        {
+          "src": "S5",
+          "quote": "It is recognized that as the disease progresses, the gastrointestinal symptoms are exacerbated, with patients dying from severe malnutrition and gastrointestinal complications such as esophageal varices, megacolon, diverticulosis, bowel perforations, peritonitis, and bacterial overgrowth"
+        }
+      ],
+      "part": "Gastrointestinal tract",
+      "name": "Gastrointestinal tract"
+    },
+    {
+      "text": "The nerves outside the brain and spinal cord (peripheral nerves) are damaged, causing numbness, tingling, and weakness in the hands and feet. This can lead to the feet dragging (foot drop). The white matter of the brain is also affected, which is visible on a scan but often does not cause symptoms. Some people may have changes in mood, such as anxiety or depression.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This manifests as numbness, paraesthesia (tingling sensation), foot drop and limb weakness"
+        },
+        {
+          "src": "S5",
+          "quote": "In the majority of affected individuals, this is identified as white matter lesions that remain subclinical and visible as a signal change on Magnetic Resonance Imaging (MRI) scans indicating progressive leukoencephalopathy"
+        },
+        {
+          "src": "S5",
+          "quote": "Psychiatric manifestations have been noted in MNGIE, with patients reporting anxiety and depression"
+        }
+      ],
+      "part": "Nervous system",
+      "name": "Nervous system"
+    },
+    {
+      "text": "The muscles that move the eyes and lift the eyelids are weakened. This causes the eyelids to droop (ptosis) and makes it hard to move the eyes (ophthalmoplegia). This is one of the most common features. Less commonly, the retina at the back of the eye can be affected.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Ocular symptoms such as ptosis and ophthalmoplegia or ophthalmoparesis are also common neurological findings in patients with MNGIE"
+        },
+        {
+          "src": "S5",
+          "quote": "Rarely, pigmentary retinopathy can also be observed in patients with MNGIE"
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "A test of a muscle sample may show abnormal mitochondria, but some people do not have this finding.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Thymidine phosphorylase is not physiologically expressed in skeletal muscle, but the muscle from patients with MNGIE shows alterations in mtDNA, COX–deficient and ragged red fibers and respiratory chain enzymatic defects"
+        },
+        {
+          "src": "S5",
+          "quote": "it is important to note that ragged-red fibers are not always seen in MNGIE, as some patients do not display this histological abnormality"
+        }
+      ],
+      "part": "Muscles",
+      "name": "Muscles"
+    },
+    {
+      "text": "Hearing loss is more prominent in the later stages of the disease. It is a type of hearing loss where the inner ear or the nerve to the brain is damaged (sensorineural).",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Hearing loss appears to be sensorineural and is not common during the presentation of the first symptoms, however it is more prominent in the later stages of the disease"
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is often delayed by 5 to 10 years. Doctors may suspect MNGIE when a person has both gut and nerve problems. This is especially true if a brain scan shows white matter changes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This can lead to diagnostic delays of between 5 and 10 years"
+        },
+        {
+          "src": "S5",
+          "quote": "Thus, thymidine phosphorylase deficiency should be suspected in cases where gastrointestinal and neurological involvement coexist, particularly where there is leukoencephalopathy on MRI or abnormalities of ocular motility"
+        }
+      ]
+    },
+    {
+      "text": "The diagnosis is confirmed by a combination of tests. These include measuring high levels of thymidine and deoxyuridine in the blood or urine. They also include checking for low levels of the thymidine phosphorylase enzyme. Genetic testing can find two faulty copies of the TYMP gene.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Although confirmation of the diagnosis by testing for thymidine and deoxyuridine in the urine and plasma, combined with Sanger sequencing of the TYMP gene is straightforward"
+        },
+        {
+          "src": "S6",
+          "quote": "The diagnosis is confirmed by a family history consistent with autosomal recessive inheritance, plasma, urine thymidine, deoxyuridine, TP enzyme activity assays, and molecular genetic testing of the TYMP gene."
+        }
+      ]
+    },
+    {
+      "text": "A brain scan (MRI) is very useful. It typically shows changes in the white matter of the brain. This is called leukoencephalopathy. If this finding is absent, MNGIE is very unlikely.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "White matter MRI abnormalities provide a clear indication of the disease and in its absence MNGIE disease is very unlikely"
+        }
+      ]
+    },
+    {
+      "text": "Other tests that can support the diagnosis include nerve conduction studies, which show slowed signals in the nerves, and a muscle biopsy, which may show abnormal mitochondria. Blood tests may show a build-up of a chemical called lactate.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nerve conductions studies typically show decrease in motor and sensory nerve conduction velocities and prolonged F-wave"
+        },
+        {
+          "src": "S5",
+          "quote": "Skeletal muscle biopsy may show ragged-red fibers (due to abnormal proliferation of mitochondria in response to defective oxidative phosphorylation), ultra-structurally abnormal mitochondria, and abnormalities of both mtDNA and mitochondrial electron transport chain enzymes activities on enzyme analysis"
+        },
+        {
+          "src": "S5",
+          "quote": "Routine clinical biochemical studies do not provide specific clues to a diagnosis of for MNGIE, although these are helpful to corroborate features that are common in patients including lactic acidosis, indicative of an oxidative phosphorylation defect"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "MNGIE can be mistaken for an eating disorder.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "frequently, patients are incorrectly diagnosed with anorexia nervosa"
+        }
+      ],
+      "name": "Anorexia nervosa"
+    },
+    {
+      "text": "Inflammatory bowel disease (e.g. Crohn's disease): The gut symptoms can look like these conditions.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "frequently, patients are incorrectly diagnosed with anorexia nervosa, inflammatory bowel disease, crohns disease"
+        }
+      ],
+      "name": "Inflammatory bowel disease"
+    },
+    {
+      "text": "The nerve problems can mimic this autoimmune nerve condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical and electrophysiological features may mimic those of other conditions including chronic inflammatory demyelinating polyradiculoneuropathy (CIDP)"
+        }
+      ],
+      "name": "Chronic inflammatory demyelinating polyradiculoneuropathy (CIDP)"
+    },
+    {
+      "text": "MNGIE can look like other conditions. These include chronic inflammatory demyelinating polyradiculoneuropathy and Charcot-Marie-Tooth disease.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The clinical and electrophysiological features may mimic those of other conditions including chronic inflammatory demyelinating polyradiculoneuropathy (CIDP) and Charcot-Marie-Tooth disease"
+        }
+      ],
+      "name": "Charcot-Marie-Tooth disease"
+    },
+    {
+      "text": "Conditions caused by mutations in other genes, such as POLG or RRM2B, can cause a very similar set of symptoms. These are sometimes called 'pseudo-MNGIE'.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Phenotypes resembling MNGIE may be seen in patients with other mitochondrial DNA depletion syndromes including POLG or RRM2B mutations and Kearns-Sayre syndrome. These are often referred to as pseudo-MNGIE manifestations"
+        }
+      ],
+      "name": "Other mitochondrial diseases"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Allogeneic hematopoietic stem cell transplantation (HSCT) is a procedure where healthy stem cells from a donor are given to the patient. It has been shown to correct the chemical problems in the blood and can improve gut symptoms. However, it is a risky procedure with a high rate of serious complications and death, especially if the patient is already very unwell. It is recommended to do it early, when the patient is still relatively healthy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Although HSCT corrects biochemical abnormalities and improves gastrointestinal symptoms, the procedure can be risky in subjects already in poor medical condition as are many MNGIE patients."
+        },
+        {
+          "src": "S3",
+          "quote": "MNGIE patients should be submitted to HSCT when they are still relatively healthy, in order to minimize the complications of the procedure."
+        },
+        {
+          "src": "S6",
+          "quote": "A retrospective analysis of all known patients suffering from MNGIE treated with allogeneic hematopoietic stem cell transplantation between 2005 and 2011 showed that 9 of 24 patients (37.5%) were alive during the last follow-up"
+        }
+      ],
+      "name": "Allogeneic hematopoietic stem cell transplantation (HSCT)",
+      "use": "To restore the missing enzyme and improve symptoms",
+      "watch": "High risk of serious complications and death, especially if the patient is in poor health.",
+      "standing": "In use"
+    },
+    {
+      "text": "Carrier erythrocyte entrapped thymidine phosphorylase (CEETP) is a type of enzyme replacement therapy. The patient's own red blood cells are taken out, loaded with the missing enzyme made in a lab, and then given back. This has been shown to improve symptoms in some patients. It needs to be repeated regularly and is often used as a bridge to a transplant or for people who cannot have one.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In this approach, recombinant thymidine phosphorylase is encapsulated within autologous erythrocytes previously removed and subjected to reversible hypo-osmotic dialysis to enable encapsulation of TP, which are then returned to the patient."
+        },
+        {
+          "src": "S6",
+          "quote": "clinical assessments between 6.5 and 23 months after initiating CEETP revealed significant improvements."
+        },
+        {
+          "src": "S6",
+          "quote": "CEETP should be considered a rescue or maintenance therapy for MNGIE patients prior to the availability of a suitable allogeneic hematopoietic stem cell transplantation or liver donor or as an alternative therapy for patients who have irreversible end-stage disease and are without an optimally matched donor."
+        }
+      ],
+      "name": "Carrier erythrocyte entrapped thymidine phosphorylase (CEETP)",
+      "use": "To improve symptoms",
+      "watch": "Needs to be repeated regularly.",
+      "standing": "In use"
+    },
+    {
+      "text": "Liver transplantation involves replacing the patient's liver with a healthy one from a donor. The liver makes a lot of the missing enzyme, so this can correct the chemical problems in the blood. It has been used successfully in some patients. It is a major operation with its own risks and requires long-term medication to stop the body rejecting the new liver.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Liver transplantation may represent a suitable alternative option for treating patients with MNGIE. Since there is a high thymidine phosphorylase expression in the liver and transplantation success is estimated at 90% of cases, it has been proposed as a good source of TP."
+        },
+        {
+          "src": "S6",
+          "quote": "A 25-year-old severely affected MNGIE patient underwent liver transplantation. Serum levels of toxic nucleosides rapidly normalized. At 400 days of follow-up, the patient’s clinical conditions are stable."
+        },
+        {
+          "src": "S7",
+          "quote": "this approach requires matched organ donors (which are limited), involves transplantation related risks and requires long-term immunosuppression which all can further affect the quality of life of the patients."
+        }
+      ],
+      "name": "Liver transplantation",
+      "use": "To provide a source of the missing enzyme",
+      "watch": "Major surgery with risks, requires a donor, and needs long-term anti-rejection medication.",
+      "standing": "In use"
+    },
+    {
+      "text": "Dialysis through the abdomen can temporarily remove some of the harmful chemicals from the blood. It has been shown to improve gut symptoms in some patients, but the effect is not permanent and the chemicals build up again. It is not a long-term solution.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "CAPD significantly reduced plasma nucleoside levels and, after one year, obtained a clinical improvement in terms of the disappearance of vomiting, nausea, and epigastric pain, an increase in body weight, an improvement in motility and muscle strength, and an improvement of numbness."
+        },
+        {
+          "src": "S6",
+          "quote": "However, 15 months after the initiation of CAPD, dThd and dUrd plasma levels increased with subsequent re-appearance of gastrointestinal symptoms and severe ophthalmoplegia progression."
+        }
+      ],
+      "name": "Dialysis",
+      "use": "To temporarily remove harmful chemicals from the blood",
+      "watch": "The effect is temporary and symptoms return when the chemicals build up again.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "MNGIE is inherited in an autosomal recessive way. This means a person needs to inherit two faulty copies of the gene, one from each parent, to have the condition. Parents who carry one faulty copy are called carriers. They do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the autosomal recessive inheritance translates to a 25% risk for offspring of carrier parents to be affected, whereas 50% will be asymptomatic carriers."
+        }
+      ],
+      "q": "How is MNGIE inherited?"
+    },
+    {
+      "text": "If both parents are carriers, there is a 25% chance with each pregnancy that their child will have MNGIE. There is a 50% chance the child will be a carrier like the parents.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the autosomal recessive inheritance translates to a 25% risk for offspring of carrier parents to be affected, whereas 50% will be asymptomatic carriers."
+        }
+      ],
+      "q": "What are the chances of my children having MNGIE?"
+    },
+    {
+      "text": "Genetic counseling is recommended for people with MNGIE and their families.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Genetic counseling should be made available to affected individuals and their families."
+        }
+      ],
+      "q": "Should my family members be tested?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Because of the severe weight loss and gut problems, people with MNGIE often need special support with their diet. In some cases, feeding through a tube or directly into the bloodstream (parenteral nutrition) may be needed to keep them healthy.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Gastrointestinal dysfunctions eventually lead to malnutrition, cachexia and severe weight loss with averages of 15 Kg loss being reported"
+        },
+        {
+          "src": "S6",
+          "quote": "By by-passing the dysfunctional gastrointestinal system by total parenteral nutrition (TPN), patients can recover some weight"
+        }
+      ],
+      "title": "Nutrition"
+    },
+    {
+      "text": "The nerve problems can make it hard to walk or use the hands.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "This manifests as numbness, paraesthesia (tingling sensation), foot drop and limb weakness"
+        }
+      ],
+      "title": "Movement"
+    },
+    {
+      "text": "Some people with MNGIE have said they feel anxious or depressed.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Psychiatric manifestations have been noted in MNGIE, with patients reporting anxiety and depression"
+        }
+      ],
+      "title": "Mental health"
+    },
+    {
+      "text": "A case has been reported of a man who could not ejaculate. He was given genetic counseling and advice on assisted reproductive techniques.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "We are presenting a patient who had MNGIE syndrome and presented with anejaculation for the first time in the literature."
+        },
+        {
+          "src": "S13",
+          "quote": "The patient was given genetic counseling and was informed about assisted reproductive techniques and that his partner should be screened for MNGIE syndrome."
+        }
+      ],
+      "title": "Fertility and family planning"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the brain scan a reliable marker of how the disease is progressing?",
+      "a": {
+        "text": "Some experts say the changes seen on a brain scan do not always match how severe the symptoms are or how the disease is progressing. They should not be used as a reliable marker of the disease's evolution.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "In our experience, the severity of phenotype and biochemical and molecular findings did not clearly correlate with the distribution and extension of the leukoencephalopathy. Thus, it should not be considered a reliable marker of disease evolution."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies suggest that the brain scan findings can change over time and may be related to the specific genetic mutation a person has or how much of the enzyme is still working.",
+        "evidence": [
+          {
+            "src": "S6",
+            "quote": "However, other studies reported that brain MRI findings might vary with TYMP mutations and residual TP activity."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "What tests do we need to do to confirm the diagnosis of MNGIE?",
+        "Could my child's symptoms be caused by another condition?",
+        "How long does it usually take to get the results of the genetic tests?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What are the different treatment options available for my child, and what are the pros and cons of each?",
+        "Is my child a good candidate for a stem cell transplant, and if so, when is the best time to do it?",
+        "What are the main risks and side effects of the treatments you are recommending?"
+      ]
+    },
+    {
+      "when": "About daily life and support",
+      "qs": [
+        "What kind of diet or feeding support does my child need to maintain their weight?",
+        "What kind of physical or occupational therapy would be helpful?",
+        "Can you refer us to a genetic counselor or a support group for families with MNGIE?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known exactly how the build-up of chemicals leads to the damage in the mitochondrial DNA. The precise mechanism is still being studied.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The accumulation of nucleosides also causes imbalances in mitochondrial DNA (mtDNA) deoxyribonucleoside triphosphates (dNTPs), which may play a direct or indirect role in the mtDNA depletion/deletion abnormalities, although the exact underlying mechanism remains unknown."
+        }
+      ]
+    },
+    {
+      "text": "It is not clear what makes the disease progress faster or slower in different people. There are no reliable tests to predict how the disease will develop or to monitor its progression.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Factors predictive of progression and appropriate tests for monitoring are still undefined."
+        }
+      ]
+    },
+    {
+      "text": "The best time to do a stem cell transplant is not yet clear.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "it is not yet clear when the best time to do a transplant is."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood why the white matter changes in the brain seen on a scan often do not cause symptoms. The exact cause of these changes is still an open question.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The reasons why the leukoencephalopathy remains asymptomatic are yet to be elucidated"
+        }
+      ]
+    }
+  ]
+}

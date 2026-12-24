@@ -1,0 +1,655 @@
+{
+  "orpha": "57145",
+  "slug": "sunct-syndrome",
+  "name": "SUNCT syndrome",
+  "synonyms": [
+    "Short-lasting unilateral neuralgiform headache attacks with conjunctival injection and tearing"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:57145",
+      "url": "https://www.orpha.net/en/disease/detail/57145",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Silva 2026: Short-Lasting Unilateral Neuralgiform Headache Attacks With Conjunctival Injection and Tearing (SUNCT) Across Two Decades: Longitudinal Characterization and Multimodal Management of a Refractory Case",
+      "url": "https://doi.org/10.7759/cureus.112845",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Cohen 2007: Short-lasting unilateral neuralgiform headache attacks with conjunctival injection and tearing",
+      "url": "https://doi.org/10.1111/j.1468-2982.2007.01352.x",
+      "kind": "study"
+    },
+    "S5": {
+      "label": "Pareja 1995: SUNCT syndrome: trials of drugs and anesthetic blockades",
+      "url": "https://doi.org/10.1111/j.1526-4610.1995.hed3503138.x",
+      "kind": "study"
+    },
+    "S7": {
+      "label": "Etemadifar 2008: Efficacy of gabapentin in the treatment of SUNCT syndrome",
+      "url": "https://doi.org/10.1111/j.1468-2982.2008.01673.x",
+      "kind": "study"
+    },
+    "S8": {
+      "label": "Cação 2016: SUNCT syndrome: A cohort of 15 Portuguese patients",
+      "url": "https://doi.org/10.1177/0333102415620252",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "SUNCT syndrome is a rare primary headache disorder. It causes very brief, one-sided attacks of head pain. These attacks usually come with a red eye and tearing. Inheritance is not applicable.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Short-lasting Unilateral Neuralgiform headache attacks with Conjunctival injection and Tearing (SUNCT) is a rare primary headache disorder classified as a trigeminal autonomic cephalalgia according to the International Classification of Headache Disorders, third edition. It is characterized by brief attacks of strictly unilateral head pain lasting from 1 to 600 seconds, typically accompanied by prominent ipsilateral cranial autonomic symptoms such as conjunctival injection and lacrimation."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "SUNCT is a rare primary headache disorder in the trigeminal autonomic cephalalgia family. Attacks are strictly one-sided, usually around the eye or temple, and last from 1 to 600 seconds. They can happen many times a day and are often severe. A red eye and tearing on the same side are typical.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Short-lasting Unilateral Neuralgiform headache attacks with Conjunctival injection and Tearing (SUNCT) is a rare primary headache disorder classified as a trigeminal autonomic cephalalgia according to the International Classification of Headache Disorders, third edition."
+        },
+        {
+          "src": "S2",
+          "quote": "It is characterized by brief attacks of strictly unilateral head pain lasting from 1 to 600 seconds, typically accompanied by prominent ipsilateral cranial autonomic symptoms such as conjunctival injection and lacrimation. Attacks may occur multiple times per day and can be highly disabling due to their frequency and intensity."
+        },
+        {
+          "src": "S8",
+          "quote": "Pain was mostly orbital, periorbital or temporal. Cranial autonomic signs/symptoms were universally present"
+        }
+      ]
+    },
+    {
+      "text": "We do not yet know the exact cause. It is thought to work through the trigeminal-autonomic reflex. In this reflex, pain signals from the trigeminal nerve start a parasympathetic response. This response causes the eye and face symptoms. Functional and clinical studies suggest that activation of the hypothalamus helps create the attacks. Some patients have blood vessels touching the trigeminal nerve. This contact may be a contributing factor in a subset of cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathophysiology of SUNCT is not fully understood but is believed to involve activation of the trigeminal-autonomic reflex, leading to simultaneous trigeminal nociceptive activation and cranial parasympathetic outflow. Functional and clinical studies suggest that hypothalamic activation contributes to the generation of attacks, a mechanism shared with other trigeminal autonomic cephalalgias."
+        },
+        {
+          "src": "S2",
+          "quote": "Neurovascular contact between cerebellopontine arterial loops and the trigeminal nerve has been reported in a substantial proportion of SUNCT/SUNA patients, particularly when associated with morphological changes such as nerve displacement, distortion, or atrophy."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on clinical criteria: frequent, brief, one-sided attacks with at least one autonomic symptom. Brain imaging, especially high-resolution MRI with dedicated trigeminal nerve sequences, is recommended. In a study of 52 patients, functional imaging showed hypothalamic activation in some SUNCT patients during attacks.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of SUNCT is based on well-established criteria, including a minimum number of attacks, specific pain characteristics, short duration, high frequency, and the presence of ipsilateral cranial autonomic symptoms."
+        },
+        {
+          "src": "S2",
+          "quote": "High-resolution magnetic resonance imaging with dedicated trigeminal nerve protocols is recommended, ideally combining 3D T2-weighted sequences, time-of-flight MR angiography, and contrast-enhanced T1-weighted imaging."
+        },
+        {
+          "src": "S4",
+          "quote": "Fifty-two patients (43 SUNCT, 9 SUNA) were studied to determine the clinical phenotype of these conditions and response to medications. A functional imaging study explored activation of the posterior hypothalamus in attacks of SUNCT/SUNA."
+        },
+        {
+          "src": "S4",
+          "quote": "On functional imaging there was hypothalamic activation bilaterally in 5/9 SUNCT patients, and contralaterally in two patients."
+        }
+      ]
+    },
+    {
+      "text": "Treatment is often challenging. Lamotrigine is frequently considered first-line, with reported response rates up to 80%, but many patients need multiple strategies. Indomethacin is ineffective in SUNCT. Intravenous lidocaine was effective in all cases in one study. Other options include gabapentin, clonazepam, and nerve blocks. Microvascular decompression surgery has been associated with remission in about 70-75% of carefully selected cases with clear neurovascular compression.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although lamotrigine is frequently considered a first-line therapy, many patients require multiple treatment strategies due to refractory or recurrent symptoms."
+        },
+        {
+          "src": "S2",
+          "quote": "Despite intolerance or refractoriness to lamotrigine, often considered first-line therapy, with reported response rates of up to 80%, sustained control was achieved through a combination of gabapentin, clonazepam, and targeted anesthetic nerve blocks."
+        },
+        {
+          "src": "S4",
+          "quote": "Indomethacin is ineffective on single-blind testing. Intravenous lidocaine was effective in all cases."
+        },
+        {
+          "src": "S2",
+          "quote": "Microvascular decompression (MVD) has been associated with complete or near-complete remission in approximately 70-75% of carefully selected cases, particularly when clear ipsilateral compression is demonstrated."
+        }
+      ]
+    },
+    {
+      "text": "The condition is chronic and can relapse. Long-term data are scarce due to its rarity. A 21-year follow-up of one patient showed multiple periods of remission and recurrence. Destructive procedures like thermocoagulation carry a risk of painful numbness of the face (anaesthesia dolorosa), a serious complication.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case represents one of the longest reported follow-ups of a patient with Short-lasting Unilateral Neuralgiform headache attacks with Conjunctival injection and Tearing (SUNCT), documenting a 21-year disease course of a rare disorder characterized by multiple periods of remission and recurrence."
+        },
+        {
+          "src": "S2",
+          "quote": "Painful anesthesia (anesthesia dolorosa) is an uncommon but potentially devastating complication of destructive trigeminal procedures."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Europe: 1-9 / 100 000. Point prevalence, Australia: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "How long attacks last",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is characterized by brief attacks of strictly unilateral head pain lasting from 1 to 600 seconds"
+        }
+      ],
+      "value": "1 to 600 seconds"
+    },
+    {
+      "text": "Typical age at onset",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptom onset typically occurs at 40 years of age"
+        }
+      ],
+      "value": "Around 40 years"
+    },
+    {
+      "text": "Response to indomethacin",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Indomethacin is ineffective on single-blind testing."
+        }
+      ],
+      "value": "Ineffective"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A trigger, sometimes a touch on the face, can activate the trigeminal nerve on one side.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Cutaneous triggers within the trigeminal distribution, as observed in this patient, further reinforce this overlap with trigeminal neuralgia."
+        }
+      ]
+    },
+    {
+      "text": "This activates the trigeminal-autonomic reflex, a circuit that links pain signals to the parasympathetic nervous system.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Current evidence supports the involvement of the trigeminal-autonomic reflex, in which activation of trigeminal nociceptive pathways triggers parasympathetic outflow via connections with the superior salivatory nucleus, resulting in the characteristic cranial autonomic features."
+        }
+      ]
+    },
+    {
+      "text": "The hypothalamus, a deep brain region, becomes activated during attacks, which may amplify the pain and autonomic response.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Neuroimaging studies across trigeminal autonomic cephalalgias have consistently demonstrated activation of the posterior hypothalamic region during attacks, suggesting a key role of hypothalamic dysregulation in the modulation of pain and autonomic responses."
+        }
+      ]
+    },
+    {
+      "text": "The result is a brief, severe, one-sided pain attack, usually around the eye, with a red eye and tearing on the same side.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In SUNCT (Short-lasting Unilateral Neuralgiform headache attacks with Conjunctival injection and Tearing), pain typically follows the V1 distribution, involving the periorbital and frontal regions, with associated autonomic symptoms (ipsilateral conjunctival injection and lacrimation)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is typically around 40 years of age, but can occur in adolescence, as in one reported case where symptoms began at 14.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Symptom onset typically occurs at 40 years of age; in our patient, onset occurred at 14 years."
+        }
+      ],
+      "age": "Adolescence to adulthood",
+      "title": "Onset"
+    },
+    {
+      "text": "The condition is chronic and can last for decades, with periods of remission and recurrence. One patient was followed for 21 years with multiple relapses.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case represents one of the longest reported follow-ups of a patient with Short-lasting Unilateral Neuralgiform headache attacks with Conjunctival injection and Tearing (SUNCT), documenting a 21-year disease course of a rare disorder characterized by multiple periods of remission and recurrence."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Course"
+    }
+  ],
+  "body": [
+    {
+      "text": "Severe, brief, one-sided pain, usually around the eye (periorbital) or in the temple. The pain follows the ophthalmic division (V1) of the trigeminal nerve.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In SUNCT (Short-lasting Unilateral Neuralgiform headache attacks with Conjunctival injection and Tearing), pain typically follows the V1 distribution, involving the periorbital and frontal regions"
+        },
+        {
+          "src": "S8",
+          "quote": "Pain was mostly orbital, periorbital or temporal."
+        }
+      ],
+      "part": "Head and face",
+      "name": "Head and face"
+    },
+    {
+      "text": "A red eye (conjunctival injection) and tearing (lacrimation) on the same side as the pain are very common. Eyelid swelling can also occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Epiphora: Very frequent (99-80%). Conjunctival hyperemia: Very frequent (99-80%)."
+        },
+        {
+          "src": "S2",
+          "quote": "Associated symptoms included lacrimation, conjunctival injection, and eyelid edema"
+        }
+      ],
+      "part": "Eye",
+      "name": "Eye"
+    },
+    {
+      "text": "Runny nose (rhinorrhea) or nasal congestion on the same side can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Rhinorrhea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nasal congestion: Occasional (29-5%)."
+        }
+      ],
+      "part": "Nose",
+      "name": "Nose"
+    },
+    {
+      "text": "Sweating (hyperhidrosis) and flushing on the affected side of the face are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hyperhidrosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Flushing: Frequent (79-30%)."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the pattern of attacks: brief, one-sided pain with at least one autonomic symptom like a red eye or tearing. Other conditions must be ruled out.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The diagnosis of SUNCT is based on well-established criteria, including a minimum number of attacks, specific pain characteristics, short duration, high frequency, and the presence of ipsilateral cranial autonomic symptoms."
+        },
+        {
+          "src": "S2",
+          "quote": "In addition, at least one autonomic feature, such as conjunctival injection, lacrimation, nasal congestion, or eyelid edema, is required, and alternative diagnoses, including trigeminal neuralgia, cluster headache, paroxysmal hemicrania, hemicrania continua, SUNA, and secondary trigeminal autonomic cephalalgias associated with structural lesions, must be excluded."
+        }
+      ]
+    },
+    {
+      "text": "Brain imaging with high-resolution MRI and MR angiography is recommended. This is to look for neurovascular contact with the trigeminal nerve and to exclude secondary causes such as structural lesions.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "High-resolution magnetic resonance imaging with dedicated trigeminal nerve protocols is recommended, ideally combining 3D T2-weighted sequences, time-of-flight MR angiography, and contrast-enhanced T1-weighted imaging. These complementary techniques allow detailed visualization of neurovascular relationships and identification of morphological nerve changes"
+        },
+        {
+          "src": "S2",
+          "quote": "Neuroimaging plays a critical role in evaluating SUNCT, particularly in identifying neurovascular conflict and excluding secondary causes."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This is a closely related condition. The two can overlap and create diagnostic challenges.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The clinical spectrum also overlaps with related conditions such as Short-lasting Unilateral Neuralgiform headache attacks with cranial Autonomic symptoms (SUNA) and other short-lasting neuralgiform headaches, which can create diagnostic challenges in clinical practice."
+        }
+      ],
+      "name": "SUNA"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Lamotrigine is often considered first-line for preventing SUNCT attacks. It has been shown to be effective in open-label trials, with reported response rates up to 80%. However, some patients are intolerant or do not respond.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Although lamotrigine is frequently considered a first-line therapy, many patients require multiple treatment strategies due to refractory or recurrent symptoms."
+        },
+        {
+          "src": "S2",
+          "quote": "Despite intolerance or refractoriness to lamotrigine, often considered first-line therapy, with reported response rates of up to 80%, sustained control was achieved through a combination of gabapentin, clonazepam, and targeted anesthetic nerve blocks."
+        },
+        {
+          "src": "S4",
+          "quote": "Open-label trails showed the effectiveness of lamotrigine, topiramate and gabapentin."
+        }
+      ],
+      "name": "Lamotrigine",
+      "use": "Prevention of attacks",
+      "watch": "Some patients are intolerant or do not respond; it is not effective for everyone.",
+      "standing": "In use"
+    },
+    {
+      "text": "Gabapentin has been shown to reduce the frequency, intensity, and duration of SUNCT attacks. In a small study of 8 patients, 5 were completely relieved after 4 weeks.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Eight patients with SUNCT syndrome underwent a 4-week, open-label, daily treatment of 600-900 mg GBP. The frequency, intensity and duration of attacks were compared before and after the trial. After 4 weeks of treatment, intensity, duration and frequency of headaches were significantly (P < 0.05) reduced. In addition, five patients (62.5%) were completely relieved from headaches"
+        },
+        {
+          "src": "S4",
+          "quote": "Open-label trails showed the effectiveness of lamotrigine, topiramate and gabapentin."
+        }
+      ],
+      "name": "Gabapentin",
+      "use": "Prevention of attacks",
+      "watch": "Evidence comes from small studies; it may not work for everyone.",
+      "standing": "In use"
+    },
+    {
+      "text": "Topiramate has shown effectiveness in open-label trials for SUNCT. In a cohort of 15 patients, one responded to topiramate.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Open-label trails showed the effectiveness of lamotrigine, topiramate and gabapentin."
+        },
+        {
+          "src": "S8",
+          "quote": "Fifteen patients were identified (eight males:seven females), with mean age at onset of 49.7 years, mean number of attacks per day of 7.5 and mean attack duration of 54.6 seconds."
+        },
+        {
+          "src": "S8",
+          "quote": "Most patients responded to lamotrigine, one to topiramate and another to eslicarbazepine."
+        }
+      ],
+      "name": "Topiramate",
+      "use": "Prevention of attacks",
+      "watch": "Evidence is limited to small studies and case series.",
+      "standing": "In trials"
+    },
+    {
+      "text": "Nerve blocks involve injecting a local anaesthetic, sometimes with a steroid, into specific nerves around the head and neck. In one long-term case, they provided temporary relief.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "local nerve blocks using lidocaine 2% and dexamethasone 4 mg were administered at painful points, employing the \"follow-the-pain\" strategy and at the greater occipital nerve, resulting in complete relief for 1 week."
+        }
+      ],
+      "name": "Nerve blocks",
+      "use": "Temporary relief of pain",
+      "watch": "Relief is often temporary.",
+      "standing": "In use"
+    },
+    {
+      "text": "Microvascular decompression is a surgery to relieve pressure on the trigeminal nerve caused by a blood vessel. It has been associated with complete or near-complete remission in about 70-75% of carefully selected cases with clear neurovascular compression. However, not all patients benefit, and relief can be temporary.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Microvascular decompression (MVD) has been associated with complete or near-complete remission in approximately 70-75% of carefully selected cases, particularly when clear ipsilateral compression is demonstrated. However, treatment failures and recurrences have also been reported."
+        },
+        {
+          "src": "S2",
+          "quote": "Neurovascular contact between cerebellopontine arterial loops and the trigeminal nerve has been reported in a substantial proportion of SUNCT/SUNA patients, particularly when associated with morphological changes such as nerve displacement, distortion, or atrophy."
+        }
+      ],
+      "name": "Microvascular decompression",
+      "use": "Surgery for patients with clear neurovascular compression",
+      "watch": "Not all patients benefit; relief can be temporary.",
+      "standing": "In use"
+    },
+    {
+      "text": "Destructive procedures like thermocoagulation have been used but carry a risk of painful numbness of the face (anaesthesia dolorosa), a serious complication. They should be used with caution.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Painful anesthesia (anesthesia dolorosa) is an uncommon but potentially devastating complication of destructive trigeminal procedures."
+        },
+        {
+          "src": "S2",
+          "quote": "Consequently, destructive procedures should be reserved for carefully selected patients after a thorough discussion of the risk of irreversible neuropathic complications."
+        }
+      ],
+      "name": "Thermocoagulation",
+      "use": "Destructive procedure for pain relief",
+      "watch": "Risk of painful anesthesia, a potentially disabling neuropathic pain.",
+      "standing": "In use"
+    },
+    {
+      "text": "Onabotulinum toxin (Botox) injections have been used in one case as part of a long-term management strategy. They were given every 3 to 4 months and may have contributed to stabilization, but their isolated effect is unknown.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "onabotulinum toxin injections were administered every 3 to 4 months, at first 75 U following the pain and later at sites specified in the PREEMPT protocol."
+        },
+        {
+          "src": "S2",
+          "quote": "The adjunctive use of onabotulinum toxin may have contributed to long-term stabilization, although its isolated effect cannot be determined."
+        }
+      ],
+      "name": "Onabotulinum toxin",
+      "use": "Adjunctive therapy for long-term stabilization",
+      "watch": "Its specific effect on SUNCT is not well established.",
+      "standing": "In use"
+    },
+    {
+      "text": "Clonazepam has been used in combination with other medicines for SUNCT. In one long-term case, it was part of a regimen that controlled pain and facial myoclonus.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "treatment with gabapentin 400 mg TID, indomethacin 50 mg BID, amitriptyline 25 mg BID, and clonazepam 1 mg TID was initiated. Pain and facial myoclonus were controlled."
+        }
+      ],
+      "name": "Clonazepam",
+      "use": "Part of a multimodal regimen for pain control",
+      "watch": "It is used in combination with other medicines.",
+      "standing": "In use"
+    },
+    {
+      "text": "Duloxetine was used in one patient to help control painful anesthesia, a complication of previous nerve procedures. It was partially effective.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "duloxetine 60 mg/day was initiated. Painful anesthesia persisted but was partially controlled with duloxetine and pregabalin."
+        }
+      ],
+      "name": "Duloxetine",
+      "use": "Management of painful anesthesia, a complication of nerve procedures",
+      "watch": "It only partially controlled the pain in the reported case.",
+      "standing": "In use"
+    },
+    {
+      "text": "Pregabalin was used in one patient to help control painful anesthesia. It was partially effective.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Painful anesthesia persisted but was partially controlled with duloxetine and pregabalin."
+        }
+      ],
+      "name": "Pregabalin",
+      "use": "Management of painful anesthesia, a complication of nerve procedures",
+      "watch": "It only partially controlled the pain in the reported case.",
+      "standing": "In trials"
+    },
+    {
+      "text": "In a study of 9 SUNCT patients, carbamazepine had only a partial effect in some, and no drug had a consistent, lasting, complete effect.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nine patients with the SUNCT syndrome (Spanish and Norwegian patients) have, over many years, been given several drugs effective in the cluster headache syndrome, trigeminal neuralgia, and other headaches, as well as drugs not previously used in headache."
+        },
+        {
+          "src": "S5",
+          "quote": "Although a partial effect was obtained with carbamazepine and corticosteroids in some patients, none of the drugs or anesthetic blockades had consistent, lasting, complete effect on headache paroxysms in SUNCT."
+        }
+      ],
+      "name": "Carbamazepine",
+      "use": "Not consistently effective for SUNCT",
+      "watch": "It does not provide consistent, lasting relief.",
+      "standing": "Stopped"
+    },
+    {
+      "text": "In a study of 9 patients, corticosteroids had a partial effect in some, but no consistent, lasting, complete effect.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Nine patients with the SUNCT syndrome (Spanish and Norwegian patients) have, over many years, been given several drugs effective in the cluster headache syndrome, trigeminal neuralgia, and other headaches, as well as drugs not previously used in headache."
+        },
+        {
+          "src": "S5",
+          "quote": "Although a partial effect was obtained with carbamazepine and corticosteroids in some patients, none of the drugs or anesthetic blockades had consistent, lasting, complete effect on headache paroxysms in SUNCT."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Not consistently effective for SUNCT",
+      "watch": "It does not provide consistent, lasting relief.",
+      "standing": "Stopped"
+    }
+  ],
+  "family": [
+    {
+      "text": "SUNCT syndrome is not inherited. It is not passed from parent to child.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The attacks can be highly disabling due to their frequency and intensity. The condition can affect quality of life, but long-term management can lead to periods of remission and good quality of life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Attacks may occur multiple times per day and can be highly disabling due to their frequency and intensity."
+        },
+        {
+          "src": "S2",
+          "quote": "She has remained free of typical SUNCT attacks for several years, with only mild residual pain and good quality of life."
+        }
+      ],
+      "title": "Daily life"
+    },
+    {
+      "text": "The condition is chronic and requires long-term follow-up. A multidisciplinary approach is often needed.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "This case illustrates the chronic nature of the pathology and emphasizes the importance of long-term longitudinal follow-up and multidisciplinary management in treatment-resistant presentations."
+        }
+      ],
+      "title": "Long-term management"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is neurovascular compression the main cause of SUNCT?",
+      "a": {
+        "text": "Some sources suggest that neurovascular compression plays a key role, as microvascular decompression has been successful in a significant proportion of patients with clear compression.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "Microvascular decompression (MVD) has been associated with complete or near-complete remission in approximately 70-75% of carefully selected cases, particularly when clear ipsilateral compression is demonstrated."
+          }
+        ]
+      },
+      "b": {
+        "text": "In one patient with clear neurovascular compression, surgery provided only temporary relief, suggesting that neurovascular compression may be a facilitating factor rather than the sole cause.",
+        "evidence": [
+          {
+            "src": "S2",
+            "quote": "In the present patient, despite radiological evidence of neurovascular conflict and subsequent surgical intervention, clinical improvement was only transient, suggesting that neurovascular compression may act as a facilitating or perpetuating factor rather than the sole etiological mechanism of SUNCT."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests do I need to rule out other causes of my symptoms?",
+        "Could my symptoms be a different type of headache, and how can we be sure it is SUNCT?",
+        "What does the MRI show about my trigeminal nerve?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What is the first-line treatment for SUNCT, and what are the chances it will work for me?",
+        "If the first treatment does not work, what are the next options?",
+        "What are the risks of the treatments being considered, especially any that involve surgery or nerve procedures?"
+      ]
+    },
+    {
+      "when": "About long-term care",
+      "qs": [
+        "How often should I have follow-up appointments, and what will they involve?",
+        "What should I do if my attacks come back after a period of remission?",
+        "Are there any lifestyle changes or triggers I should be aware of?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not fully understand how SUNCT works. It is believed to involve the trigeminal-autonomic reflex.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The pathophysiology of SUNCT is not fully understood but is believed to involve activation of the trigeminal-autonomic reflex"
+        }
+      ]
+    },
+    {
+      "text": "The long-term natural history of the condition is poorly characterized because of its rarity and the limited follow-up in most studies.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Long-term observational data on SUNCT remain scarce due to the condition's rarity. Most available studies report limited follow-up periods, and the disorder's natural history over decades is poorly characterized."
+        }
+      ]
+    }
+  ]
+}

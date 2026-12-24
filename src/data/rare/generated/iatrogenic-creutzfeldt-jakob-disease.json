@@ -1,0 +1,367 @@
+{
+  "orpha": "576379",
+  "slug": "iatrogenic-creutzfeldt-jakob-disease",
+  "name": "Iatrogenic Creutzfeldt-Jakob disease",
+  "synonyms": [
+    "Iatrogenic MCJ",
+    "iCJD"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:576379",
+      "url": "https://www.orpha.net/en/disease/detail/576379",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Bourgeois 2018: Observance of Sterilization Protocol Guideline Procedures of Critical Instruments for Preventing Iatrogenic Transmission of Creutzfeldt-Jakob Disease in Dental Practice in France, 2017",
+      "url": "https://doi.org/10.3390/ijerph15050853",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Martheswaran 2020: A Contemporary Risk Analysis of Iatrogenic Transmission of Creutzfeldt-Jakob Disease (CJD) via Corneal Transplantation in the United States",
+      "url": "https://doi.org/10.1007/s40123-020-00272-8",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Karatzetzou 2025: Iatrogenic Dementia: Providing Insight into Transmissible Subtype of Alzheimer's Disease, Creutzfeldt-Jakob Disease and Cerebral Amyloid Angiopathy",
+      "url": "https://doi.org/10.3390/biom15040522",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Iatrogenic Creutzfeldt-Jakob disease is a fatal brain condition. It is acquired through medical procedures such as cadaveric dura mater grafts or human growth hormone, not inherited. It causes progressive brain damage.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "CJD, the main representative of human prion diseases, stands for a progressive, fatal neurodegenerative disorder characterized by a long latency and a rapidly evolving disease course with a rather short post-diagnosis survival."
+      },
+      {
+        "src": "S4",
+        "quote": "Depending on the source of exposure, iCJD may be either surgical- or medical-associated. Several infection sources have been recognized, with cadaveric dura mater grafts (hDM) and human growth hormone (hGH) being the most commonly identified among CJD patients."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Iatrogenic Creutzfeldt-Jakob disease (iCJD) is a rare, fatal neurodegenerative disorder. It is acquired through medical or surgical procedures. The condition is characterized by a long incubation period, followed by a rapidly progressive clinical course.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CJD, the main representative of human prion diseases, stands for a progressive, fatal neurodegenerative disorder characterized by a long latency and a rapidly evolving disease course with a rather short post-diagnosis survival."
+        },
+        {
+          "src": "S4",
+          "quote": "Although rare, iatrogenic CJD (iCJD) that is transmitted among individuals through both surgical and medical procedures, is of paramount importance in terms of public health."
+        }
+      ]
+    },
+    {
+      "text": "The most common sources of iCJD exposure are cadaveric dura mater grafts and human growth hormone. Other documented routes include contaminated neurosurgical instruments, stereotactic EEG electrodes, corneal transplants, and human gonadotrophic hormone. The use of cadaveric hGH and dura mater grafts has been prohibited, leading to a significant decline in new cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Several infection sources have been recognized, with cadaveric dura mater grafts (hDM) and human growth hormone (hGH) being the most commonly identified among CJD patients."
+        },
+        {
+          "src": "S4",
+          "quote": "Other potential transmission routes of the disease involve contaminated neurosurgical instruments, stereotactic electroencephalogram (EEG) electrodes, corneal transplants as well as human gonadotrophic hormone."
+        },
+        {
+          "src": "S4",
+          "quote": "As a result of the prohibition of their broad administration, the two most predominant forms of iCJD have dramatically decreased, even though occasional cases may still occur due to the significantly lengthy incubation periods of human prion infections."
+        }
+      ]
+    },
+    {
+      "text": "The mean latency period between exposure and disease onset is estimated to be around 17 years for hGH-related iCJD and 12 years for dura mater graft-related iCJD. However, incubation periods can extend up to 60 years. Since 2013, only 16 additional iCJD cases have been reported.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Interestingly, mean latency between prion transmission and disease onset is estimated to be around 17 and 12 years as far as hGH- and hDM graft-related iCJD are concerned, respectively."
+        },
+        {
+          "src": "S3",
+          "quote": "The latency period of the various forms of CJD has been found to have a longitude of up to 60 years, with an estimated average of 10–11 years for all forms of CJD."
+        },
+        {
+          "src": "S4",
+          "quote": "Since 2013, there have been only 16 additional iCJD cases reported."
+        }
+      ]
+    },
+    {
+      "text": "Prevention of iCJD relies on strict sterilization protocols for medical instruments. Prions are highly resistant to conventional sterilization methods, requiring specific inactivation procedures such as high-temperature steam autoclaving. Adherence to these guidelines is critical to prevent iatrogenic transmission in dental and surgical settings.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Given the high resistance of prions, conventional sterilization processes are inefficient in oral medicine."
+        },
+        {
+          "src": "S2",
+          "quote": "Prions can be inactivated in a type B CLASS steam autoclave by standard EN 13060 as defined in the European Standard for Small Team Sterilisers at a temperature of 270 °F (134 °C) at 21 psi for 18 min."
+        },
+        {
+          "src": "S4",
+          "quote": "Up to today, the implementation of improved decontamination approaches regarding surgical instruments and biological products in conjunction with enhanced identification of potentially infected individuals has led to a significant decrease of CJD inter-human transmission risk."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Iatrogenic CJD is very rare. Fewer than 1 case per million people worldwide.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "<1 / 1 000 000"
+    },
+    {
+      "text": "The most common causes of iCJD are cadaveric dura mater grafts and human growth hormone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Several infection sources have been recognized, with cadaveric dura mater grafts (hDM) and human growth hormone (hGH) being the most commonly identified among CJD patients."
+        }
+      ],
+      "value": "Dura mater and hGH"
+    },
+    {
+      "text": "The average time between exposure and symptom onset is around 17 years for human growth hormone-related iCJD and around 12 years for dura mater graft-related iCJD.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Interestingly, mean latency between prion transmission and disease onset is estimated to be around 17 and 12 years as far as hGH- and hDM graft-related iCJD are concerned, respectively."
+        }
+      ],
+      "value": "12-17 years"
+    },
+    {
+      "text": "New cases have dropped significantly after the broad use of cadaveric dura mater grafts and human growth hormone was stopped, though occasional cases may still occur due to long incubation periods.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "As a result of the prohibition of their broad administration, the two most predominant forms of iCJD have dramatically decreased, even though occasional cases may still occur due to the significantly lengthy incubation periods of human prion infections."
+        }
+      ],
+      "value": "Declining"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person is exposed to prion infection sources through a medical procedure, such as receiving a cadaveric dura mater graft or human growth hormone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Depending on the source of exposure, iCJD may be either surgical- or medical-associated. Several infection sources have been recognized, with cadaveric dura mater grafts (hDM) and human growth hormone (hGH) being the most commonly identified among CJD patients."
+        }
+      ]
+    },
+    {
+      "text": "The disease has a long latency period, meaning symptoms may not appear for many years after exposure.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CJD, the main representative of human prion diseases, stands for a progressive, fatal neurodegenerative disorder characterized by a long latency and a rapidly evolving disease course with a rather short post-diagnosis survival."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the misfolded protein causes damage to brain cells, leading to a loss of neurons and progressive neurological dysfunction.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Based on the prion hypothesis, CJD is attributed to the self-propagation, accumulation and spread of a misfolded disease-causing protein through anatomical pathways within the brain, leading to neuronal cell death and subsequently neurological dysfunction."
+        }
+      ]
+    },
+    {
+      "text": "Symptoms eventually appear, which may include balance problems, memory loss, or muscle jerks, depending on the disease subtype.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The clinical phenotype varies among different disease subtypes including rapidly progressive dementia, cerebellar and extrapyramidal signs, myoclonus and visual symptoms."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is in adulthood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adult."
+        }
+      ],
+      "age": "Adult",
+      "title": "Adult onset"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is the primary site of damage, with the misfolded prion protein causing spongiform changes and neuron loss.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Creutzfeldt-Jakob disease (CJD) is a rare, fatal, neurodegenerative prion disease potentially transmissible through corneal transplantation."
+        },
+        {
+          "src": "S3",
+          "quote": "CJD is classified as a transmissible spongiform encephalopathy (TSE), and is characterized mainly by progressive dementia, neuron loss, spongiform change on histopathological sections, and visual disorders"
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain damage"
+    },
+    {
+      "text": "The cerebellum is often affected, particularly in cases caused by human growth hormone, leading to balance and coordination problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "hGH-induced iCJD is supported to be coupled with a progressive cerebellar syndrome including gait ataxia, cerebellar dysarthria and lower limb pain"
+        }
+      ],
+      "part": "Cerebellum",
+      "name": "Cerebellar syndrome"
+    },
+    {
+      "text": "The eyes may be involved, with visual symptoms reported in some cases, and the cornea has been identified as a potential route of transmission.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "CJD is classified as a transmissible spongiform encephalopathy (TSE), and is characterized mainly by progressive dementia, neuron loss, spongiform change on histopathological sections, and visual disorders"
+        },
+        {
+          "src": "S4",
+          "quote": "Other potential transmission routes of the disease involve contaminated neurosurgical instruments, stereotactic electroencephalogram (EEG) electrodes, corneal transplants as well as human gonadotrophic hormone."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Visual symptoms"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is a clinical challenge because symptoms can resemble other neurodegenerative conditions.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "dementia of iatrogenic etiology represents a new disease entity that requires an individualized investigation process and poses a great clinical challenge as far as patients with AD, CJD and CAA are concerned."
+        }
+      ]
+    },
+    {
+      "text": "Prion diseases have usually been diagnosed by looking at brain tissue after death. This has not been cheap or quick.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Prion diseases have usually been diagnosed through post-mortem histopathological examination of brain tissue, which has been neither cost- nor time-effective."
+        }
+      ]
+    },
+    {
+      "text": "Newer diagnostic tests, such as those using protein misfolding cyclic amplification (PMCA), are being developed for pre-mortem detection of prion disease in blood.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "As of 2018, diagnostic tests utilizing protein misfolding cyclic amplification (PMCA) for pre-mortem detection of prion disease, specifically vCJD, through the blood were being developed."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Sporadic CJD can look like the non-plaque type of iCJD. This type causes rapidly progressive dementia and starts at an older age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "the clinical profile of non-plaque type resembles that of typical sporadic CJD with an old age at onset and rapidly progressive dementia."
+        }
+      ],
+      "name": "Sporadic CJD"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Iatrogenic CJD is not inherited.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The disease course is rapidly progressive, with a short survival time after diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "CJD, the main representative of human prion diseases, stands for a progressive, fatal neurodegenerative disorder characterized by a long latency and a rapidly evolving disease course with a rather short post-diagnosis survival."
+        }
+      ],
+      "title": "Disease progression"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "Could my symptoms be related to a past medical procedure?",
+        "What tests can confirm or rule out iatrogenic CJD?",
+        "How does my specific exposure history affect the diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What supportive care options are available to manage my symptoms?",
+        "Are there any clinical trials I should consider?",
+        "How can we best support my quality of life during this time?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "Is there any risk to my family members?",
+        "What precautions should we take to prevent transmission?",
+        "How can we access support services for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not yet know how Creutzfeldt-Jakob disease could move from a transplanted cornea to the brain and spinal cord.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In fact, the molecular mechanisms underlying how CJD might spread from an implanted cornea to the central nervous system of the host remain entirely unclear."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known whether Aβ and tau iatrogenic transmission can cause symptoms in humans.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Whether Aβ and tau iatrogenic transmission can be translated into clinical manifestations among humans remains to be elucidated."
+        }
+      ]
+    }
+  ]
+}

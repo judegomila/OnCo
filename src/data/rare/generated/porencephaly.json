@@ -1,0 +1,451 @@
+{
+  "orpha": "2940",
+  "slug": "porencephaly",
+  "name": "Porencephaly",
+  "synonyms": [],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2940",
+      "url": "https://www.orpha.net/en/disease/detail/2940",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Puiu 2022: Psychosis Associated with Acquired Porencephaly-Cause or Incidental Finding? Case Report and Review of Literature",
+      "url": "https://doi.org/10.3390/medicina58050586",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Viljoen 1995: Porencephaly and transverse limb defects following severe maternal trauma in early pregnancy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7735509/",
+      "kind": "study"
+    },
+    "S4": {
+      "label": "Machino 2017: A case of a surviving co-twin diagnosed with porencephaly and renal hypoplasia after a single intrauterine fetal death at 21 weeks of gestation in a monochorionic monoamniotic twin pregnancy",
+      "url": "https://doi.org/10.1093/omcr/omw096",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Porencephaly is a rare brain condition where a fluid-filled cavity forms in the brain tissue. It can be present from before birth, often causing movement problems, seizures, and intellectual disability.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Porencephaly, a rare disease affecting the central nervous system, is represented by a cerebrospinal fluid-filled cavity in the brain."
+      },
+      {
+        "src": "S1",
+        "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+      },
+      {
+        "src": "S1",
+        "quote": "Signs and how often they occur: Intellectual disability: Frequent (79-30%). Seizure: Frequent (79-30%). Spasticity: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Porencephaly is a rare central nervous system condition characterised by a cerebrospinal fluid-filled cavity in the brain. It is classified into two main types: congenital and acquired. The condition is primarily associated with neurological and developmental consequences, including intellectual disability, seizures, and movement abnormalities.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Porencephaly, a rare disease affecting the central nervous system, is represented by a cerebrospinal fluid-filled cavity in the brain. There are two types of porencephalic cavities: congenital and acquired. Porencephaly is mainly associated with neurological and developmental consequences."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Intellectual disability: Frequent (79-30%). Seizure: Frequent (79-30%). Spasticity: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "The prevalence of porencephaly at birth is estimated to be between 1 and 9 per 100,000 in both Japan and the United States. The worldwide point prevalence is currently unknown. The condition can present in the antenatal period, infancy, or neonatal period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "How common: Point prevalence, Worldwide: Unknown. Prevalence at birth, Japan: 1-9 / 100 000. Prevalence at birth, United States: 1-9 / 100 000."
+        },
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ]
+    },
+    {
+      "text": "Clinical features vary but frequently include intellectual disability, seizures, and spasticity. Very frequent signs include ventriculomegaly (enlarged brain ventricles), the porencephalic cavity itself, and abnormalities of movement. Hemiplegia or hemiparesis (weakness on one side of the body) and cerebral palsy are also common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Intellectual disability: Frequent (79-30%). Seizure: Frequent (79-30%). Spasticity: Very frequent (99-80%). Ventriculomegaly: Very frequent (99-80%). Porencephaly: Very frequent (99-80%). Hemiplegia/hemiparesis: Frequent (79-30%). Cerebral palsy: Frequent (79-30%). Abnormality of movement: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "In one reported case, a 32-year-old male developed psychotic symptoms, including hallucinations and delusions, associated with a porencephalic cyst likely caused by a traumatic brain injury in childhood. The causal relationship between the chronic psychotic symptoms and the porencephalic cyst was argued in this case.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We present the case of a 32-year-old male diagnosed with a psychotic disorder associated with acquired porencephaly. The porencephalic cystic lesions were most probably due to a traumatic brain injury at the age of 6 years old. The psychotic symptomatology consisted of interoceptive/visceral hallucinations, delusions with persecutory and religious/magic content and disorganised behaviour."
+        },
+        {
+          "src": "S2",
+          "quote": "In conclusion, even though porencephaly was asymptomatic for a long period of time, we argue that there is a causal relationship between the chronic psychotic symptoms and the porencephalic cyst in our case."
+        }
+      ]
+    },
+    {
+      "text": "Porencephaly present from birth can come with other problems that affect how a child grows and develops. In one report, a 13-year-old boy had porencephaly, learning difficulties, one side of his body being smaller, weakness on one side, and missing parts of his fingers or toes. The report said these problems may have come from a lack of oxygen and blood clots in early pregnancy, after the mother had a serious injury.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A 13 year old boy with mental retardation, hemiatrophy and left hemiplegia, right hemifacial microsomia and transverse digital amputations is reported. He is moderately mentally retarded, experiences grand mal seizures and has evidence of a porencephalic cyst in the right frontotemporal region on CT scan."
+        },
+        {
+          "src": "S3",
+          "quote": "It is suggested that the patient's congenital anomalies are a consequence of hypoxia and thrombo-embolic events sustained during early pregnancy."
+        }
+      ]
+    },
+    {
+      "text": "Porencephaly can also occur in surviving co-twins after a single intrauterine fetal death in monochorionic monoamniotic twin pregnancies. In one case, a surviving co-twin was diagnosed with renal hypoplasia and severe neurological damage leading to porencephaly after a single fetal death at 21 weeks of gestation, with live birth at 36 weeks.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Here, we report a case of a surviving co-twin, after a single IUFD at 21 weeks of gestation in a MM twin pregnancy, with an antenatal diagnosis of renal hypoplasia and severe neurological damage leading to porencephaly, and live birth at 36 weeks of gestation."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence at birth",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Prevalence at birth, Japan: 1-9 / 100 000. Prevalence at birth, United States: 1-9 / 100 000."
+        }
+      ],
+      "value": "1-9 per 100,000"
+    },
+    {
+      "text": "Spasticity",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spasticity: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Very frequent (80-99%)"
+    },
+    {
+      "text": "Intellectual disability",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent (30-79%)"
+    },
+    {
+      "text": "Seizures",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Seizure: Frequent (79-30%)."
+        }
+      ],
+      "value": "Frequent (30-79%)"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A fluid-filled cavity forms in the brain tissue, either before birth (congenital) or after birth (acquired).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Porencephaly, a rare disease affecting the central nervous system, is represented by a cerebrospinal fluid-filled cavity in the brain. There are two types of porencephalic cavities: congenital and acquired."
+        }
+      ]
+    },
+    {
+      "text": "In reported cases, the cavity has been linked to a traumatic brain injury in childhood, or to hypoxia (lack of oxygen) and thrombo-embolic events (blood clots) during early pregnancy.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The porencephalic cystic lesions were most probably due to a traumatic brain injury at the age of 6 years old."
+        },
+        {
+          "src": "S3",
+          "quote": "It is suggested that the patient's congenital anomalies are a consequence of hypoxia and thrombo-embolic events sustained during early pregnancy."
+        }
+      ]
+    },
+    {
+      "text": "The presence of the cavity can lead to neurological and developmental consequences, such as intellectual disability, seizures, and movement problems.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Porencephaly is mainly associated with neurological and developmental consequences."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Intellectual disability: Frequent (79-30%). Seizure: Frequent (79-30%). Spasticity: Very frequent (99-80%)."
+        }
+      ]
+    },
+    {
+      "text": "In one reported case, a boy had porencephaly alongside other developmental anomalies, including uneven body growth and limb defects.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "A 13 year old boy with mental retardation, hemiatrophy and left hemiplegia, right hemifacial microsomia and transverse digital amputations is reported."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Antenatal: Porencephaly can be diagnosed before birth, as seen in cases of severe neurological damage in surviving co-twins.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        },
+        {
+          "src": "S4",
+          "quote": "with an antenatal diagnosis of renal hypoplasia and severe neurological damage leading to porencephaly"
+        }
+      ],
+      "age": "Antenatal",
+      "title": "Before birth"
+    },
+    {
+      "text": "Neonatal/Infancy: The condition can present in the neonatal or infancy period.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "age": "Neonatal/Infancy",
+      "title": "Newborn and infant"
+    },
+    {
+      "text": "Acquired porencephaly can develop later in childhood, for example following a traumatic brain injury. In one case, a child developed a porencephalic cyst after a head injury at age 6.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The porencephalic cystic lesions were most probably due to a traumatic brain injury at the age of 6 years old."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    },
+    {
+      "text": "Some individuals may remain asymptomatic for a long period but develop symptoms such as psychotic disorders in adulthood.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We present the case of a 32-year-old male diagnosed with a psychotic disorder associated with acquired porencephaly."
+        },
+        {
+          "src": "S2",
+          "quote": "even though porencephaly was asymptomatic for a long period of time"
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The primary feature is a cerebrospinal fluid-filled cavity in the brain. This can be associated with ventriculomegaly (enlarged brain ventricles).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Porencephaly, a rare disease affecting the central nervous system, is represented by a cerebrospinal fluid-filled cavity in the brain."
+        },
+        {
+          "src": "S1",
+          "quote": "Ventriculomegaly: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "Spasticity (stiffness of muscles) and abnormalities of movement are very frequent. Cerebral palsy is also common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Spasticity: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cerebral palsy: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of movement: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Movement",
+      "name": "Movement"
+    },
+    {
+      "text": "Intellectual disability is a frequent consequence of porencephaly.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        }
+      ],
+      "part": "Cognition",
+      "name": "Cognition"
+    },
+    {
+      "text": "In rare cases, psychotic symptoms such as hallucinations and delusions have been reported in association with porencephaly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Associated psychotic symptoms were reported in a few cases"
+        },
+        {
+          "src": "S2",
+          "quote": "The psychotic symptomatology consisted of interoceptive/visceral hallucinations, delusions with persecutory and religious/magic content and disorganised behaviour."
+        }
+      ],
+      "part": "Mental health",
+      "name": "Mental health"
+    },
+    {
+      "text": "In one case of a surviving co-twin, porencephaly was associated with renal hypoplasia (underdeveloped kidneys).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "with an antenatal diagnosis of renal hypoplasia and severe neurological damage leading to porencephaly"
+        }
+      ],
+      "part": "Kidneys",
+      "name": "Kidneys"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "In reported cases, porencephaly was confirmed by imaging, such as a computed tomography (CT) scan, which showed the porencephalic cystic lesions or cavity in the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The porencephalic cavity was confirmed by a computed tomography scan."
+        },
+        {
+          "src": "S3",
+          "quote": "has evidence of a porencephalic cyst in the right frontotemporal region on CT scan."
+        }
+      ]
+    },
+    {
+      "text": "Antenatal diagnosis is possible, as seen in cases where severe neurological damage leading to porencephaly is detected before birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "with an antenatal diagnosis of renal hypoplasia and severe neurological damage leading to porencephaly"
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The inheritance of porencephaly is described as multigenic/multifactorial or not applicable, suggesting it is not typically inherited in a simple Mendelian pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial, Not applicable."
+        }
+      ],
+      "q": "Inheritance"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with porencephaly may have neurological and developmental consequences, including intellectual disability and spasticity.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Porencephaly is mainly associated with neurological and developmental consequences."
+        },
+        {
+          "src": "S1",
+          "quote": "Signs and how often they occur: Intellectual disability: Frequent (79-30%). Seizure: Frequent (79-30%). Spasticity: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Daily living"
+    },
+    {
+      "text": "In one case, a 32-year-old man with acquired porencephaly had a psychotic disorder, with hallucinations, delusions and disorganised behaviour.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We present the case of a 32-year-old male diagnosed with a psychotic disorder associated with acquired porencephaly."
+        },
+        {
+          "src": "S2",
+          "quote": "The psychotic symptomatology consisted of interoceptive/visceral hallucinations, delusions with persecutory and religious/magic content and disorganised behaviour."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What type of porencephaly does my child have (congenital or acquired)?",
+        "What caused the porencephaly in my child's case?",
+        "What other tests are needed to check for associated conditions?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the goals of treatment for my child's symptoms?",
+        "Are there any specific therapies or medications that can help with movement or seizures?",
+        "How will we monitor for any changes in my child's condition over time?"
+      ]
+    },
+    {
+      "when": "Family",
+      "qs": [
+        "Is there a chance that other family members could be affected?",
+        "What genetic testing, if any, is recommended for our family?",
+        "What support services are available for our family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The worldwide point prevalence of porencephaly is currently unknown.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Point prevalence, Worldwide: Unknown."
+        }
+      ]
+    },
+    {
+      "text": "A few cases have had porencephaly with psychotic symptoms. Because of this, doctors do not yet have a clear way to diagnose or treat these cases.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Associated psychotic symptoms were reported in a few cases, and due to this fact, there is a knowledge gap regarding the diagnostic and therapeutic approach to such cases."
+        }
+      ]
+    }
+  ]
+}

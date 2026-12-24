@@ -1,0 +1,554 @@
+{
+  "orpha": "293843",
+  "slug": "3mc-syndrome",
+  "name": "3MC syndrome",
+  "synonyms": [
+    "Craniofacial-ulnar-renal syndrome",
+    "Malpuech-Michels-Mingarelli-Carnevale syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:293843",
+      "url": "https://www.orpha.net/en/disease/detail/293843",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Alloqmani 2021: Management of Knee Flexion Contracture in a Child With 3MC Syndrome Using Taylor Spatial Frame",
+      "url": "https://doi.org/10.7759/cureus.17403",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Gajek 2020: Association of Polymorphisms of MASP1/3 , COLEC10 , and COLEC11 Genes with 3MC Syndrome",
+      "url": "https://doi.org/10.3390/ijms21155483",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Ashton 2023: 3MC syndrome: molecular findings in previously reported and milder patients expand the natural history and phenotypic spectrum",
+      "url": "https://doi.org/10.1097/mcd.0000000000000443",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "3MC syndrome is a rare genetic condition that affects the face, eyes, and body. It is caused by changes in genes that help cells move correctly during early development.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "3MC syndrome. ORPHA:293843. Also called: Craniofacial-ulnar-renal syndrome; Malpuech-Michels-Mingarelli-Carnevale syndrome."
+      },
+      {
+        "src": "S3",
+        "quote": "Those mutations abort or impair function of their corresponding proteins, resulting in defective control of cell migration at an early stage of embryonal development."
+      },
+      {
+        "src": "S1",
+        "quote": "Hearing impairment: Very frequent (99-80%). Ptosis: Very frequent (99-80%). Epicanthus inversus: Very frequent (99-80%). Highly arched eyebrow: Very frequent (99-80%). Radioulnar synostosis: Very frequent (99-80%)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "3MC syndrome is a rare autosomal recessive disorder associated with mutations in the MASP1, COLEC11, or COLEC10 genes. These genes produce proteins involved in the complement system, which is part of the body's immune defence. The proteins also help guide cells to the right places during early development. When they do not work properly, cells do not move correctly, leading to the features seen in 3MC syndrome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The Malpuech, Michels, Mingarelli, Carnevale (3MC) syndrome is a rare, autosomal recessive genetic- disorder associated with mutations in the MASP1/3 , COLEC1,1 or COLEC10 genes."
+        },
+        {
+          "src": "S3",
+          "quote": "Those mutations abort or impair function of their corresponding proteins, resulting in defective control of cell migration at an early stage of embryonal development."
+        },
+        {
+          "src": "S3",
+          "quote": "The proteins expressed are also factors involved in the activation of complement via the lectin pathway, an important branch of the innate immune system."
+        }
+      ]
+    },
+    {
+      "text": "The condition was first described as four separate syndromes: Malpuech, Michels, Mingarelli, and Carnevale. These were later recognised as one condition because they share many features.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "3MC syndrome is a rare autosomal recessive disorder consisting of four other rare autosomal recessive disorders. The Mingarelli, Malpuech, Michels, and Carnevale syndromes were discovered to be distinct entities sharing some characteristics."
+        },
+        {
+          "src": "S3",
+          "quote": "Since the clinical picture of patients suffering from Carnevale and Mingarelli syndromes overlapped with Michels (MIM 257920) and Malpuech syndromes (MIM 248340), it was suggested that all four disorders should be reclassified into one “3MC syndrome”."
+        }
+      ]
+    },
+    {
+      "text": "The most noticeable symptoms are widely spaced eyes (hypertelorism), drooping eyelids (ptosis), narrow eye openings (blepharophimosis), a type of inner eye fold (epicanthus inversus), and high-arched eyebrows. A significant number of patients have cleft lip and palate, and they often have genitourinary and skeletal anomalies. Hearing loss is very frequent. The condition is more common in families where the parents are related.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most noticeable symptoms in patients with 3MC syndrome are orbital hypertelorism, ptosis, blepharophimosis, epicanthus inversus, and highly arched eyebrows, as observed in our reported patient."
+        },
+        {
+          "src": "S5",
+          "quote": "Patients with 3MC syndrome have a distinctive facial phenotype including hypertelorism, highly arched eyebrows and ptosis. A significant number of patients have bilateral cleft lip and palate and they often exhibit genitourinary and skeletal anomalies."
+        },
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%)."
+        },
+        {
+          "src": "S3",
+          "quote": "The disease is more likely to occur in families with consanguineous parents."
+        }
+      ]
+    },
+    {
+      "text": "By 2020, about 46 patients from 34 families had been identified with 3MC syndrome. The largest number of affected people is in the Middle East. The exact prevalence is unknown, but it is estimated to be less than 1 in 1,000,000.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Up to 2020, the literature has identified approximately 46 patients with 3MC syndrome from 34 families."
+        },
+        {
+          "src": "S3",
+          "quote": "The largest number of affected persons is located in the Middle East."
+        },
+        {
+          "src": "S1",
+          "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+        }
+      ]
+    },
+    {
+      "text": "A case report describes using a Taylor spatial frame to gradually correct knee flexion contracture in a child with 3MC syndrome, which was successful.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We describe a method for decreasing knee flexion contracture in a reported patient that makes use of the Taylor spatial frame (TSF). Accepted results were observed because the patient has full extension, which must be maintained by the brace."
+        },
+        {
+          "src": "S2",
+          "quote": "According to our findings, the TSF was the safest, most accurate, stable fixator, and most efficient solution for treating knee flexion contracture, resulting in high patient and family satisfaction."
+        }
+      ]
+    },
+    {
+      "text": "The immune system is generally not affected in 3MC syndrome, even though the genes involved are part of the complement system. It is thought that other defence mechanisms can compensate for the loss of function.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It was suggested that dysfunction of the lectin pathway can be compensated by other defense mechanisms, which seems to explain why immune system dysfunctions are not part of the 3MC syndrome."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "3MC syndrome is caused by changes in one of three genes: MASP1, COLEC11, or COLEC10.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "3MC syndrome is a rare genetic disorder inherited through an autosomal recessive inheritance pattern caused by mutations in one of three genes: COLEC11 , COLEC10 , and MASP1 ."
+        }
+      ],
+      "value": "3 genes"
+    },
+    {
+      "text": "The condition is inherited in an autosomal recessive pattern, meaning a child needs two copies of the changed gene to be affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "Approximately 46 patients from 34 families had been identified by 2020.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Up to 2020, the literature has identified approximately 46 patients with 3MC syndrome from 34 families."
+        }
+      ],
+      "value": "46 patients"
+    },
+    {
+      "text": "Hearing loss is very frequent, occurring in 80-99% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "value": "80-99%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Changes in the MASP1, COLEC11, or COLEC10 genes mean the proteins they make do not work properly.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Those mutations abort or impair function of their corresponding proteins, resulting in defective control of cell migration at an early stage of embryonal development."
+        }
+      ]
+    },
+    {
+      "text": "These proteins normally help guide cells to the right places during early development in the womb.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Recent data indicate that mannose-binding lectin-associated serine protease-1 (MASP-1), MASP-3, collectin kidney-1 (collectin-11) (CL-K1), and collectin liver-1 (collectin-10) (CL-L1) also participate in the correct migration of neural crest cells (NCC) during embryogenesis."
+        }
+      ]
+    },
+    {
+      "text": "When cells do not move correctly, the face, eyes, and other body parts do not form as expected.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Impaired cell migration interferes with ontogenesis of tissues and organs and leads to the various abnormalities manifested."
+        }
+      ]
+    },
+    {
+      "text": "This leads to the features seen in 3MC syndrome, such as facial differences, cleft lip or palate, and skeletal problems.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients with 3MC syndrome have a distinctive facial phenotype including hypertelorism, highly arched eyebrows and ptosis. A significant number of patients have bilateral cleft lip and palate and they often exhibit genitourinary and skeletal anomalies."
+        }
+      ]
+    },
+    {
+      "text": "The condition is present from before birth, and features may be noticed at birth.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Features are present from before birth (antenatal) and can be noticed at birth (neonatal).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Neonatal."
+        }
+      ],
+      "age": "Before birth to birth",
+      "title": "Before birth and at birth"
+    },
+    {
+      "text": "Growth may be slow after birth (postnatal growth retardation).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Postnatal growth retardation: Frequent (79-30%)."
+        }
+      ],
+      "age": "After birth",
+      "title": "After birth"
+    },
+    {
+      "text": "In one report, a four-year-old child with 3MC syndrome had fixed flexion contracture of both knees.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We report the case of a four-year-old female with 3MC syndrome who was diagnosed with a confirmed mutation in the COLEC11 gene."
+        },
+        {
+          "src": "S2",
+          "quote": "She also showed a hypoplastic of labia majora, bilateral knees fixed flexion contracture, and talipes equinovarus bilaterally."
+        }
+      ],
+      "age": "Early childhood",
+      "title": "Early childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The face may have high-arched eyebrows, widely spaced eyes, narrow eye openings, drooping eyelids, and a cleft lip or palate.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The most noticeable symptoms in patients with 3MC syndrome are orbital hypertelorism, ptosis, blepharophimosis, epicanthus inversus, and highly arched eyebrows, as observed in our reported patient."
+        },
+        {
+          "src": "S1",
+          "quote": "Orofacial cleft: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face and eyes",
+      "name": "Face and eyes"
+    },
+    {
+      "text": "Hearing loss is very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Ears",
+      "name": "Ears"
+    },
+    {
+      "text": "The arms and legs may have problems such as limited movement of the forearm (radioulnar synostosis), hip dislocation, scoliosis (curved spine), and knee flexion contracture (knees that cannot straighten fully).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Radioulnar synostosis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hip dislocation: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scoliosis: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "We report the case of a four-year-old female with 3MC syndrome who was diagnosed with a confirmed mutation in the COLEC11 gene."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bones and joints"
+    },
+    {
+      "text": "The abdomen may have a cleft in the wall (umbilical hernia) or a gap in the muscles (diastasis recti).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Umbilical hernia: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Diastasis recti: Frequent (79-30%)."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdomen"
+    },
+    {
+      "text": "The genitals may be affected, including undescended testicles in boys and underdeveloped labia in girls.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Bilateral cryptorchidism: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "She also showed a hypoplastic of labia majora, bilateral knees fixed flexion contracture, and talipes equinovarus bilaterally."
+        }
+      ],
+      "part": "Genitals",
+      "name": "Genitals"
+    },
+    {
+      "text": "Some people may have a small extra piece of skin at the bottom of the spine (caudal appendage) or a prominent tailbone.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Caudal appendage: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Prominent coccyx: Occasional (29-5%)."
+        }
+      ],
+      "part": "Spine",
+      "name": "Spine"
+    },
+    {
+      "text": "Intellectual disability is frequent, and speech may be affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "She follows the simple command and has a speech level of lallation."
+        }
+      ],
+      "part": "Brain and development",
+      "name": "Brain and development"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "3MC syndrome is suspected based on the distinctive facial features and other physical signs. A genetic test can confirm the diagnosis by looking for changes in the MASP1, COLEC11, or COLEC10 genes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Patients with 3MC syndrome have a distinctive facial phenotype including hypertelorism, highly arched eyebrows and ptosis."
+        },
+        {
+          "src": "S2",
+          "quote": "Diagnosis of 3MC syndrome was obtained with COLEC11 gene mutation."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: MASP1, COLEC11, COLEC10."
+        }
+      ]
+    },
+    {
+      "text": "A small extra piece of skin at the bottom of the spine (caudal appendage) can be a helpful clue to the diagnosis.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "A clinical clue to 3MC syndrome is the presence of a characteristic caudal appendage."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "3MC syndrome was originally described as four separate conditions: Malpuech, Michels, Mingarelli, and Carnevale syndromes. These are now all considered the same condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "3MC syndrome is a rare autosomal recessive disorder consisting of four other rare autosomal recessive disorders. The Mingarelli, Malpuech, Michels, and Carnevale syndromes were discovered to be distinct entities sharing some characteristics."
+        },
+        {
+          "src": "S3",
+          "quote": "Since the clinical picture of patients suffering from Carnevale and Mingarelli syndromes overlapped with Michels (MIM 257920) and Malpuech syndromes (MIM 248340), it was suggested that all four disorders should be reclassified into one “3MC syndrome”."
+        }
+      ],
+      "name": "Malpuech, Michels, Mingarelli, and Carnevale syndromes"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "3MC syndrome is inherited in an autosomal recessive pattern. This means a child needs to inherit two copies of the changed gene, one from each parent, to have the condition. Parents who carry one copy of the changed gene are called carriers and usually do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Additionally, in a heterozygous state, this variant was detected in both of the patient's parents."
+        }
+      ],
+      "q": "How is 3MC syndrome inherited?"
+    },
+    {
+      "text": "The condition is more common in families where the parents are related (consanguineous).",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The disease is more likely to occur in families with consanguineous parents."
+        }
+      ],
+      "q": "Does being related to my partner increase the risk?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Intellectual disability is frequent in 3MC syndrome.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intellectual disability: Frequent (79-30%)."
+        }
+      ],
+      "title": "Learning and speech"
+    },
+    {
+      "text": "Hearing loss is very common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hearing impairment: Very frequent (99-80%)."
+        }
+      ],
+      "title": "Hearing"
+    },
+    {
+      "text": "Skeletal problems such as limited arm movement, hip dislocation, and knee contractures may affect how a child moves and plays.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Limited pronation/supination of forearm: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hip dislocation: Occasional (29-5%)."
+        },
+        {
+          "src": "S2",
+          "quote": "We report the case of a four-year-old female with 3MC syndrome who was diagnosed with a confirmed mutation in the COLEC11 gene."
+        },
+        {
+          "src": "S2",
+          "quote": "She also showed a hypoplastic of labia majora, bilateral knees fixed flexion contracture, and talipes equinovarus bilaterally."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "About diagnosis",
+      "qs": [
+        "Which genes were tested, and were all three (MASP1, COLEC11, COLEC10) included?",
+        "Could any of the features be explained by another condition?",
+        "What does the genetic result mean for my child's future health?"
+      ]
+    },
+    {
+      "when": "About treatment",
+      "qs": [
+        "What features does my child have that need treatment?",
+        "What are the options for managing hearing loss, and how often should hearing be checked?",
+        "Is surgery or physiotherapy recommended for any skeletal problems, and when should it start?"
+      ]
+    },
+    {
+      "when": "About family planning",
+      "qs": [
+        "What are the chances of having another child with 3MC syndrome?",
+        "Can my partner and I be tested to see if we are carriers?",
+        "What support is available for us as a family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact prevalence of 3MC syndrome is unknown, and only a small number of patients have been described.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The prevalence of 3MC syndrome is still unknown, and there have only been a few reports."
+        }
+      ]
+    },
+    {
+      "text": "It is not fully understood why the immune system is not affected, even though the genes involved are part of the complement system.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "It moreover still remains to be clarified which defense pathways may compensate for MASP-1/3, CL-L1, and CL-K1 dysfunctions and why this rare disease is generally not accompanied by impaired immune response."
+        }
+      ]
+    },
+    {
+      "text": "More reports are needed to fully understand the range of features and the best way to manage them.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "More reports are required to define the clinical presentation in such patients and the best management strategy."
+        }
+      ]
+    }
+  ]
+}

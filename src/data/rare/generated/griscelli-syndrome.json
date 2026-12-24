@@ -1,0 +1,445 @@
+{
+  "orpha": "381",
+  "slug": "griscelli-syndrome",
+  "name": "Griscelli syndrome",
+  "synonyms": [
+    "Chédiak-Higashi-like syndrome",
+    "Griscelli-Pruniéras syndrome",
+    "Partial albinism-immunodeficiency syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:381",
+      "url": "https://www.orpha.net/en/disease/detail/381",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Castaño-Jaramillo 2021: Diagnostic and therapeutic caveats in Griscelli syndrome",
+      "url": "https://doi.org/10.1111/sji.13034",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Sefsafi 2018: Macrophage activation syndrome associated with griscelli syndrome type 2: case report and review of literature",
+      "url": "https://doi.org/10.11604/pamj.2018.29.75.12353",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Khorram 2023: Griscelli syndrome type 1: a novel pathogenic variant, and review of literature",
+      "url": "https://doi.org/10.1007/s00438-022-01971-6",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Kassem 2018: [Griscelli syndrome type 3: A new case]",
+      "url": "https://doi.org/10.1016/j.annder.2018.07.030",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Griscelli syndrome is a rare inherited condition that affects skin and hair colour, and in some types the immune system or brain. It is passed from both parents and is very rare, with fewer than one in a million people affected worldwide.",
+    "evidence": [
+      {
+        "src": "S1",
+        "quote": "How common: Cases/families, Worldwide: &lt;1 / 1 000 000."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Autosomal recessive."
+      },
+      {
+        "src": "S2",
+        "quote": "Griscelli syndrome (GS) is a rare autosomal recessive disease with characteristic pigment distribution, and there are currently 3 types according to the underlying genetic defect and clinical features."
+      },
+      {
+        "src": "S5",
+        "quote": "Griscelli syndrome (GS) is a rare autosomal-recessive genetic disease characterized by hypopigmentation of skin and hair."
+      },
+      {
+        "src": "S5",
+        "quote": "GS type 1 and 2 are associated respectively with a central nervous system dysfunction and an immune defect."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Griscelli syndrome is a rare autosomal recessive disorder with three types based on the gene involved. Type 1 is linked to the MYO5A gene and causes neurological problems. Type 2 is linked to the RAB27A gene and causes immune problems, including a risk of a severe inflammatory condition called macrophage activation syndrome. Type 3 is an isolated cutaneous form.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Griscelli syndrome (GS) is a rare autosomal recessive disease with characteristic pigment distribution, and there are currently 3 types according to the underlying genetic defect and clinical features."
+        },
+        {
+          "src": "S4",
+          "quote": "Griscelli syndrome type 1 (GS1) is a rare inherited autosomal recessive disease caused by a deleterious variant in the MYO5A gene and characterized by general hypopigmentation, neurological symptoms, motor disability, hypotonia, and vision abnormality."
+        },
+        {
+          "src": "S3",
+          "quote": "The second type (GS2), caused by mutation in RAB27A gene, is associated with a primary immunodeficiency due to an impairment of T cell and natural killer cytotoxic activity, which leads to susceptibility to repeated infections and hemophagocytic syndrome or hemophagocytic lymphohistiocytosis (HLH)."
+        },
+        {
+          "src": "S5",
+          "quote": "GS type 3 is an isolated cutaneous form."
+        }
+      ]
+    },
+    {
+      "text": "All types show lighter skin and hair. The hair has irregular clumps of pigment that can be seen under a microscope. This hair finding is a key clue to the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All types of GS present with pigment dilution and irregular pigment clumps that can be seen through light microscopy in hair and skin biopsy."
+        },
+        {
+          "src": "S3",
+          "quote": "Light microscopy examination of the hair showed large, irregular clumps of pigments characteristic of GS."
+        }
+      ]
+    },
+    {
+      "text": "Type 2 can lead to macrophage activation syndrome, a severe and potentially fatal inflammatory condition. This can cause high fever, low blood counts, enlarged liver and spleen, and very high ferritin levels. Early recognition and treatment are essential because it can be rapidly fatal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Macrophage activation syndrome (MAS) is a severe and potentially fatal life-threatening condition associated with excessive activation and expansion of T cells with macrophages and a high expression of cytokines, resulting in an uncontrolled inflammatory response, with high levels of macrophage colony-stimulating factor and causing multiorgan damage."
+        },
+        {
+          "src": "S3",
+          "quote": "It is characterised clinically by unremitting high fever, pancytopaenia, hepatosplenomegaly, hepatic dysfunction, encephalopathy, coagulation abnormalities and sharply increased levels of ferritin."
+        },
+        {
+          "src": "S3",
+          "quote": "Because MAS can follow a rapidly fatal course, prompt recognition of its clinical and laboratory features and immediate therapeutic intervention are essential."
+        },
+        {
+          "src": "S3",
+          "quote": "The second type (GS2), caused by mutation in RAB27A gene, is associated with a primary immunodeficiency due to an impairment of T cell and natural killer cytotoxic activity, which leads to susceptibility to repeated infections and hemophagocytic syndrome or hemophagocytic lymphohistiocytosis (HLH)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: cases/families, worldwide: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "Very rare"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy."
+        }
+      ],
+      "value": "Infancy or childhood"
+    },
+    {
+      "text": "How many types there are",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "there are currently 3 types according to the underlying genetic defect and clinical features."
+        }
+      ],
+      "value": "3 types"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "High fever that does not go away, with low blood counts, enlarged liver and spleen, and very high ferritin levels can be a sign of macrophage activation syndrome, which is a severe and potentially fatal condition that needs immediate treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Because MAS can follow a rapidly fatal course, prompt recognition of its clinical and laboratory features and immediate therapeutic intervention are essential."
+        },
+        {
+          "src": "S3",
+          "quote": "It is characterised clinically by unremitting high fever, pancytopaenia, hepatosplenomegaly, hepatic dysfunction, encephalopathy, coagulation abnormalities and sharply increased levels of ferritin."
+        }
+      ],
+      "sign": "High fever that does not go away, with low blood counts, enlarged liver and spleen, and very high ferritin levels"
+    }
+  ],
+  "how": [
+    {
+      "text": "A change in one of three genes is passed from both parents.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S2",
+          "quote": "Griscelli syndrome (GS) is a rare autosomal recessive disease with characteristic pigment distribution, and there are currently 3 types according to the underlying genetic defect and clinical features."
+        }
+      ]
+    },
+    {
+      "text": "People with Griscelli syndrome have lighter skin and hair.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All types of GS present with pigment dilution and irregular pigment clumps that can be seen through light microscopy in hair and skin biopsy."
+        },
+        {
+          "src": "S5",
+          "quote": "Griscelli syndrome (GS) is a rare autosomal-recessive genetic disease characterized by hypopigmentation of skin and hair."
+        }
+      ]
+    },
+    {
+      "text": "In type 1, the gene change also affects the brain and nerves, causing movement problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Griscelli syndrome type 1 (GS1) is a rare inherited autosomal recessive disease caused by a deleterious variant in the MYO5A gene and characterized by general hypopigmentation, neurological symptoms, motor disability, hypotonia, and vision abnormality."
+        }
+      ]
+    },
+    {
+      "text": "In type 2, the gene change weakens the immune system, making infections more likely and increasing the risk of a severe inflammatory condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The second type (GS2), caused by mutation in RAB27A gene, is associated with a primary immunodeficiency due to an impairment of T cell and natural killer cytotoxic activity, which leads to susceptibility to repeated infections and hemophagocytic syndrome or hemophagocytic lymphohistiocytosis (HLH)."
+        }
+      ]
+    },
+    {
+      "text": "In type 3, only the skin is affected.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "GS type 3 is an isolated cutaneous form."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition can start in infancy or childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    },
+    {
+      "text": "The condition can start in childhood.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Childhood, Infancy."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "Lighter skin and hair. The hair has irregular clumps of pigment.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All types of GS present with pigment dilution and irregular pigment clumps that can be seen through light microscopy in hair and skin biopsy."
+        }
+      ],
+      "part": "Skin and hair",
+      "name": "Skin and hair"
+    },
+    {
+      "text": "In type 1, there can be movement problems and low muscle tone.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Griscelli syndrome type 1 (GS1) is a rare inherited autosomal recessive disease caused by a deleterious variant in the MYO5A gene and characterized by general hypopigmentation, neurological symptoms, motor disability, hypotonia, and vision abnormality."
+        }
+      ],
+      "part": "Brain and nerves",
+      "name": "Brain and nerves"
+    },
+    {
+      "text": "In type 2, the immune system is weakened, leading to more infections and a risk of a severe inflammatory condition.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The second type (GS2), caused by mutation in RAB27A gene, is associated with a primary immunodeficiency due to an impairment of T cell and natural killer cytotoxic activity, which leads to susceptibility to repeated infections and hemophagocytic syndrome or hemophagocytic lymphohistiocytosis (HLH)."
+        }
+      ],
+      "part": "Immune system",
+      "name": "Immune system"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The diagnosis is confirmed by looking at a hair sample under a microscope to see the characteristic pigment clumps.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "All types of GS present with pigment dilution and irregular pigment clumps that can be seen through light microscopy in hair and skin biopsy."
+        },
+        {
+          "src": "S5",
+          "quote": "Diagnosis is confirmed on microscopic examination of hair shafts."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can confirm the diagnosis by looking for changes in the MYO5A, RAB27A, or MLPH genes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Whole-exome sequencing (WES) revealed a novel homozygous truncating variant c.1633_1634delAA (p.Asn545Glnfs*10) in the MYO5A gene, which was completely co-segregated with the phenotype in all affected and unaffected family members."
+        },
+        {
+          "src": "S3",
+          "quote": "The molecular biology showed mutation in RAB27A gene confirming the diagnosis of a Griscelli syndrome type 2."
+        },
+        {
+          "src": "S5",
+          "quote": "DNA sequencing showed a homozygous C103T (R35W) transition in exon 1 of MLPH, confirming Griscelli syndrome type 3."
+        }
+      ]
+    }
+  ],
+  "alike": [],
+  "treatments": [
+    {
+      "text": "In one case of macrophage activation syndrome associated with Griscelli syndrome type 2, high-dose corticosteroids were given first. Because the response was poor, etoposide was added, and the patient was later sent home on prednisone and cyclosporine while waiting for a bone marrow transplant.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The first-line therapy was based on the parenteral administration of high doses of corticosteroids, associated with immunosuppressive drugs, cyclosporine A and etoposide waiting for bone marrow transplantation (BMT)."
+        },
+        {
+          "src": "S3",
+          "quote": "The first-line therapy in management of Macrophage activation syndrome complicating Griscelli syndrome type 2 was based on the parenteral administration of high doses of corticosteroids (methylprednisolone pulses 1g/0.73m 2 /day for 3 days then 60mg/m 2 ) with poor response; persisting with involvement of the 3 cell lines in the blood count, elevated ferritin and triglycerides."
+        },
+        {
+          "src": "S3",
+          "quote": "Given the lack of response to steroids, Etoposide was started for 3 days associated with cyclophosphamide, the evolution was good with improvement of count blood cells, ferritin was lessening while the bone marrow showed decreased numerous of macrophages with low haemophagocytic activity."
+        },
+        {
+          "src": "S3",
+          "quote": "The patient was sent home with prednisone and cyclosporine, He was placed on the list of bone marrow transplantation (BMT)."
+        }
+      ],
+      "name": "Immunosuppressive therapy",
+      "use": "Macrophage activation syndrome associated with Griscelli syndrome type 2",
+      "watch": "Poor response to corticosteroids may occur, requiring additional immunosuppressive drugs.",
+      "standing": "In use"
+    },
+    {
+      "text": "In the reports read, high-dose corticosteroids and immune-suppressing drugs are given first, while the child waits for a bone marrow transplant. In another report, a child had a stem cell transplant that did not take.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The first-line therapy was based on the parenteral administration of high doses of corticosteroids, associated with immunosuppressive drugs, cyclosporine A and etoposide waiting for bone marrow transplantation (BMT)."
+        },
+        {
+          "src": "S2",
+          "quote": "The patient underwent haematopoietic stem cell transplantation with graft failure and autologous reconstitution."
+        }
+      ],
+      "name": "Bone marrow (stem cell) transplant",
+      "use": "The longer-term treatment the first medicines bridge to",
+      "watch": "In one reported child the transplant did not take",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Griscelli syndrome is passed down in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is it passed down in the family?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with type 1 have movement problems and low muscle tone. People with type 2 have a risk of repeated infections and a severe inflammatory condition. People with type 3 have an isolated cutaneous form.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Griscelli syndrome type 1 (GS1) is a rare inherited autosomal recessive disease caused by a deleterious variant in the MYO5A gene and characterized by general hypopigmentation, neurological symptoms, motor disability, hypotonia, and vision abnormality."
+        },
+        {
+          "src": "S3",
+          "quote": "The second type (GS2), caused by mutation in RAB27A gene, is associated with a primary immunodeficiency due to an impairment of T cell and natural killer cytotoxic activity, which leads to susceptibility to repeated infections and hemophagocytic syndrome or hemophagocytic lymphohistiocytosis (HLH)."
+        },
+        {
+          "src": "S5",
+          "quote": "GS type 3 is an isolated cutaneous form."
+        }
+      ],
+      "title": "Daily life"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "Which type of Griscelli syndrome does my child have?",
+        "What tests do we need to confirm the diagnosis?",
+        "What should we watch for at home?"
+      ]
+    },
+    {
+      "when": "When planning treatment",
+      "qs": [
+        "What are the options for treatment, and what are the risks?",
+        "How will we know if the treatment is working?",
+        "What should we do if my child gets a fever or other new symptoms?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "What are the chances of another child being affected?",
+        "Should other family members be tested?",
+        "Where can we find support and more information?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of the severe inflammatory condition is not fully understood, and there is a great need for new and specific treatments.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The pathogenesis of MAS is still poorly understood."
+        },
+        {
+          "src": "S3",
+          "quote": "There is great need for new and specific therapies for this condition."
+        }
+      ]
+    }
+  ]
+}

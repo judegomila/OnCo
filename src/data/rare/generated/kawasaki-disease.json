@@ -1,0 +1,602 @@
+{
+  "orpha": "2331",
+  "slug": "kawasaki-disease",
+  "name": "Kawasaki disease",
+  "synonyms": [
+    "Mucocutaneous lymph node syndrome"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2331",
+      "url": "https://www.orpha.net/en/disease/detail/2331",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "McCrindle 2017: Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease: A Scientific Statement for Health Professionals From the American Heart Association",
+      "url": "https://doi.org/10.1161/cir.0000000000000484",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Newburger 2004: Diagnosis, treatment, and long-term management of Kawasaki disease: a statement for health professionals from the Committee on Rheumatic Fever, Endocarditis and Kawasaki Disease, Council on Cardiovascular Disease in the Young, American Heart Association",
+      "url": "https://doi.org/10.1161/01.cir.0000145143.19711.78",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Newburger 2016: Kawasaki Disease",
+      "url": "https://doi.org/10.1016/j.jacc.2015.12.073",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Noval 2020: Kawasaki disease: pathophysiology and insights from mouse models",
+      "url": "https://doi.org/10.1038/s41584-020-0426-0",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Rife 2020: Kawasaki Disease: an Update",
+      "url": "https://doi.org/10.1007/s11926-020-00941-4",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Sharma 2021: Multisystem inflammatory syndrome in children and Kawasaki disease: a critical comparison",
+      "url": "https://doi.org/10.1038/s41584-021-00709-9",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Jone 2024: Update on Diagnosis and Management of Kawasaki Disease: A Scientific Statement From the American Heart Association",
+      "url": "https://doi.org/10.1161/cir.0000000000001295",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Kobayashi 2012: Efficacy of immunoglobulin plus prednisolone for prevention of coronary artery abnormalities in severe Kawasaki disease (RAISE study): a randomised, open-label, blinded-endpoints trial",
+      "url": "https://doi.org/10.1016/s0140-6736(11)61930-2",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Newburger 2007: Randomized trial of pulsed corticosteroid therapy for primary treatment of Kawasaki disease",
+      "url": "https://doi.org/10.1056/nejmoa061235",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Kawasaki disease is a short-lived inflammation of the blood vessels that mainly affects children under five. It causes a high fever and can damage the heart's coronary arteries, which supply blood to the heart muscle.",
+    "evidence": [
+      {
+        "src": "S14",
+        "quote": "Kawasaki disease (KD), an acute self-limited febrile illness that primarily affects children <5 years old, is the leading cause of acquired heart disease in developed countries, with the potential of leading to coronary artery dilation and coronary artery aneurysms in 25% of untreated patients."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Kawasaki disease is an acute, self-limited vasculitis of unknown cause that predominantly affects infants and young children. It is the leading cause of acquired heart disease in children in developed countries. The condition is characterised by a high fever, along with symptoms such as a rash, red eyes, swollen hands and feet, and swollen lymph nodes in the neck.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Kawasaki disease is an acute, self-limited vasculitis of unknown etiology that occurs predominantly in infants and children."
+        },
+        {
+          "src": "S10",
+          "quote": "Kawasaki disease is now the leading cause of acquired heart disease among children in North America, Europe and Japan"
+        },
+        {
+          "src": "S4",
+          "quote": "Kawasaki disease is an acute self-limited vasculitis of childhood that is characterized by fever, bilateral nonexudative conjunctivitis, erythema of the lips and oral mucosa, changes in the extremities, rash, and cervical lymphadenopathy."
+        }
+      ]
+    },
+    {
+      "text": "The main danger of the disease is damage to the coronary arteries, which can lead to aneurysms (weakened, bulging sections of the artery). In untreated children, coronary artery aneurysms develop in approximately 15% to 25% of cases. This damage can later cause heart attacks or other serious heart problems, even in young adults.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Coronary artery aneurysms or ectasia develop in approximately 15% to 25% of untreated children and may lead to ischemic heart disease or sudden death."
+        },
+        {
+          "src": "S9",
+          "quote": "Kawasaki disease is no longer a rare cause of acute coronary syndrome presenting in young adults."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is based on clinical symptoms, as there is no single specific test for the disease. Children who do not meet all the classic criteria are said to have 'incomplete' or 'atypical' Kawasaki disease, but they are still at risk of heart damage and need careful evaluation. An ultrasound of the heart (echocardiogram) is used to check for any damage to the coronary arteries.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "There is no diagnostic test for KD, instead, the diagnosis of classic (or complete) Kawasaki disease is made utilizing clinical criteria (Table ) and excluding other similar clinical entities."
+        },
+        {
+          "src": "S12",
+          "quote": "Patients who do not fulfill the complete diagnostic criteria for KD are referred to as incomplete or atypical KD. These patients may still be at risk for coronary artery abnormalities."
+        },
+        {
+          "src": "S12",
+          "quote": "Echocardiography remains the standard imaging modality to evaluate for both coronary artery dimension as well as other cardiac abnormalities."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common age group",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Kawasaki disease (KD), an acute self-limited febrile illness that primarily affects children <5 years old"
+        }
+      ],
+      "value": "Under 5 years"
+    },
+    {
+      "text": "Risk of heart damage without treatment",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Coronary artery aneurysms or ectasia develop in approximately 15% to 25% of untreated children"
+        }
+      ],
+      "value": "15-25%"
+    },
+    {
+      "text": "In children who receive high-dose intravenous immunoglobulin, the risk of coronary artery aneurysms falls to between 5% and 7%.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Coronary arteritis and predominantly coronary artery aneurysms (CAAs) occur in up to 30% of untreated children, although this rate is reduced to 5–7% in children treated with high-dose intravenous immunoglobulin (IVIG)"
+        }
+      ],
+      "value": "5-7%"
+    },
+    {
+      "text": "Children who do not respond to first IVIG dose",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Approximately 10% to 20% of patients do not respond to initial intravenous immune globulin"
+        }
+      ],
+      "value": "10-20%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "An unknown trigger sets off an overactive immune response in a child who is genetically at risk.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Pathogenesis of KD remains unknown; the leading theory is that an unknown stimulus triggers an immune-mediated inflammatory cascade in a genetically susceptible child."
+        }
+      ]
+    },
+    {
+      "text": "The immune system sends inflammatory cells to the walls of the blood vessels, especially the coronary arteries in the heart, causing them to become inflamed and swollen.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Kawasaki disease is associated with infiltration of the coronary artery wall by a broad variety of innate and adaptive immune cells."
+        }
+      ]
+    },
+    {
+      "text": "Over time, these aneurysms can narrow or block the artery, or a blood clot can form, which can cut off blood supply to the heart muscle.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Risk of myocardial infarction from coronary artery thrombosis is greatest in the first 2 years after illness onset. However, stenosis and occlusion progress over years."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The disease most often starts in babies and young children between 6 months and 5 years old. It is rare in babies under 6 months, possibly because of protective antibodies from their mother.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Development of Kawasaki disease is age specific, with children from 6 months to 5 years of age at greatest risk ,, , which suggests a protective maternal passive immunity against the causative agent from birth to 6 months of age and the importance of immune system maturation in children ≥6 years of age ."
+        }
+      ],
+      "age": "6 months to 5 years",
+      "title": "Peak age of onset"
+    },
+    {
+      "text": "The convalescent phase is the final stage, starting about 4-8 weeks after the illness began. The child usually feels well, but there is still a small risk of aneurysms developing.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The third, convalescent phase is typically an asymptomatic period, roughly 4–8 weeks after onset of initial illness. There is still a risk (but significantly decreased) of aneurysm development despite absence of clinical symptoms during this period."
+        }
+      ],
+      "age": "Convalescent phase (weeks 4-8+)",
+      "title": "Convalescent phase"
+    },
+    {
+      "text": "Coronary artery aneurysms usually reach their largest size by about 6 weeks after the illness starts. However, narrowing and blockage of the arteries can continue to progress over many years, into adulthood.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Coronary artery aneurysms evolve dynamically over time, usually reaching a peak dimension by 6 weeks after illness onset."
+        },
+        {
+          "src": "S9",
+          "quote": "However, stenosis and occlusion progress over years. Indeed, Kawasaki disease is no longer a rare cause of acute coronary syndrome presenting in young adults."
+        }
+      ],
+      "age": "Long-term (years to adulthood)",
+      "title": "Long-term progression"
+    }
+  ],
+  "body": [
+    {
+      "text": "A rash is a very common feature. In the subacute phase, the skin on the fingertips often peels or flakes off.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Skin rash: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Scaling skin on fingertip: Frequent (79-30%)."
+        },
+        {
+          "src": "S12",
+          "quote": "The subacute phase is often an asymptomatic period after the febrile episode subsides and extends approximately 4 weeks. During this phase, patients may still have desquamation of the digits, arthralgias, and abnormal lab findings."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin"
+    },
+    {
+      "text": "Conjunctivitis is a very frequent feature of the disease.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Conjunctivitis: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Eyes",
+      "name": "Eyes"
+    },
+    {
+      "text": "Cheilitis (inflammation of the lips) is a very frequent feature. The tongue may look bumpy and red, like a strawberry.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cheilitis: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Strawberry tongue: Frequent (79-30%)."
+        }
+      ],
+      "part": "Mouth and lips",
+      "name": "Mouth and lips"
+    },
+    {
+      "text": "The hands and feet can become swollen.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Plantar edema: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Palmar edema: Frequent (79-30%)."
+        }
+      ],
+      "part": "Hands and feet",
+      "name": "Hands and feet"
+    },
+    {
+      "text": "Lymph nodes in the neck often become swollen.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Cervical lymphadenopathy: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Lymph nodes",
+      "name": "Lymph nodes"
+    },
+    {
+      "text": "Some children may have joint pain or swelling (arthritis or arthralgia).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Arthritis: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Arthralgia: Occasional (29-5%)."
+        }
+      ],
+      "part": "Joints",
+      "name": "Joints"
+    },
+    {
+      "text": "Abdominal pain and diarrhea can occur. The gallbladder can also become affected.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Diarrhea: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abdominal pain: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cholecystitis: Occasional (29-5%)."
+        }
+      ],
+      "part": "Stomach and gut",
+      "name": "Gastrointestinal system"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Children who have developed coronary artery aneurysms need lifelong, regular follow-up with a heart specialist (cardiologist).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with aneurysms require life-long and uninterrupted cardiology follow-up."
+        }
+      ],
+      "organ": "Heart",
+      "test": "Cardiology follow-up",
+      "who": "Children with coronary artery aneurysms",
+      "start": "After diagnosis of aneurysms",
+      "repeat": "Life-long"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "There is no single blood test or scan that can diagnose Kawasaki disease. The diagnosis is made by a doctor based on the child's symptoms and by ruling out other illnesses that look similar.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "There is no diagnostic test for KD, instead, the diagnosis of classic (or complete) Kawasaki disease is made utilizing clinical criteria (Table ) and excluding other similar clinical entities."
+        }
+      ]
+    },
+    {
+      "text": "For a 'classic' diagnosis, a child must have had a fever for at least 5 days, plus at least 4 of the 5 main features.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "To be diagnosed with classic KD, the patient must have ≥ 5 days of fever as well as ≥ 4 of the 5 principal clinical features."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Multisystem inflammatory syndrome in children (MIS-C) is a new inflammatory condition. It shares features with Kawasaki disease and is linked to the 2019 Coronavirus (COVID-19). Kawasaki disease usually affects children under 5 years old. MIS-C has been seen in a wide age range, from 1.6 to 20 years. The median age for MIS-C is 6 to 11 years.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Multisystem inflammatory syndrome in children (MIS-C) is a newly reported inflammatory condition with Kawasaki-like features and an association with the 2019 Coronavirus (COVID-19)."
+        },
+        {
+          "src": "S13",
+          "quote": "Kawasaki disease is typically a disease of young children <5 years old, whereas MIS-C has been reported in a wide age range from 1.6 to 20 years, with a median age of 6–11 years"
+        }
+      ],
+      "name": "MIS-C"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "High-dose intravenous immunoglobulin (IVIG), an antibody product given through a drip, is the main treatment. Without it given early, 1 in 5 children develop bulges in the heart's arteries (coronary artery aneurysms); giving it within 10 days of the fever starting cuts that risk five-fold. Some children do not respond to IVIG and are at higher risk of damage to the heart's arteries.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "If not treated early with high-dose intravenous immunoglobulin, 1 in 5 children develop coronary artery aneurysms; this risk is reduced 5-fold if intravenous immunoglobulin is administered within 10 days of fever onset."
+        },
+        {
+          "src": "S10",
+          "quote": "Although intravenous immunoglobulin (IVIG) treatment reduces the risk of development of coronary artery aneurysms, some children have IVIG-resistant Kawasaki disease and are at increased risk of developing coronary artery damage."
+        }
+      ],
+      "name": "Intravenous immunoglobulin (IVIG)",
+      "use": "The main treatment, best given within 10 days of the fever starting",
+      "watch": "Some children do not respond to it and are at higher risk of artery damage",
+      "standing": "In use"
+    },
+    {
+      "text": "Aspirin is usually given every 6 hours during the acute phase of the illness. Some doctors continue high-dose aspirin until the 14th day of illness, even after the fever has gone down. After the acute phase, children switch to low-dose aspirin to prevent blood clots.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "ASA is typically scheduled every 6 h during the acute phase of illness. Some clinicians will continue high-dose ASA until the 14th day of illness, even after fever defervescence. After the acute phase, children are transitioned to low-dose (3–5 mg/kg) ASA for anti-platelet effect."
+        },
+        {
+          "src": "S12",
+          "quote": "It is important to note that nonsteroidal anti-inflammatory drugs, which utilize the cyclooxygenase pathway, may interfere with the antiplatelet effect of ASA and should be avoided."
+        }
+      ],
+      "name": "Aspirin",
+      "use": "Given with IVIG to reduce fever and inflammation, and later to prevent blood clots",
+      "watch": "The dose is changed from high to low after the fever goes away. Other painkillers like ibuprofen can interfere with its effect and should be avoided.",
+      "standing": "In use"
+    },
+    {
+      "text": "Newer information suggests that children at very high risk of developing coronary artery problems may benefit from early use of corticosteroids. These are added to the main treatment of intravenous immunoglobulin and aspirin. In Japan, adding prednisolone to the standard intravenous immunoglobulin treatment improved coronary artery outcomes in children with severe Kawasaki disease.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "emerging data suggests that patients at particularly high risk for development of CALs may benefit from early use of corticosteroids as primary adjunctive therapy with IVIG and ASA."
+        },
+        {
+          "src": "S18",
+          "quote": "Addition of prednisolone to the standard regimen of intravenous immunoglobulin improves coronary artery outcomes in patients with severe Kawasaki disease in Japan."
+        },
+        {
+          "src": "S20",
+          "quote": "Our data do not provide support for the addition of a single pulsed dose of intravenous methylprednisolone to conventional intravenous immune globulin therapy for the routine primary treatment of children with Kawasaki disease."
+        }
+      ],
+      "name": "Corticosteroids",
+      "use": "Added to IVIG for high-risk children or those who do not respond to the first IVIG dose",
+      "watch": "A single large dose (pulse) of methylprednisolone has not been shown to help in all children. A longer course of a steroid like prednisolone is more likely to be effective.",
+      "standing": "In use"
+    },
+    {
+      "text": "A few small studies have found that anakinra can help treat Kawasaki disease that has not responded to standard treatment. Anakinra is a medicine that stops a body signal called interleukin-1. Several reports already show it can work in children whose Kawasaki disease did not respond to intravenous immunoglobulin. This suggests it may be a useful second treatment option.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Several small case studies have reported successful use of anakinra, an IL-1 receptor antagonist, in the treatment of refractory KD."
+        },
+        {
+          "src": "S10",
+          "quote": "Already, multiple case reports exist of the successful use of anakinra to treat patients with IVIG-resistant Kawasaki disease – , indicating the promise of this second-line therapy."
+        },
+        {
+          "src": "S10",
+          "quote": "Therefore, clinical trials investigating IL-1 pathway inhibition by using anakinra, which blocks both IL-1α and IL-1β, have been initiated in North America (ANAKID; ClinicalTrials.gov identifier NCT02179853 ) and Europe (Kawakinra; European Clinical Trials number 2014-002715-4)"
+        }
+      ],
+      "name": "Anakinra",
+      "use": "For children who do not respond to IVIG (IVIG-resistant Kawasaki disease)",
+      "watch": "Evidence so far comes from small case studies, not large trials. It is being tested in larger clinical trials.",
+      "standing": "In trials"
+    },
+    {
+      "text": "For children who have developed large or giant coronary artery aneurysms, blood-thinning medicines (anticoagulants) like warfarin or heparin may be needed, along with an antiplatelet agent, to prevent dangerous blood clots from forming.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Children with persistent large or giant aneurysms (internal luminal diameter ≥ 8 mm) may be treated with an antiplatelet agent plus anticoagulant therapy (i.e., warfarin or LMWH)."
+        }
+      ],
+      "name": "Anticoagulants (e.g., warfarin, heparin)",
+      "use": "To prevent blood clots in children with large or giant coronary artery aneurysms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "If a coronary artery becomes severely narrowed or blocked, a child may need a procedure to open it up. This can be done with a small balloon (angioplasty) or by bypassing the blocked section with a new blood vessel (coronary artery bypass surgery).",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Both coronary artery bypass surgery and percutaneous intervention have been used to treat Kawasaki disease patients who develop myocardial ischemia as a consequence of coronary artery aneurysms and stenosis."
+        }
+      ],
+      "name": "Coronary artery bypass surgery or angioplasty",
+      "use": "To treat children whose coronary arteries are severely narrowed or blocked",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Kawasaki disease is not passed from parent to child in a simple way, like some genetic diseases. However, it does run in families. If one child in a family has it, their brothers and sisters have a higher chance of getting it too, especially if it happens within a short time.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "KD does not appear to follow Mendelian pattern of inheritance. However, familial aggregation is well recognized"
+        },
+        {
+          "src": "S12",
+          "quote": "The risk of KD in a child is increased roughly 10 times if a sibling has also been affected. This temporally occurs either on the same day or within 10 days of the initial presentation."
+        }
+      ],
+      "q": "Is it genetic?"
+    },
+    {
+      "text": "The chance of a sibling getting Kawasaki disease is about 10 times higher than in the general population. This risk is highest if the sibling's illness starts on the same day or within 10 days of the first child's illness.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The risk of KD in a child is increased roughly 10 times if a sibling has also been affected. This temporally occurs either on the same day or within 10 days of the initial presentation."
+        }
+      ],
+      "q": "What is the risk for my other children?"
+    },
+    {
+      "text": "There is a very small chance that a child who has had Kawasaki disease will get it again. In Japan, the rate is less than 3%. In the United States, it is roughly 1.7% overall, but 3.5% in patients of Asian and Pacific Islander descent. If it does come back, there is a higher risk of heart problems.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The rate of KD recurrence is less than 3% of patients in Japan, and roughly 1.7% of patients in the United States (3.5% in US KD patients of Asian and Pacific Islander descent). There is reportedly a higher risk of coronary artery sequelae with recurrent episodes."
+        }
+      ],
+      "q": "Can my child get it again?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children who have developed coronary artery aneurysms will need regular check-ups with a heart specialist for the rest of their lives.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Patients with aneurysms require life-long and uninterrupted cardiology follow-up."
+        }
+      ],
+      "title": "Long-term follow-up"
+    }
+  ],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "Does my child have classic or incomplete Kawasaki disease?",
+        "What are the chances my child will develop heart damage?",
+        "When should we start the IVIG treatment?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What should we do if the fever comes back after the IVIG?",
+        "How long will my child need to be on aspirin?",
+        "What side effects should we watch for with the medicines?"
+      ]
+    },
+    {
+      "when": "After discharge",
+      "qs": [
+        "When will we have the next heart ultrasound?",
+        "Can my child go back to school and play sports?",
+        "Who do we contact if we are worried about any new symptoms?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact cause of Kawasaki disease is still not known. Doctors believe an unknown trigger sets off the immune response in children who are genetically at risk, but no single cause has been proven.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The causative agents initiating the disease have still not been identified >50 years after the first description of Kawasaki disease."
+        },
+        {
+          "src": "S12",
+          "quote": "Pathogenesis of KD remains unknown; the leading theory is that an unknown stimulus triggers an immune-mediated inflammatory cascade in a genetically susceptible child."
+        }
+      ]
+    },
+    {
+      "text": "However, the exact mechanisms by which intravenous immunoglobulin (IVIG) reduces the rate of cardiovascular complications are unknown.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "However, the exact mechanisms by which IVIG reduces the rate of cardiovascular complications are unknown"
+        }
+      ]
+    },
+    {
+      "text": "The Kobayashi scoring system uses a combination of laboratory test results and demographic variables. Lab results include C-reactive protein levels, neutrophil percentages, platelet counts, and levels of aspartate and alanine aminotransferase. Demographic variables include sex, age, and the number of days of illness before treatment started. This system has been successfully used to predict IVIG-resistance in Japanese patients. However, it has not been successful in North American children with Kawasaki disease.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "The Kobayashi scoring system, based on a combination of laboratory test results (for example, C-reactive protein levels, neutrophil percentages, platelets counts and levels of aspartate and alanine aminotransferase) and demographic variables (sex, age and number of days of illness before the start of the treatment) has been successfully used to predict IVIG-resistance in Japanese patients , but not in North American children with Kawasaki disease ."
+        }
+      ]
+    }
+  ]
+}

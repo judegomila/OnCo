@@ -1,0 +1,786 @@
+{
+  "orpha": "64739",
+  "slug": "ovarian-hyperstimulation-syndrome",
+  "name": "Ovarian hyperstimulation syndrome",
+  "synonyms": [
+    "OHSS"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:64739",
+      "url": "https://www.orpha.net/en/disease/detail/64739",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Practice 2016: Prevention and treatment of moderate and severe ovarian hyperstimulation syndrome: a guideline",
+      "url": "https://doi.org/10.1016/j.fertnstert.2016.08.048",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Brinsden 1995: Diagnosis, prevention and management of ovarian hyperstimulation syndrome",
+      "url": "https://doi.org/10.1111/j.1471-0528.1995.tb10840.x",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Namavar 2018: Ovarian Hyperstimulation Syndrome: A Narrative Review of Its Pathophysiology, Risk Factors, Prevention, Classification, and Management",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29892142/",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Humaidan 2016: Ovarian hyperstimulation syndrome: review and new classification criteria for reporting in clinical trials",
+      "url": "https://doi.org/10.1093/humrep/dew149",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Timmons 2019: Ovarian hyperstimulation syndrome: A review for emergency clinicians",
+      "url": "https://doi.org/10.1016/j.ajem.2019.05.018",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Palomba 2023: Interventions to prevent or reduce the incidence and severity of ovarian hyperstimulation syndrome: a systematic umbrella review of the best clinical evidence",
+      "url": "https://doi.org/10.1186/s12958-023-01113-6",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Kwik 2016: Pathophysiology, treatment and prevention of ovarian hyperstimulation syndrome",
+      "url": "https://doi.org/10.1097/gco.0000000000000284",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Papanikolaou 2006: Incidence and prediction of ovarian hyperstimulation syndrome in women undergoing gonadotropin-releasing hormone antagonist in vitro fertilization cycles",
+      "url": "https://doi.org/10.1016/j.fertnstert.2005.07.1292",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "Abbara 2015: Efficacy of Kisspeptin-54 to Trigger Oocyte Maturation in Women at High Risk of Ovarian Hyperstimulation Syndrome (OHSS) During In Vitro Fertilization (IVF) Therapy",
+      "url": "https://doi.org/10.1210/jc.2015-2332",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Ferraretti 1999: Elective cryopreservation of all pronucleate embryos in women at risk of ovarian hyperstimulation syndrome: efficiency and safety",
+      "url": "https://doi.org/10.1093/humrep/14.6.1457",
+      "kind": "study"
+    },
+    "S29": {
+      "label": "FDA label: Albumin (Human)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07734008-9dd3-b006-0825-65147c58e1ac",
+      "kind": "label"
+    },
+    "S30": {
+      "label": "FDA label: Clomiphene Citrate",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=086eace1-51db-4d48-976c-9d39ef5be745",
+      "kind": "label"
+    },
+    "S31": {
+      "label": "FDA label: Milophene",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=165f2dd3-6718-cc54-e063-6394a90ad8f9",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Ovarian hyperstimulation syndrome is a serious complication of fertility treatment. It is not inherited.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Ovarian hyperstimulation syndrome (OHSS) is an uncommon but serious complication associated with assisted reproductive technology (ART)."
+      },
+      {
+        "src": "S1",
+        "quote": "Inheritance: Not applicable."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "OHSS is a condition caused by an excessive response to ovarian stimulation, typically during in vitro fertilization cycles. The hallmark is increased capillary permeability, leading to fluid shift from the intravascular space to the extravascular compartments, resulting in ovarian enlargement, ascites, and hypovolemia.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The hallmark of OHSS is an increase in the permeability of the capillaries, resulting in a fluid shift form the intravascular space to the extravascular compartments."
+        },
+        {
+          "src": "S4",
+          "quote": "The main event in the pathogenesis of OHSS is ovarian enlargement, secretion of vasoactive substances, ascites, and hypovolemia resulting from an acute extravasation of fluid into the interstitial space."
+        },
+        {
+          "src": "S10",
+          "quote": "OHSS is an iatrogenic complication caused by an excessive response to controlled ovarian stimulation during assisted reproductive cycles (ART)."
+        }
+      ]
+    },
+    {
+      "text": "A protein called vascular endothelial growth factor (VEGF) is key to how ovarian hyperstimulation syndrome (OHSS) develops. It makes blood vessels leaky. Granulosa cells release this protein. Human chorionic gonadotropin (hCG) triggers that release. The renin-angiotensin system inside the ovaries is also involved in the disease process.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Vascular endothelial growth factor (VEGF) plays a critical role in the pathogenesis of OHSS by increasing vascular permeability."
+        },
+        {
+          "src": "S4",
+          "quote": "VEGF is secreted by the granulosa cells, and human chorionic gonadotropin (hCG) stimulates its secretion."
+        },
+        {
+          "src": "S4",
+          "quote": "The intra-ovarian renin-angiotensin system (RAS) is another pathophysiological mechanism implicated in OHSS."
+        }
+      ]
+    },
+    {
+      "text": "Risk factors include young age, low body mass index, polycystic ovary syndrome, and a history of previous OHSS. Biomarkers such as serum anti-Müllerian hormone and antral follicle count can help predict risk, but no single marker is capable of independently forecasting OHSS.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The primary risk factors for OHSS are young age, low body mass index, polycystic ovarian syndrome (PCOS), and history of previous OHSS."
+        },
+        {
+          "src": "S4",
+          "quote": "Serum anti-Müllerian hormone (AMH) is a biomarker that may predict the risk of OHSS."
+        },
+        {
+          "src": "S4",
+          "quote": "The antral follicle count (AFC) is also predictive of OHSS."
+        },
+        {
+          "src": "S4",
+          "quote": "However, none is capable of independently forecasting OHSS."
+        }
+      ]
+    },
+    {
+      "text": "Prevention strategies include using GnRH antagonist protocols, GnRH agonist triggering, and a freeze-all approach for high-risk women. If the risk is deemed too great, the hCG injection should be withheld.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "GnRH antagonist protocol, GnRHa triggering, and freeze-all approach for high-risk women and adjuvant therapies, discussed in this manuscript, can effectively prevent OHSS."
+        },
+        {
+          "src": "S3",
+          "quote": "In IVF cycles, the hCG injection should be withheld if the risk is judged to be too great."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on correcting circulatory volume and electrolyte imbalances. Severe cases require hospitalization for fluid and electrolyte management, while mild to moderate cases may be managed as outpatients with close surveillance.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The key line of treatment is to correct the circulatory volume and electrolyte imbalance."
+        },
+        {
+          "src": "S3",
+          "quote": "Those with severe OHSS should be hospitalised for fluid and electrolyte management."
+        },
+        {
+          "src": "S3",
+          "quote": "Women developing mild or moderate OHSS should be kept under outpatient surveillance to detect the minority that may progress to severe OHSS."
+        }
+      ]
+    },
+    {
+      "text": "Complications can include deep vein thrombosis, respiratory distress, and acute hepato-renal failure. Venous thrombosis is considered the most significant life-threatening complication.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "In extreme but rare cases, secondary complications such as deep vein thrombosis, respiratory distress and acute hepato-renal failure may occur."
+        },
+        {
+          "src": "S4",
+          "quote": "Venous thrombosis is the most significant life-threatening complication of OHSS."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "In 1% to 10% of IVF cycles, women develop moderate to severe ovarian hyperstimulation syndrome (OHSS). Only 0.5% to 2% of these cases are severe.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The overall incidence of clinically important (moderate to severe) OHSS ranges from 1% to 10% of IVF cycles, but only a small proportion (0.5% to 2%) of the cases are severe."
+        }
+      ],
+      "value": "1-10% of IVF cycles"
+    },
+    {
+      "text": "Very frequent symptoms",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abdominal distention: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Nausea and vomiting: Very frequent (99-80%)."
+        }
+      ],
+      "value": "Abdominal distention and nausea/vomiting"
+    },
+    {
+      "text": "Primary mediator",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Vascular endothelial growth factor (VEGF) plays a critical role in the pathogenesis of OHSS by increasing vascular permeability."
+        }
+      ],
+      "value": "VEGF"
+    },
+    {
+      "text": "Most effective prevention",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "GnRH-ant co-treatment (36 RCTs; OR 0.61, 95% C 0.51 to 0.72, n = 7,944; I 2 = 31%) and GnRH agonist triggering (8 RCTs; OR 0.15, 95% CI 0.05 to 0.47, n = 989; I 2 = 42%) emerged as the most effective interventions for preventing OHSS with a moderate CoE"
+        }
+      ],
+      "value": "GnRH antagonist protocol with agonist trigger"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Women with severe OHSS should go to hospital if they have severe tummy pain, sickness, or vomiting. They should also be admitted if their blood becomes too thick, they have a large amount of fluid in the abdomen, they pass very little or no urine, their blood pressure drops, they struggle to breathe, they feel faint, their salt and potassium levels are unbalanced, or their liver tests are abnormal.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Patients with severe OHSS should be admitted to the hospital for treatment if they suffer from severe abdominal pain, nausea and vomiting, hemoconcentration, severe ascites, profound oliguria or anuria, decrease in blood pressure, tachypnea or dyspnea, light-headedness or syncope, electrolyte disturbances (hyponatremia and hyperkalemia), or abnormal liver function test."
+        }
+      ],
+      "sign": "Severe abdominal pain, vomiting, or very little urine"
+    },
+    {
+      "text": "Shortness of breath or difficulty breathing (dyspnea) is a sign that a patient should report to the hospital.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The patients should be directed to report to the hospital in case of development of dyspnea, decrease in urine volume, or upon starting any unusual symptoms such as leg swelling, numbness, dizziness, and neurological problems."
+        }
+      ],
+      "sign": "Shortness of breath or difficulty breathing"
+    },
+    {
+      "text": "Ovarian torsion is a rare complication of ovulation induction. If it is not found and treated surgically on time, one or both ovaries can be lost. A symptom is severe one-sided colicky pain in the adnexal area.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ovarian torsion is a rare complication of ovulation induction and leads to the loss of one or both ovaries if not diagnosed and treated surgically on time. The symptoms of ovarian torsion include severe unilateral colicky adnexal pain."
+        }
+      ],
+      "sign": "Severe one-sided pelvic pain"
+    }
+  ],
+  "how": [
+    {
+      "text": "Ovarian stimulation is aimed at producing more oocytes, but occasionally OHSS develops.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Controlled ovarian stimulation (COS) is aimed at producing more oocytes; nonetheless, occasionally OHSS, accompanied by its serious complications, develops."
+        }
+      ]
+    },
+    {
+      "text": "Administration of human chorionic gonadotropin (hCG) to trigger final oocyte maturation stimulates the secretion of vascular endothelial growth factor (VEGF) by granulosa cells.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "VEGF is secreted by the granulosa cells, and human chorionic gonadotropin (hCG) stimulates its secretion."
+        }
+      ]
+    },
+    {
+      "text": "The main sign of OHSS is that the tiny blood vessels become leaky. This causes fluid to move out of the blood vessels and into the surrounding tissues.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The hallmark of OHSS is an increase in the permeability of the capillaries, resulting in a fluid shift form the intravascular space to the extravascular compartments."
+        }
+      ]
+    },
+    {
+      "text": "This fluid shift leads to ovarian enlargement, ascites (fluid in the abdomen), and hypovolemia (low blood volume).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The main event in the pathogenesis of OHSS is ovarian enlargement, secretion of vasoactive substances, ascites, and hypovolemia resulting from an acute extravasation of fluid into the interstitial space."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "This condition starts in teenagers or adults. OHSS is a serious, man-made complication that can happen in the early stage after ovulation or in early pregnancy. It follows treatments that stimulate the ovaries to release eggs.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Adolescent, Adult."
+        },
+        {
+          "src": "S9",
+          "quote": "OHSS is a potentially life-threatening iatrogenic complication of the early luteal phase and/or early pregnancy after ovulation induction (OI) or ovarian stimulation (OS)."
+        }
+      ],
+      "age": "Adolescent, Adult",
+      "title": "Onset during fertility treatment"
+    }
+  ],
+  "body": [
+    {
+      "text": "Fluid accumulates in the abdominal cavity (ascites). Severe ascites may require drainage (paracentesis) for severe abdominal pain, respiratory compromise, or renal compromise.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The development of ascites is the hallmark of OHSS. The most common reason for hospitalization is symptoms due to ascites."
+        },
+        {
+          "src": "S4",
+          "quote": "Paracentesis is applied via the transabdominal or transvaginal method for severe abdominal pain, respiratory compromise as shown by tachypnea and pulse oximetry, and renal compromise as demonstrated by oliguria and increased creatinine concentrations."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Ascites"
+    },
+    {
+      "text": "Fluid can shift into the chest cavity (pleural effusion) or around the heart (pericardial effusion).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Severe ascites may be accompanied by hydrothorax, particularly on the right side, due to the transfer of the abdominal fluid to the chest through the thoracic duct."
+        },
+        {
+          "src": "S4",
+          "quote": "Pericardial effusion rarely occurs but if it does, drainage may be necessary by an expert physician."
+        }
+      ],
+      "part": "Chest and heart",
+      "name": "Pleural and pericardial effusions"
+    },
+    {
+      "text": "Treatment involves correcting circulatory volume and electrolyte imbalances. Venous thrombosis is the most significant life-threatening complication.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The key line of treatment is to correct the circulatory volume and electrolyte imbalance."
+        },
+        {
+          "src": "S4",
+          "quote": "Venous thrombosis is the most significant life-threatening complication of OHSS."
+        }
+      ],
+      "part": "Blood vessels and kidneys",
+      "name": "Hypovolemia and electrolyte imbalance"
+    }
+  ],
+  "checks": [
+    {
+      "text": "For moderate OHSS, doctors may make daily phone calls. This is the minimum care. Patients should also visit the clinic twice a week.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Moderate OHSS may be followed up by daily telephone calls as a minimum in addition to office visits twice weekly."
+        }
+      ],
+      "organ": "General",
+      "test": "Outpatient surveillance",
+      "who": "Women with moderate OHSS",
+      "start": "At diagnosis",
+      "repeat": "Daily telephone calls and office visits twice weekly"
+    },
+    {
+      "text": "In hospital, doctors record weight and belly size (at the navel) every day. They also track how much fluid is drunk and passed each day. Blood tests check salt levels and full blood counts daily, or more often if needed to manage fluids.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "3- Suggestions for the assessment and monitoring of hospitalized patients with ovarian hyperstimulation syndrome: Vital signs (every 2-8 hours, according to clinical status) Complete physical examination (daily, avoiding bimanual pelvic examination) Weight (recorded daily) Abdominal circumference (at the navel, recorded daily) Ultrasound evaluation of ascites and ovarian size (repeated as necessary to guide management or paracentesis) Daily monitoring of fluid intake and output Pulse oximetry (for patients with symptoms of pulmonary compromise) Chest X-ray and echocardiogram when pleural or pericardial effusion is suspected (repeated as necessary)"
+        },
+        {
+          "src": "S4",
+          "quote": "Electrolytes (daily) Complete blood count (daily, or more often as needed to guide fluid management)"
+        }
+      ],
+      "organ": "General",
+      "test": "Daily monitoring of weight, abdominal circumference, fluid balance, electrolytes, and blood count",
+      "who": "Hospitalized patients with OHSS",
+      "start": "",
+      "repeat": "Daily"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "All study patients with OHSS symptoms need a full check-up. A specific plan was made for anyone with pelvic or tummy complaints. This includes lower tummy pain, swelling, sickness, vomiting, or diarrhea. It also applies to anyone suspected of having OHSS.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "All study patients who develop symptoms of OHSS should undergo a thorough examination. An OHSS flow diagram was designed to be implemented for all subjects with pelvic or abdominal complaints, such as lower abdominal discomfort or distention, nausea, vomiting and diarrhea, and/or for subjects suspected of having OHSS."
+        }
+      ]
+    },
+    {
+      "text": "Ultrasound scans and blood tests for oestradiol (E2) are key for watching for OHSS. Risk factors include having many growing follicles on the day of the trigger shot. Specifically, more than 14 follicles measuring 11 mm. Retrieving a large number of eggs is also a risk factor.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ultrasound monitoring and serum E 2 are the vital components of surveillance for OHSS. A large number of growing follicles on the day of triggering (>14 follicles with a diameter of 11 mm) and a large number of oocytes retrieved are the risk factors for OHSS."
+        }
+      ]
+    },
+    {
+      "text": "Counting follicles helps identify patients at risk of OHSS. E2 levels are less reliable for prediction. Severe OHSS is the most serious form. Using a threshold of 18 or more follicles and/or E2 of 5,000 ng/L or higher detects 83% of severe cases. This method is 84% specific for severe OHSS.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "The number of follicles can discriminate the patients who are at risk for developing OHSS, whereas E2 concentrations are less reliable for the purpose of prediction. There is more than ever an urgent need for alternative final oocyte maturation-triggering medication."
+        },
+        {
+          "src": "S16",
+          "quote": "Considering that severe OHSS represents the most clinically significant pattern, the combination of a threshold of > or =18 follicles and/or E2 of > or =5,000 ng/L yields a 83% sensitivity rate with a specificity as high as 84% for the severe OHSS cases."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Mild ovarian hyperstimulation syndrome is defined by both ovaries becoming larger. They contain multiple fluid-filled sacs (follicles and corpus lutea). These measure up to 8 cm. Symptoms include tummy bloating and mild pain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "1- Mild ovarian hyperstimulation syndrome: It is defined by the enlargement of bilateral ovaries with multiple follicular and corpus luteal cysts, measuring up to 8 cm and accompanied by abdominal bloating and mild abdominal pain."
+        }
+      ],
+      "name": "Mild OHSS"
+    },
+    {
+      "text": "Ultrasound scans with Doppler flow studies can diagnose the condition. However, normal blood flow results do not rule out ovarian torsion.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Ultrasonography with Doppler flow study can be diagnostic; nevertheless, a result of a normal blood flow does not rule out ovarian torsion."
+        }
+      ],
+      "name": "Ovarian torsion"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Albumin (Human) 25% may be used to expand plasma volume in severe OHSS. The oncotic effect of albumin helps keep fluid in the blood vessels. This can prevent low blood volume, thick blood, fluid in the abdomen, and fluid around the lungs.",
+      "evidence": [
+        {
+          "src": "S29",
+          "quote": "1.4 Ovarian Hyperstimulation Syndrome (OHSS) ALBUMIN (HUMAN) 25% may be used as a plasma expander in fluid management relating to severe forms of ovarian hyperstimulation syndrome (OHSS). [7, 8]"
+        },
+        {
+          "src": "S4",
+          "quote": "The oncotic effect of albumin serves to maintain the intravascular volume and can prevent the development of hypovolemia, hemoconcentration, ascites, and pleural effusion."
+        },
+        {
+          "src": "S29",
+          "quote": "Hypersensitivity or allergic reactions have been observed, and may in some cases progress to severe anaphylaxis."
+        },
+        {
+          "src": "S29",
+          "quote": "Hypervolemia: Use with caution in patients who are at risk of hypervolemia or hemodilution."
+        },
+        {
+          "src": "S29",
+          "quote": "Electrolyte imbalances have been observed. Monitor electrolyte status."
+        },
+        {
+          "src": "S29",
+          "quote": "This product is made from human plasma and may contain infectious agents, e.g., viruses and, theoretically, the Creutzfeldt-Jakob disease agent."
+        }
+      ],
+      "name": "Albumin (Human) 25%",
+      "use": "Plasma expander for severe OHSS",
+      "watch": "Hypersensitivity or allergic reactions, including anaphylaxis; hypervolemia; electrolyte imbalances; risk of infection from human plasma.",
+      "standing": "Approved"
+    },
+    {
+      "text": "A GnRH agonist is a medicine used to start the final maturation of eggs in women at high risk. When used with a freeze-all approach, it almost removes the risk of OHSS. It works for a shorter time than hCG, so its effect on the body after egg collection is shorter.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "GnRHa triggering during a GnRH antagonist IVF protocol virtually eliminates the risk of OHSS in a freeze-all approach for high-risk women."
+        },
+        {
+          "src": "S4",
+          "quote": "GnRHa induces shorter mid-cycle gonadotropin surge (for 24-36 h) in contrast to hCG by stimulation of the pituitary LH secretion."
+        },
+        {
+          "src": "S4",
+          "quote": "In a meta-analysis carried out by Griesinger et al. after the administration of GnRHa to trigger final oocyte maturation in antagonists IVF cycles, the ongoing pregnancy rates were low compared to those in the conventional hCG triggering cycles."
+        }
+      ],
+      "name": "GnRH agonist triggering",
+      "use": "Prevention of OHSS in high-risk women",
+      "watch": "Ongoing pregnancy rates were low compared to those in the conventional hCG triggering cycles.",
+      "standing": "In use"
+    },
+    {
+      "text": "Freezing all embryos is a way to prevent OHSS. It is seen as the most effective way to prevent OHSS when used with a GnRH agonist trigger.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "recent studies have reported that the most effective method in preventing OHSS is the use of a GnRHa trigger and then cryopreservation of all embryos."
+        },
+        {
+          "src": "S23",
+          "quote": "No cases of OHSS occurred in group B, while four patients developed the syndrome in group A."
+        },
+        {
+          "src": "S4",
+          "quote": "Although there is inadequate evidence in support of routine cryopreservation in a Cochrane Review with two randomized controlled trials, recent studies have reported that the most effective method in preventing OHSS is the use of a GnRHa trigger and then cryopreservation of all embryos."
+        }
+      ],
+      "name": "Cryopreservation of all embryos",
+      "use": "Prevention of OHSS",
+      "watch": "Inadequate evidence in support of routine cryopreservation in a Cochrane Review with two randomized controlled trials.",
+      "standing": "In use"
+    },
+    {
+      "text": "The main treatment for severe OHSS is to replace fluids and correct salt and water balance. The aim is to keep the blood volume normal and protect kidney function. Fluids are given through a vein, starting with crystalloid fluids at 125 to 150 millilitres per hour.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The key line of treatment is to correct the circulatory volume and electrolyte imbalance. Every effort should be made to maintain a normal intravascular volume and to conserve adequate renal function."
+        },
+        {
+          "src": "S4",
+          "quote": "Volume replacement should be started with intravenous crystalloid fluids at a rate of 125-150 mL/h."
+        },
+        {
+          "src": "S4",
+          "quote": "Fluids should be administered thoughtfully, in the volumes required, to retain an adequate urine output (>20-30 mL/h) and to reverse hemoconcentration."
+        }
+      ],
+      "name": "Intravenous fluid replacement",
+      "use": "Treatment of severe OHSS",
+      "watch": "Fluids should be administered thoughtfully to retain an adequate urine output and to reverse hemoconcentration.",
+      "standing": "In use"
+    },
+    {
+      "text": "Paracentesis, which means draining fluid from the belly, is recommended for severe tummy pain, breathing problems, or kidney problems in severe OHSS. It can be done through the tummy wall or through the vagina, guided by ultrasound.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Paracentesis is applied via the transabdominal or transvaginal method for severe abdominal pain, respiratory compromise as shown by tachypnea and pulse oximetry, and renal compromise as demonstrated by oliguria and increased creatinine concentrations."
+        },
+        {
+          "src": "S3",
+          "quote": "Paracentesis under ultrasound guidance is recommended where there are tense ascites, but further surgical intervention should rarely be undertaken and only when there is good clinical evidence of ovarian torsion or haemorrhage."
+        },
+        {
+          "src": "S4",
+          "quote": "Paracentesis decreases respiratory and abdominal distress but since the fluid tends to return, some patients need frequent paracenteses and drainage of effusions."
+        }
+      ],
+      "name": "Paracentesis",
+      "use": "Relief of severe ascites in OHSS",
+      "watch": "The fluid tends to return, so some patients need frequent paracenteses and drainage of effusions.",
+      "standing": "In use"
+    },
+    {
+      "text": "Low-molecular weight heparin, such as enoxaparin or dalteparin, is recommended to prevent blood clots. It improves the risk of clotting problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The utilization of low-molecular weight heparin improves the risk of thrombotic complications. Enoxaparin (40 mg/d) or dalteparin (5000 IU/d) is recommended for thromboprophylaxis with easy administration and no need for monitoring."
+        },
+        {
+          "src": "S4",
+          "quote": "Anticoagulation is recommended for pregnant women and should be continued at least to the end of the first trimester."
+        }
+      ],
+      "name": "Low-molecular weight heparin",
+      "use": "Thromboprophylaxis",
+      "watch": "Anticoagulation is recommended for pregnant women and should be continued at least to the end of the first trimester.",
+      "standing": "In use"
+    },
+    {
+      "text": "Kisspeptin-54 is a promising way to trigger egg maturation in women at high risk of OHSS. In a phase 2 trial with 60 women, no woman developed moderate, severe, or critical OHSS, and egg maturation happened in 95% of women.",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "Kisspeptin-54 is a promising approach to effectively and safely trigger oocyte maturation in women undergoing IVF treatment at high risk of developing OHSS."
+        },
+        {
+          "src": "S20",
+          "quote": "No woman developed moderate, severe, or critical OHSS."
+        },
+        {
+          "src": "S20",
+          "quote": "This was a phase 2, multi-dose, open-label, randomized clinical trial of 60 women at high risk of developing OHSS carried out during 2013-2014 at Hammersmith Hospital IVF unit, London, United Kingdom."
+        },
+        {
+          "src": "S20",
+          "quote": "Oocyte maturation occurred in 95% of women."
+        }
+      ],
+      "name": "Kisspeptin-54",
+      "use": "Triggering oocyte maturation in high-risk women",
+      "watch": "This was a phase 2 trial with 60 women, so results are preliminary.",
+      "standing": "In trials"
+    },
+    {
+      "text": "A dopamine agonist such as cabergoline has been shown to reduce the rate of moderate ovarian hyperstimulation syndrome, with no significant effect on clinical pregnancy rates or miscarriage rates, although it was not able to prevent severe cases.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Similarly, a Cochrane Review by Tang et al. concluded that cabergoline efficiently reduced the rate of moderate OHSS, with no significant effect on clinical pregnancy rates and miscarriage rates, although it was not able to prevent severe OHSS."
+        },
+        {
+          "src": "S4",
+          "quote": "Thus, the administration of oral cabergoline, starting on the day of hCG triggering at a dose of 0.5 mg for 8 days, is recommended."
+        }
+      ],
+      "name": "Dopamine agonists",
+      "use": "Prevention of moderate ovarian hyperstimulation syndrome",
+      "watch": "It was not able to prevent severe ovarian hyperstimulation syndrome.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "OHSS is not inherited. It is a condition caused by an excessive response to ovarian stimulation during fertility treatment.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Not applicable."
+        },
+        {
+          "src": "S4",
+          "quote": "Ovarian hyperstimulation syndrome (OHSS) is considered an iatrogenic consequence of ovulation induction during the management of infertility during in vitro fertilization (IVF) cycles."
+        }
+      ],
+      "q": "Is OHSS inherited?"
+    },
+    {
+      "text": "A history of previous OHSS is a main risk factor for developing the condition again in future fertility cycles.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The primary risk factors for OHSS are young age, low body mass index, polycystic ovarian syndrome (PCOS), and history of previous OHSS."
+        }
+      ],
+      "q": "Does having OHSS once increase the risk of it happening again?"
+    },
+    {
+      "text": "Genetic factors, involving changes in VEGF receptor genes, have been suggested as an important part of OHSS development.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Genetic predisposition, involving genetic variants of VEGF receptor genes, has also been proposed as a critical factor in OHSS development."
+        }
+      ],
+      "q": "Is there a genetic component to OHSS?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Severe OHSS (ovarian hyperstimulation syndrome) needs hospital care to manage fluids and salts in the body. Mild or moderate cases can be watched at home, with regular checks to spot the few that may get worse.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Those with severe OHSS should be hospitalised for fluid and electrolyte management."
+        },
+        {
+          "src": "S3",
+          "quote": "Women developing mild or moderate OHSS should be kept under outpatient surveillance to detect the minority that may progress to severe OHSS."
+        }
+      ],
+      "title": "Hospitalization and work"
+    },
+    {
+      "text": "OHSS is linked to a higher chance of pregnancy problems. This includes babies born small or early, in single and twin pregnancies.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In addition, both in singleton and twin pregnancies, the OHSS is also associated with increased risk of pregnancy complications with a significant incidence of low birth weight and preterm delivery."
+        }
+      ],
+      "title": "Pregnancy outcomes"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does albumin prevent severe OHSS?",
+      "a": {
+        "text": "Several large randomised controlled trials have shown that giving albumin before symptoms appear can reduce OHSS.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Several large randomized controlled trials have demonstrated the efficacy of prophylactic albumin administration in reducing OHSS."
+          }
+        ]
+      },
+      "b": {
+        "text": "However, a systematic review published in 2010 concluded that giving albumin by vein before symptoms appeared did not reduce the number of severe OHSS cases and also lowered pregnancy rates.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "However, a systematic review published in 2010 concluded that prophylactic intravenous albumin not only failed to decrease the incidence of severe OHSS but also reduced pregnancy rates."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Before starting fertility treatment",
+      "qs": [
+        "What is my individual risk of developing OHSS?",
+        "What preventive measures can be taken to reduce my risk?",
+        "How will my response to ovarian stimulation be monitored?"
+      ]
+    },
+    {
+      "when": "During fertility treatment",
+      "qs": [
+        "What are the signs and symptoms of OHSS that I should watch for?",
+        "When should I contact my care team or seek urgent medical help?",
+        "What changes to my treatment plan might be made if my risk of OHSS increases?"
+      ]
+    },
+    {
+      "when": "If I develop OHSS",
+      "qs": [
+        "What is the severity of my OHSS, and what does that mean for my treatment?",
+        "What are the potential complications, and how will they be monitored?",
+        "How long will it take for my symptoms to improve, and what can I expect during recovery?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not fully understand what causes OHSS. VEGF (a growth factor that affects blood vessels) and the renin-angiotensin system (a body system that controls blood pressure) are thought to be important.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The pathophysiology is still not completely understood; however, vascular endothelial growth factor is likely to be an important mediator."
+        },
+        {
+          "src": "S3",
+          "quote": "The pathogenesis of OHSS is unknown, although the predominant biochemical mediator is thought to be the renin-angiotensin system."
+        }
+      ]
+    },
+    {
+      "text": "No method can fully stop OHSS. However, preventing it can save lives and is usually the first choice over treating it.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "There is no method that can completely abolish OHSS. However, its prevention can be lifesaving and is principally preferred over its treatment."
+        }
+      ]
+    },
+    {
+      "text": "It is hard to know the true number of OHSS cases because some are not reported.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The true incidence of the OHSS is challenging to determine due to underreporting."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,739 @@
+{
+  "orpha": "2637",
+  "slug": "microcephalic-osteodysplastic-primordial-dwarfism-type-ii",
+  "name": "Microcephalic osteodysplastic primordial dwarfism type II",
+  "synonyms": [
+    "MOPD type II",
+    "Majewski osteodysplastic primordial dwarfism type II"
+  ],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2637",
+      "url": "https://www.orpha.net/en/disease/detail/2637",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Kılıç 2012: Medical management of moyamoya disease and recurrent stroke in an infant with Majewski osteodysplastic primordial dwarfism type II (MOPD II)",
+      "url": "https://doi.org/10.1007/s00431-012-1732-6",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Terlemez 2015: Majewski osteodysplastic primordial dwarfism type II: clinical findings and dental management of a child patient",
+      "url": "https://doi.org/10.17096/jiufd.73283",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Bober 2017: Microcephalic Osteodysplastic Primordial Dwarfism, Type II: a Clinical Review",
+      "url": "https://doi.org/10.1007/s11914-017-0348-1",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Hall 2004: Majewski osteodysplastic primordial dwarfism type II (MOPD II): natural history and clinical findings",
+      "url": "https://doi.org/10.1002/ajmg.a.30203",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "MOPD II is an inherited condition. It causes very slow growth before and after birth, a small head, and bone changes. It is caused by changes in the PCNT gene and is passed from both parents. People with MOPD II have an increased risk for blood vessel problems in the brain and insulin resistance, and they have abnormal teeth.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "MOPDII is the most common and well described form of MPD. The classic features of the MPD group are severe pre- and postnatal growth retardation, with marked microcephaly. In addition to these features, individuals with MOPDII have characteristic facies, skeletal dysplasia, abnormal dentition, and an increased risk for cerebrovascular disease and insulin resistance. Biallelic loss-of-function mutations in the pericentrin gene cause MOPDII, which is inherited in an autosomal recessive manner."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "MOPD II is a rare autosomal recessive disorder caused by biallelic loss-of-function mutations in the PCNT gene. It is the most common form of microcephalic primordial dwarfism, with over 150 cases identified worldwide. The condition is characterized by severe growth failure from early fetal life, marked microcephaly, skeletal dysplasia, and abnormal dentition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MOPDII is the most common and well described form of MPD. The classic features of the MPD group are severe pre- and postnatal growth retardation, with marked microcephaly. In addition to these features, individuals with MOPDII have characteristic facies, skeletal dysplasia, abnormal dentition, and an increased risk for cerebrovascular disease and insulin resistance. Biallelic loss-of-function mutations in the pericentrin gene cause MOPDII, which is inherited in an autosomal recessive manner."
+        },
+        {
+          "src": "S4",
+          "quote": "MOPDII is one of the most common forms of MPD with more than 150 cases identified worldwide."
+        }
+      ]
+    },
+    {
+      "text": "The PCNT gene sits on chromosome 21. It makes a large protein called PCNT. This protein helps set up the structures that pull chromosomes apart when a cell splits. If the PCNT protein is missing, these structures do not form correctly. The chromosomes then do not separate properly. This error causes the poor growth and other signs of MOPD II. Doctors look at the child’s symptoms and X-rays to suspect the condition. A genetic test of the PCNT gene can confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The PCNT gene is located on 21q22.3 and encodes PCNT protein, a giant coiled-coil protein (∼370 kDa) that localizes to centrosomes throughout the cell cycle [•, ]. The centrosome organizes cytoplasmic organelles and primary cilia in interphase cells and mitotic spindle microtubules to ensure proper chromosome segregation during cell division [•, ]. PCNT anchors regulatory and structural molecules to centrosomes, specifically the γ-tubulin ring complex which initiates the assembly of the mitotic spindle apparatus. Absence of PCNT results in disorganized mitotic spindles and missegregation of chromosomes [•]."
+        },
+        {
+          "src": "S4",
+          "quote": "Diagnosis relies on clinical features and radiographic examinations and can be confirmed by molecular genetic testing of PCNT."
+        }
+      ]
+    },
+    {
+      "text": "Cerebrovascular disease, including moyamoya disease and aneurysms, is a significant cause of morbidity in MOPD II. The lifelong prevalence of CNS vascular disease is estimated between 19 and 52%. Insulin resistance is also common, with 81% of studied patients affected, and diabetes developing in 48%.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Central nervous system (CNS) vascular anomalies are a significant cause of morbidity and mortality in patients with MOPDII. Many case reports and series have been published which have helped to document the natural history and treatment of these vascular anomalies [••, –, , –••]. Moyamoya disease and aneurysms can develop over time and, if untreated, can lead to stroke, disability, and even death [••, , ••]."
+        },
+        {
+          "src": "S4",
+          "quote": "The lifelong prevalence of CNS vascular disease has been estimated to be between 19 and 52%, with more recent estimates toward the upper end of this range [••, , ••]."
+        },
+        {
+          "src": "S4",
+          "quote": "Twenty-one patients with molecularly confirmed MOPDII were studied, and 81% (18/21) were insulin resistant with 48% (10/21) having diabetes (mean age of onset 15 years [range 5–28]) [••]."
+        }
+      ]
+    },
+    {
+      "text": "Skeletal features include thin long bones with widening of the metaphyses, delayed bone age, and dislocation or subluxation of the radial heads and hips. Hip problems, particularly coxa vara, may progress rapidly. Scoliosis can develop, especially around puberty. Dental anomalies are distinctive, with small, poorly rooted teeth that are lost naturally or removed by the second and third decades.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In general, the long bones are thin, with progressive widening of the metaphyses. There is epiphyseal ossification delay, dislocation, or subluxation of the radial heads and hips and small iliac wings with flat acetabular angles [•, ••, ••]."
+        },
+        {
+          "src": "S4",
+          "quote": "Once the initial coxa vara was observed in children between 2 and 5 years of age, the slipping progressed rapidly to become severe within 6 to 10 months. Several patients underwent in situ pinning to prevent severe permanent coxa vara deformity, with good results [••]."
+        },
+        {
+          "src": "S4",
+          "quote": "Scoliosis has been observed, particularly in girls in late childhood or at puberty, and can progress rapidly (see Fig. ) [••]."
+        },
+        {
+          "src": "S4",
+          "quote": "The secondary teeth tend to be more distinctive. The teeth present are both absolutely and relatively small. They are typically dysplastic and have enamel hypoplasia. The roots of the teeth can be absent, short, or single (for molars) [••, , –]. Due to the combination of poorly rooted teeth or poor quality, chewing can be adversely affected. In many individuals, by the second and third decades, teeth are lost naturally or removed [••]."
+        }
+      ]
+    },
+    {
+      "text": "Intellectual development is often surprisingly typical given the small brain size, with moderate or severe impairment mainly seen in those who have had strokes. Precocious puberty occurs in some girls.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Intellectual development is surprisingly typical in most individuals given their markedly reduced brain size [••, ••]. Only individuals who have had strokes have been noted to have moderate or severe intellectual impairment [••]."
+        },
+        {
+          "src": "S4",
+          "quote": "The onset of puberty in 29% (6/21) of girls over 8 years of age was precocious, and polycystic ovaries were noted in another individual [••]."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Growth",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "One of the primary features of MOPDII is extreme growth failure from early fetal life onwards. These differences can be observed by ultrasound at some of the earliest stages of pregnancy."
+        }
+      ],
+      "value": "Severe from fetal life"
+    },
+    {
+      "text": "Brain blood vessels",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The lifelong prevalence of CNS vascular disease has been estimated to be between 19 and 52%, with more recent estimates toward the upper end of this range [••, , ••]."
+        }
+      ],
+      "value": "19-52% risk"
+    },
+    {
+      "text": "Diabetes",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Twenty-one patients with molecularly confirmed MOPDII were studied, and 81% (18/21) were insulin resistant with 48% (10/21) having diabetes (mean age of onset 15 years [range 5–28]) [••]."
+        }
+      ],
+      "value": "48% in one study"
+    },
+    {
+      "text": "Genes",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "MOPDII is caused by mutations in the pericentrin (PCNT) gene and is inherited in an autosomal recessive manner [•]."
+        }
+      ],
+      "value": "PCNT"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A change in the PCNT gene is passed from both parents.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "The missing protein disrupts how cells divide, causing disorganized mitotic spindles and missegregation of chromosomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Absence of PCNT results in disorganized mitotic spindles and missegregation of chromosomes [•]."
+        }
+      ]
+    },
+    {
+      "text": "The head size is proportionate at birth but progresses to true and disproportionate microcephaly.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "relatively proportionate head size at birth which progresses to true and disproportionate microcephaly"
+        }
+      ]
+    },
+    {
+      "text": "In these patients, the typical process seems to start with narrowing of the blood vessels. This usually begins in the internal carotid artery or the A1 or M1 segments. The narrowing may start on one side. It can then spread to both sides. This is called bilateral stenosis. The vessels may then close up completely. New, smaller blood vessels may form to help carry blood.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The typical moyamoya pathogenesis in these patients seems to begin with vessel narrowing in the internal carotid artery, A1 or M1 segments. The narrowing may first predominate on one side and progress to bilateral stenosis, with subsequent occlusion of the vessels and collateral formation."
+        }
+      ]
+    },
+    {
+      "text": "The data suggests that insulin resistance is not present at birth. It is most often acquired between the ages of 5 and 10.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The data suggested that insulin resistance is not congenital but most commonly acquired between 5 and 10 years of age [••]."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before birth, growth is already slow and can be seen on ultrasound as early as 12 to 14 weeks of pregnancy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sonographic recognition of growth deficiency occurs somewhere between 12 and 14 weeks of the pregnancy, and the growth deficiency becomes progressively more severe over the remainder of pregnancy [••]."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Growth is slow"
+    },
+    {
+      "text": "At birth, the head size is relatively proportionate.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "relatively proportionate head size at birth which progresses to true and disproportionate microcephaly"
+        }
+      ],
+      "age": "Birth",
+      "title": "Head size"
+    },
+    {
+      "text": "In the first year, the face takes on its characteristic shape with a prominent nose, wide bridge, and broad root.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The nose is prominent, with a wide bridge and broad root. This is not always obvious in the newborn period, but it becomes quite distinctive over the first year."
+        }
+      ],
+      "age": "First year",
+      "title": "Face changes"
+    },
+    {
+      "text": "Between 2 and 5 years, hip problems like coxa vara can appear and progress quickly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Once the initial coxa vara was observed in children between 2 and 5 years of age, the slipping progressed rapidly to become severe within 6 to 10 months."
+        }
+      ],
+      "age": "2-5 years",
+      "title": "Hip issues"
+    },
+    {
+      "text": "From age 5 or 6, truncal obesity often develops. Insulin resistance is most commonly acquired between 5 and 10 years of age.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "From the age of 5 or 6 years and onwards, particularly through puberty, truncal obesity develops."
+        },
+        {
+          "src": "S4",
+          "quote": "The data suggested that insulin resistance is not congenital but most commonly acquired between 5 and 10 years of age [••]."
+        }
+      ],
+      "age": "5-10 years",
+      "title": "Weight and blood sugar"
+    },
+    {
+      "text": "Around puberty, scoliosis can progress rapidly, especially in girls. Precocious puberty may occur in some girls.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Scoliosis has been observed, particularly in girls in late childhood or at puberty, and can progress rapidly (see Fig. ) [••]."
+        },
+        {
+          "src": "S4",
+          "quote": "The onset of puberty in 29% (6/21) of girls over 8 years of age was precocious, and polycystic ovaries were noted in another individual [••]."
+        }
+      ],
+      "age": "Puberty",
+      "title": "Spine and puberty"
+    },
+    {
+      "text": "In adulthood, teeth are often lost or removed, and aneurysms seem to occur more frequently in older individuals.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In many individuals, by the second and third decades, teeth are lost naturally or removed [••]."
+        },
+        {
+          "src": "S4",
+          "quote": "Moyamoya angiopathy appears more likely to occur in childhood, while aneurysms seem to occur more frequently in older individuals."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Teeth and aneurysms"
+    }
+  ],
+  "body": [
+    {
+      "text": "Moyamoya disease and aneurysms can develop over time. If they are not treated, they can lead to stroke. They can also cause disability or even death.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Moyamoya disease and aneurysms can develop over time and, if untreated, can lead to stroke, disability, and even death [••, , ••]."
+        }
+      ],
+      "part": "Brain blood vessels",
+      "name": "Vascular problems"
+    },
+    {
+      "text": "Generally, the long bones are thin. The metaphyses, which are the ends of the bones, widen over time. There is a delay in the hardening of the bone ends. The radial heads and hips may dislocate or slip out of place. The iliac wings are small. The acetabular angles are flat.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In general, the long bones are thin, with progressive widening of the metaphyses. There is epiphyseal ossification delay, dislocation, or subluxation of the radial heads and hips and small iliac wings with flat acetabular angles [•, ••, ••]."
+        }
+      ],
+      "part": "Bones and joints",
+      "name": "Bone changes"
+    },
+    {
+      "text": "The teeth are small and often have poor enamel or missing roots.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The secondary teeth tend to be more distinctive. The teeth present are both absolutely and relatively small. They are typically dysplastic and have enamel hypoplasia. The roots of the teeth can be absent, short, or single (for molars) [••, , –]."
+        }
+      ],
+      "part": "Teeth",
+      "name": "Dental problems"
+    },
+    {
+      "text": "The skin may have light patches. These are called cafe-au-lait spots. They are oval and have smooth edges. They become more obvious as the child gets older. In school-aged children, there is often increased dark pigmentation. This appears around the neck, on the trunk, and in the armpits.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Perhaps the most common are cafe-au-lait spots (CALs) that are ovoid, smooth-edged, and become more apparent with age."
+        },
+        {
+          "src": "S4",
+          "quote": "In school-aged children, there is increased dark pigmentation around the neck, on the trunk, and in the axilla."
+        }
+      ],
+      "part": "Skin",
+      "name": "Skin changes"
+    },
+    {
+      "text": "Weight gain around the middle (truncal obesity) develops from age 5 or 6.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "From the age of 5 or 6 years and onwards, particularly through puberty, truncal obesity develops."
+        }
+      ],
+      "part": "Body size",
+      "name": "Weight"
+    }
+  ],
+  "checks": [
+    {
+      "text": "MRI and MRA of the brain to check for blood vessel problems. This should be done at diagnosis, then every year in the first decade. In the second decade, one group proposes every other year, while another proposes every 12 to 18 months. There is no recommended age to stop.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Initial MRI/MRA neuroimaging should be performed at diagnosis [, ••]. Subsequent MRI/MRA neuroimaging is recommended on a yearly basis throughout the first decade [, ••]. In the second decade, Perry et al. propose increasing the screening interval to every other year, while Bober et al. propose continued screening every 12 to 18 months [, ••]. There are no recommendations for the cessation of screening at any age [, ••]."
+        }
+      ],
+      "organ": "Brain blood vessels",
+      "test": "MRI and MRA",
+      "who": "All people with MOPD II",
+      "start": "At diagnosis",
+      "repeat": "Yearly in first decade; in second decade, either every other year or every 12-18 months"
+    },
+    {
+      "text": "Blood tests to check for insulin resistance, diabetes, and liver problems. These should start at age 5 and continue yearly.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Based upon the work of Huang-Doran et al. [••], assessments for signs of insulin resistance, diabetes, and liver disease at 5 years of age is appropriate. We believe this screening should continue on a yearly basis and should also include complete blood counts and renal function testing."
+        }
+      ],
+      "organ": "Blood sugar and liver",
+      "test": "Blood tests",
+      "who": "All people with MOPD II",
+      "start": "Age 5",
+      "repeat": "Yearly"
+    },
+    {
+      "text": "X-rays of the hips and spine to check for coxa vara and scoliosis. These should be done at diagnosis and repeated as needed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Skeletal radiographs should be performed at diagnosis, specifically focusing on the spine and hips with serial repeat examinations to monitor for scoliosis and coxa vara [••, ••]."
+        }
+      ],
+      "organ": "Hips and spine",
+      "test": "X-rays",
+      "who": "All people with MOPD II",
+      "start": "At diagnosis",
+      "repeat": "As indicated"
+    },
+    {
+      "text": "Dental checks should start early to maximize the function of existing dentition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Routine dental care should be initiated early to maximize the function of existing dentition."
+        }
+      ],
+      "organ": "Teeth",
+      "test": "Dental examination",
+      "who": "All people with MOPD II",
+      "start": "Early",
+      "repeat": "Routine"
+    },
+    {
+      "text": "Blood pressure checks should be done regularly, as high blood pressure can be a sign of problems and may be harder to interpret in people with MOPD II.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "As an adjunct, routine blood pressure monitoring should be performed. Values should be interpreted carefully with norms for age, height, and sex considered with awareness that slightly or moderately increased pressures could be pathologic in these individuals."
+        }
+      ],
+      "organ": "Blood pressure",
+      "test": "Blood pressure measurement",
+      "who": "All people with MOPD II",
+      "start": "",
+      "repeat": "Routine"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis relies on clinical features and radiographic examinations. It can be confirmed by molecular genetic testing of PCNT.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Diagnosis relies on clinical features and radiographic examinations and can be confirmed by molecular genetic testing of PCNT."
+        }
+      ]
+    },
+    {
+      "text": "Growth can be seen to be slow on ultrasound as early as 12 to 14 weeks of pregnancy, which may raise suspicion before birth.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Sonographic recognition of growth deficiency occurs somewhere between 12 and 14 weeks of the pregnancy, and the growth deficiency becomes progressively more severe over the remainder of pregnancy [••]."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing is important to confirm MOPD II, as this changes the care plan, especially for brain blood vessel screening.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Since cerebrovascular disease appears to only be a feature of MOPD II and not of other forms of MPD, establishing the correct diagnosis of MOPDII in an individual with primordial dwarfism is therefore essential for care. This can be done by confirming the presence of biallelic loss-of-function mutations in PCNT."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "MOPD II can be mistaken for other forms of primordial dwarfism. The key difference is that MOPD II is caused by PCNT mutations and has a higher risk of brain blood vessel problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Since cerebrovascular disease appears to only be a feature of MOPD II and not of other forms of MPD, establishing the correct diagnosis of MOPDII in an individual with primordial dwarfism is therefore essential for care."
+        }
+      ],
+      "name": "Other primordial dwarfisms"
+    },
+    {
+      "text": "Some children with MOPD II have been previously diagnosed with Seckel syndrome. Retrospective analysis showed that some of these cases actually belong to the MOPD II spectrum, highlighting the need for genetic testing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "In subsequent work by Willems in 2010, all patients with a clinical diagnosis of MOPDII (8 of 8) were identified to have PCNT mutations and 5 of 16 patients with a clinical diagnosis of Seckel syndrome were identified to have PCNT mutations. Retrospective analysis of the five Seckel patients with PCNT mutations suggested that they all belong to the MOPDII spectrum."
+        }
+      ],
+      "name": "Seckel syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Surgery to improve blood flow to the brain (revascularization) is used in patients with MOPD II. The most common procedure is encephalodurosynangiosis (EDAS). This is strongly indicated to prevent long-term problems.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The most commonly used revascularization procedure is encephalodurosynangiosis (EDAS). Revascularization surgery in patients with MOPDII is technically feasible and strongly indicated to prevent long-term sequelae."
+        }
+      ],
+      "name": "Revascularization surgery",
+      "use": "To treat brain blood vessel problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Aneurysms can be treated with endovascular coil occlusion or microsurgical clipping, depending on their location.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Based upon their anatomic location, aneurysms have been treated with endovascular coil occlusion as well and microsurgical clipping [••, , ]."
+        }
+      ],
+      "name": "Aneurysm treatment",
+      "use": "To treat brain aneurysms",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Blood thinners like heparin or aspirin have been used to manage moyamoya disease and prevent stroke, though this is not a cure.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Our patient was medically managed with low molecular weight heparin followed with aspirin prophylaxis, in addition to carbamazepine and physical rehabilitation."
+        }
+      ],
+      "name": "Blood thinners",
+      "use": "To prevent stroke in moyamoya disease",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Growth hormone has been tried in some patients but has little or no effect on growth. It is not recommended because patients are not growth hormone deficient.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Hall et al. noted that there appeared to be very little response to hGH therapy, although in some cases, an initial increase in growth velocity was seen [••]. No statistically significant differences were seen when comparing the average SDs of height, weight, or OFC in hGH-treated versus non-treated patients [••]."
+        },
+        {
+          "src": "S4",
+          "quote": "Given this and the fact that patients with MOPDII are not hGH deficient, the authors suggest that hGH should not be used [••, ••]."
+        }
+      ],
+      "name": "Growth hormone",
+      "use": "To improve growth",
+      "watch": "Little or no effect",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Recombinant IGF-1 was tried in patients with MOPD II and acquired IGF-1 deficiency, but it did not improve final height and was stopped because the bone problems got worse.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The rhIGF-1 treatment was stopped after 6 months from the start due to the worsening of skeletal dysplasia. The authors concluded that rhIGF-1 treatment did not seem to improve the final stature in patients having both MOPD II and acquired IGFlD; however, it did seem to preserve the typical growth pattern of MOPD II subjects, avoiding a further worsening of the growth deficiency."
+        }
+      ],
+      "name": "Recombinant IGF-1",
+      "use": "To improve growth",
+      "watch": "Worsened bone problems; did not improve final height",
+      "standing": "Stopped"
+    },
+    {
+      "text": "Thorough and timely dental evaluation is crucial. It helps prevent dental problems and maintain oral health in patients with MOPD II syndrome. Dentures or implants are often used to help with chewing.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Dentures or implants are often used to help with chewing."
+        },
+        {
+          "src": "S3",
+          "quote": "Thorough and timely dental evaluation is crucial for the prevention of dental problems and the maintenance of oral health in patients with MOPD II syndrome is of utmost importance."
+        }
+      ],
+      "name": "Dental care",
+      "use": "To manage tooth problems",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Surgery to pin the hip in place (in situ pinning) can be used to prevent severe coxa vara deformity, with good results reported.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Several patients underwent in situ pinning to prevent severe permanent coxa vara deformity, with good results [••]."
+        }
+      ],
+      "name": "Hip pinning",
+      "use": "To prevent severe coxa vara",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Physical rehabilitation is used in the medical management of moyamoya disease and recurrent stroke.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Our patient was medically managed with low molecular weight heparin followed with aspirin prophylaxis, in addition to carbamazepine and physical rehabilitation."
+        }
+      ],
+      "name": "Physical rehabilitation",
+      "use": "To help after stroke",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "MOPD II is inherited in an autosomal recessive way. This means a child needs to inherit a mutant gene from both parents.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S3",
+          "quote": "It is known that PD is caused by inheritance of a mutant gene from both parents."
+        }
+      ],
+      "q": "How is it inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Intellectual development is often typical, but those who have had strokes may have moderate or severe intellectual impairment.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Intellectual development is surprisingly typical in most individuals given their markedly reduced brain size [••, ••]. Only individuals who have had strokes have been noted to have moderate or severe intellectual impairment [••]."
+        }
+      ],
+      "title": "School and work"
+    },
+    {
+      "text": "No pregnancies have been documented in adult women with MOPD II, and no adult men are documented to have fathered children.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "No documented pregnancies have occurred in adult women, and no adult men are documented to have fathered children [••]."
+        }
+      ],
+      "title": "Pregnancy and family"
+    },
+    {
+      "text": "Movement can be affected by loose joints and hip problems. Physical rehabilitation is used in the medical management of moyamoya disease and recurrent stroke.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "progressive loose-jointedness with occasional dislocation or subluxation of the knees, radial heads, and hips"
+        },
+        {
+          "src": "S2",
+          "quote": "in addition to carbamazepine and physical rehabilitation"
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How often should brain scans be done after age 10?",
+      "a": {
+        "text": "Perry and colleagues suggest increasing the screening interval to every other year in the second decade of life.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "In the second decade, Perry et al. propose increasing the screening interval to every other year"
+          }
+        ]
+      },
+      "b": {
+        "text": "Bober et al. suggest continuing screening every 12 to 18 months in the second decade.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "while Bober et al. propose continued screening every 12 to 18 months [, ••]."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the specific genetic change in the PCNT gene?",
+        "What is the plan for brain blood vessel screening, and how often will it be done?",
+        "Who should we contact if we notice sudden weakness, trouble speaking, or a severe headache?"
+      ]
+    },
+    {
+      "when": "During childhood",
+      "qs": [
+        "What are the signs of insulin resistance or diabetes we should watch for?",
+        "How often should we have dental check-ups, and what can we do to protect the teeth?",
+        "What should we do if the hips or spine start to cause pain or movement problems?"
+      ]
+    },
+    {
+      "when": "For the family",
+      "qs": [
+        "Can we have genetic counselling to understand the chances for future children?",
+        "What support is available for the child's education and daily living?",
+        "How can we manage the emotional and practical challenges of caring for a child with MOPD II?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not fully understood why some people with MOPD II develop high blood pressure, and what blood pressure levels are truly abnormal in this group.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "The etiology of hypertension is not well understood and may be due to renovascular causes or perhaps is centrally mediated."
+        },
+        {
+          "src": "S4",
+          "quote": "As height is so significantly affected in individuals with MOPDII, it is unclear what systolic and diastolic pressures are pathologic in this population."
+        }
+      ]
+    },
+    {
+      "text": "It is not known why some people with MOPD II develop kidney problems, and the cause of chronic renal failure in some cases is uncertain.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "At least two individuals have undergone a renal transplant for chronic renal failure of uncertain etiology (personal communication, Craig Langman)."
+        }
+      ]
+    },
+    {
+      "text": "People with MOPD II can have heart problems, such as coronary artery narrowing. In one reported case, a 17-year-old male had narrowing of the left anterior descending coronary artery and a narrowing of the first diagonal branch. Angioplasty of the left anterior descending coronary artery and stenting of the diagonal with two stents was performed.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "A 17-year-old male patient developed narrowing of the left anterior descending coronary artery (LAD) and a narrowing of the first diagonal branch; angioplasty of the LAD and stenting of the diagonal with two stents was performed."
+        }
+      ]
+    }
+  ]
+}

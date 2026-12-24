@@ -1,0 +1,598 @@
+{
+  "orpha": "1945",
+  "slug": "self-limited-epilepsy-with-centrotemporal-spikes",
+  "name": "Self-limited epilepsy with centrotemporal spikes",
+  "synonyms": [
+    "BECRS",
+    "BECTS",
+    "BRE",
+    "Benign epilepsy of childhood with centrotemporal spikes",
+    "Benign familial epilepsy of childhood with rolandic spikes",
+    "Benign rolandic epilepsy",
+    "Centrotemporal epilepsy",
+    "Rolandic epilepsy",
+    "SeLECTS"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1945",
+      "url": "https://www.orpha.net/en/disease/detail/1945",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Wickens 2017: Cognitive functioning in children with self-limited epilepsy with centrotemporal spikes: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1111/epi.13865",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Zanaboni 2021: Systematic review of executive functions in children with self-limited epilepsy with centrotemporal spikes",
+      "url": "https://doi.org/10.1016/j.yebeh.2021.108254",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Gerstl 2021: A Systematic Review of Seizure-Freedom Rates in Patients With Benign Epilepsy of Childhood With Centrotemporal Spikes Receiving Antiepileptic Drugs",
+      "url": "https://doi.org/10.1097/wnf.0000000000000435",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Ramos 2022: Executive functioning in children with self-limited epilepsy with centrotemporal spikes: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1080/09297049.2021.1945019",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Halal 2017: Polysomnographic Aspects of Sleep Architecture on Self-limited Epilepsy with Centrotemporal Spikes: A Systematic Review and Meta-analysis",
+      "url": "https://doi.org/10.5935/1984-0063.20170028",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Hansen 2023: Self-limited epilepsy with centrotemporal spikes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37539811/",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "National 2022: Effectiveness of antiseizure medications for self-limited epilepsy with centrotemporal spikes: Epilepsies in children, young people and adults: Evidence review Q",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35700296/",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Vinayan 2005: Educational problems with underlying neuropsychological impairment are common in children with Benign Epilepsy of Childhood with Centrotemporal Spikes (BECTS)",
+      "url": "https://doi.org/10.1016/j.seizure.2005.01.009",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Kossoff 2007: A pilot study transitioning children onto levetiracetam monotherapy to improve language dysfunction associated with benign rolandic epilepsy",
+      "url": "https://doi.org/10.1016/j.yebeh.2007.07.011",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Kang 2007: The effects on cognitive function and behavioral problems of topiramate compared to carbamazepine as monotherapy for children with benign rolandic epilepsy",
+      "url": "https://doi.org/10.1111/j.1528-1167.2007.01160.x",
+      "kind": "study"
+    },
+    "S14": {
+      "label": "Seidel 1999: Cognitive and behavioral effects of carbamazepine in children: data from benign rolandic epilepsy",
+      "url": "https://doi.org/10.1177/088307389901401106",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Connolly 2006: Quality of life of children with benign rolandic epilepsy",
+      "url": "https://doi.org/10.1016/j.pediatrneurol.2006.03.012",
+      "kind": "study"
+    },
+    "S17": {
+      "label": "Gelisse 1999: Are there generalised spike waves and typical absences in benign rolandic epilepsy?",
+      "url": "https://doi.org/10.1016/s0387-7604(99)00040-6",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Park 2005: Acoustic effects of carbamazepine in benign rolandic epilepsy",
+      "url": "https://doi.org/10.1016/j.yebeh.2005.07.001",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Zanaboni 2024: The effect of executive function on health related quality of life in children with self-limited epilepsy with centrotemporal spikes",
+      "url": "https://doi.org/10.1016/j.yebeh.2023.109607",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "NCT06545708: Music Perception in SeLECTs",
+      "url": "https://clinicaltrials.gov/study/NCT06545708",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Self-limited epilepsy with centrotemporal spikes is a common focal epilepsy in childhood with infrequent seizures. It typically stops on its own by the teenage years, though some children may have neuropsychological difficulties.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Self-limited epilepsy with centrotemporal spikes is the most common paediatric epileptic syndrome, with growing evidence linking it to various degrees and presentations of neuropsychological dysfunction."
+      },
+      {
+        "src": "S9",
+        "quote": "Self-limited epilepsy with centrotemporal spikes (SeLECTS) is a common focal epilepsy in childhood in which there may be infrequent seizures. Children grow out of this epilepsy by early teenage years; therefore, one of the main considerations is whether to treat the child with antiseizure medications (ASMs)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Self-limited epilepsy with centrotemporal spikes is one of the most common focal epilepsies in children. Seizures are typically focal, affecting the face or throat, and most occur during sleep. The condition is self-limiting, with remission usually occurring before adulthood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Self-limited epilepsy with centrotemporal spikes is the most common paediatric epileptic syndrome, with growing evidence linking it to various degrees and presentations of neuropsychological dysfunction."
+        },
+        {
+          "src": "S7",
+          "quote": "Epileptic seizures are typically focal in 70-80% of cases, affecting laryngeal or facial muscles and, less frequently, the superior limbs. , Generalized seizures can occur with variable frequency, at times following a focal-onset seizure, and status epilepticus are rare. Most ictal episodes occur during sleep, of which 35% occur in the two hours preceding awakening or upon awakening."
+        },
+        {
+          "src": "S7",
+          "quote": "Seizures occur typically during sleep, and it is considered as being of good prognosis, considering that most cases are idiopathic and resolve before adulthood, irrespective of treatment."
+        }
+      ]
+    },
+    {
+      "text": "A test of the brain's electrical activity, called an electroencephalogram or EEG, can support the diagnosis. It may show sharp spikes in the central and temporal areas. These EEG spikes often appear when the child is sleepy or in non-rapid eye movement sleep. They may not be seen when the child is awake. In about one-third of patients, the activity is on both sides, either at the same time or at different times.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Interictal electroencephalogram is characterised by epileptiform activity in the shape of acute centrotemporal sleep-activated waves, over a normal background activity. The epileptogenic activity is activated by sleepiness and NREM sleep, and may be absent during wakefulness. In about one third of patients the epileptogenic activity is bilateral, whether synchronous or asynchronous."
+        }
+      ]
+    },
+    {
+      "text": "There is growing evidence that children with this condition may experience cognitive and behavioural difficulties. These can include speech impairment, executive dysfunction, and learning problems.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The neurocognitive profile of ECTS shows various degrees of neuropsychological impairment, with speech impairment and executive dysfunction being the most prominent."
+        },
+        {
+          "src": "S2",
+          "quote": "Overall, children with ECTS demonstrated significantly lower scores on neuropsychological tests across all cognitive factors compared to healthy controls."
+        },
+        {
+          "src": "S7",
+          "quote": "Receptive and expressive language disorders have been identified in patients with this diagnosis in comparison to controls, irrespectively of pharmacological treatment"
+        }
+      ]
+    },
+    {
+      "text": "Treatment decisions are individualised because the epilepsy is self-limiting. When medication is used, sulthiame, levetiracetam, and clobazam have shown higher success rates than carbamazepine, oxcarbazepine, or topiramate in some studies. However, some medications may have side effects on speech or cognition.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment success rates were significantly higher in those children treated with sulthiame, levetiracetam, and clobazam compared with the children treated with carbamazepine, oxcarbazepine, or topiramate."
+        },
+        {
+          "src": "S7",
+          "quote": "Due to the natural history of seizure remission with or without treatment, pharmacological therapeutic implementation is contradictory and must be individually evaluated, considering seizure frequency and characteristics."
+        },
+        {
+          "src": "S19",
+          "quote": "Speech problems were present in BRE patients and worsened after medication."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Most common childhood epilepsy",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Self-limited epilepsy with centrotemporal spikes is the most common paediatric epileptic syndrome, with growing evidence linking it to various degrees and presentations of neuropsychological dysfunction."
+        }
+      ],
+      "value": "Most common"
+    },
+    {
+      "text": "Seizures usually happen during sleep",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Most ictal episodes occur during sleep, of which 35% occur in the two hours preceding awakening or upon awakening."
+        }
+      ],
+      "value": "During sleep"
+    },
+    {
+      "text": "Usually stops by the teenage years",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Children grow out of this epilepsy by early teenage years; therefore, one of the main considerations is whether to treat the child with antiseizure medications (ASMs)."
+        }
+      ],
+      "value": "Self-limiting"
+    },
+    {
+      "text": "Speech and learning difficulties are common",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The neurocognitive profile of ECTS shows various degrees of neuropsychological impairment, with speech impairment and executive dysfunction being the most prominent."
+        }
+      ],
+      "value": "Cognitive impact"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "The condition is linked to specific genes, such as SRPX2, GABRG2, and GRIN2A, and is inherited in an autosomal dominant pattern.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SRPX2, GABRG2, GRIN2A."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ]
+    },
+    {
+      "text": "The brain can show a particular type of electrical activity. On an EEG, this looks like sharp spikes in the central and temporal areas. These EEG spikes often appear when the child is sleepy or in non-rapid eye movement sleep. They may not be seen when the child is awake.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Interictal electroencephalogram is characterised by epileptiform activity in the shape of acute centrotemporal sleep-activated waves, over a normal background activity. The epileptogenic activity is activated by sleepiness and NREM sleep, and may be absent during wakefulness."
+        }
+      ]
+    },
+    {
+      "text": "Seizures are usually focal, affecting the face or throat, and most often happen during sleep.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Epileptic seizures are typically focal in 70-80% of cases, affecting laryngeal or facial muscles and, less frequently, the superior limbs. , Generalized seizures can occur with variable frequency, at times following a focal-onset seizure, and status epilepticus are rare. Most ictal episodes occur during sleep"
+        }
+      ]
+    },
+    {
+      "text": "Seizures usually stop on their own as the child grows, typically before the age of 16.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Because remission usually occurs before 16 years old and patients present infrequent clinical manifestation, ECTS was considered benign for a long time."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is typically in childhood, with 75% of cases starting between the ages of 7 and 10.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Self-limited epilepsy with centrotemporal spikes is responsible for around 15% of epilepsies started from 1 and 15 years of age, with an estimated incidence of 10-20/100000 children from 0 to 15 years of age, of which 75% initiate between the ages of 7 and 10 years."
+        }
+      ],
+      "age": "7-10 years",
+      "title": "Typical onset"
+    },
+    {
+      "text": "About half of patients have fewer than five seizures during the active phase. This phase is usually short. In 97% of patients, it lasts less than eight years.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "about half of the patients experience less than five ictal episodes during the period of active epilepsy, which is usually short (less than 8 years in 97% of patients)."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Active period"
+    },
+    {
+      "text": "The epilepsy usually stops on its own by the early teenage years.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Children grow out of this epilepsy by early teenage years; therefore, one of the main considerations is whether to treat the child with antiseizure medications (ASMs)."
+        }
+      ],
+      "age": "Early teenage years",
+      "title": "Remission"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain can show a particular type of electrical activity. On an EEG, this looks like sharp spikes in the central and temporal areas. These EEG spikes often appear when the child is sleepy or in non-rapid eye movement sleep.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Interictal electroencephalogram is characterised by epileptiform activity in the shape of acute centrotemporal sleep-activated waves, over a normal background activity."
+        }
+      ],
+      "part": "Brain",
+      "name": "Electrical activity"
+    },
+    {
+      "text": "Seizures often affect the face and throat, causing symptoms like drooling or facial twitching.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Epileptic seizures are typically focal in 70-80% of cases, affecting laryngeal or facial muscles and, less frequently, the superior limbs."
+        },
+        {
+          "src": "S1",
+          "quote": "Drooling: Frequent (79-30%). Focal hemifacial clonic seizure: Frequent (79-30%)."
+        }
+      ],
+      "part": "Face and throat",
+      "name": "Seizure symptoms"
+    },
+    {
+      "text": "Children may experience difficulties with speech, language, and learning, which can affect their school performance.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The neurocognitive profile of ECTS shows various degrees of neuropsychological impairment, with speech impairment and executive dysfunction being the most prominent."
+        },
+        {
+          "src": "S10",
+          "quote": "Educational problems were identified in 27 children (54%); 19 of them had neuropsychological or language impairment (p=0.003)."
+        }
+      ],
+      "part": "Cognition",
+      "name": "Learning and speech"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "A brain wave test (EEG) may show sharp spikes in the central and temporal areas of the brain. These EEG spikes often appear when the child is sleepy or in non-rapid eye movement sleep. They may not be seen when the child is awake.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Interictal electroencephalogram is characterised by epileptiform activity in the shape of acute centrotemporal sleep-activated waves, over a normal background activity. The epileptogenic activity is activated by sleepiness and NREM sleep, and may be absent during wakefulness."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can sometimes develop into Landau-Kleffner syndrome. This is the most severe form. It includes trouble understanding sounds and speech problems. It can lead to lasting effects on thinking and learning. In a study of 64 patients with benign epilepsy with centrotemporal spikes, none had absence seizures or the classic 3 Hz spike-and-wave pattern. Brief bursts of abnormalities on both sides were seen in about 25% of cases, mostly when sleepy. These findings do not support the idea that childhood absence epilepsy and benign epilepsy with centrotemporal spikes are on a continuum.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "SeLECTS has the potential to evolve into Landau-Kleffner syndrome, the most extreme form of SeLECTS including symptoms of auditory agnosia and aphasia, with potential risks of persistent neuropsychological impairments."
+        },
+        {
+          "src": "S17",
+          "quote": "We thus found neither AS nor classical 3 Hz SW discharges among 64 consecutive patients with BECTS. Brief bursts of bilateral abnormalities occur in about 25% of the cases, mostly with sleepiness. Such findings do not substantiate the existence of a continuum between CAE and BECTS."
+        }
+      ],
+      "name": "Landau-Kleffner syndrome and childhood absence epilepsy"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Sulthiame is an antiseizure medication that has shown higher success rates in stopping seizures compared to some other drugs.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment success rates were significantly higher in those children treated with sulthiame, levetiracetam, and clobazam compared with the children treated with carbamazepine, oxcarbazepine, or topiramate."
+        }
+      ],
+      "name": "Sulthiame",
+      "use": "To stop seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Levetiracetam is another antiseizure medication that has been shown to be effective in reducing seizures. It may also help with language difficulties in some children.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment success rates were significantly higher in those children treated with sulthiame, levetiracetam, and clobazam compared with the children treated with carbamazepine, oxcarbazepine, or topiramate."
+        },
+        {
+          "src": "S12",
+          "quote": "Results from this pilot study suggest that levetiracetam may have a beneficial effect on language in children with BRE."
+        }
+      ],
+      "name": "Levetiracetam",
+      "use": "To stop seizures and potentially improve language",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Clobazam is an antiseizure medication that has shown higher success rates in some studies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment success rates were significantly higher in those children treated with sulthiame, levetiracetam, and clobazam compared with the children treated with carbamazepine, oxcarbazepine, or topiramate."
+        }
+      ],
+      "name": "Clobazam",
+      "use": "To stop seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Carbamazepine is a common treatment, but it may have side effects on speech and memory in some children.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Speech problems were present in BRE patients and worsened after medication."
+        },
+        {
+          "src": "S14",
+          "quote": "We found that children with benign rolandic epilepsy were quicker on a visual-search task and recalled stories better when not treated than when treated with carbamazepine."
+        }
+      ],
+      "name": "Carbamazepine",
+      "use": "To stop seizures",
+      "watch": "May worsen speech and memory",
+      "standing": "In use"
+    },
+    {
+      "text": "Oxcarbazepine is used to treat seizures, but it has shown lower success rates than some other medications in some studies.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment success rates were significantly higher in those children treated with sulthiame, levetiracetam, and clobazam compared with the children treated with carbamazepine, oxcarbazepine, or topiramate."
+        }
+      ],
+      "name": "Oxcarbazepine",
+      "use": "To stop seizures",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Topiramate is another option, but it may have a slightly worse effect on cognitive function compared to carbamazepine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Treatment success rates were significantly higher in those children treated with sulthiame, levetiracetam, and clobazam compared with the children treated with carbamazepine, oxcarbazepine, or topiramate."
+        },
+        {
+          "src": "S13",
+          "quote": "The pattern of neuropsychometric changes with TPM seemed to be slightly worse overall than CBZ."
+        }
+      ],
+      "name": "Topiramate",
+      "use": "To stop seizures",
+      "watch": "May affect cognitive function",
+      "standing": "In use"
+    },
+    {
+      "text": "Lamotrigine is mentioned as a possible treatment.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "When pharmacological treatment is preconized, the most indicated drugs are voltage-gated sodium channel blockers carbamazepine or lamotrigine."
+        }
+      ],
+      "name": "Lamotrigine",
+      "use": "To stop seizures",
+      "watch": "",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition can run in families and is inherited in an autosomal dominant pattern. This means a child can inherit it from one parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal dominant."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "Some genes, such as SRPX2, GABRG2, and GRIN2A, are linked to the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SRPX2, GABRG2, GRIN2A."
+        }
+      ],
+      "q": "Which genes are involved?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Children may have difficulties at school due to speech and learning problems. Early detection could activate interventions to prevent worse school achievement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "The early detection of children with ECTS at risk of developing neuropsychological impairment could activate interventions and prevent worse school achievement, social functioning, and a poor quality of life."
+        },
+        {
+          "src": "S10",
+          "quote": "Educational problems were identified in 27 children (54%); 19 of them had neuropsychological or language impairment (p=0.003)."
+        }
+      ],
+      "title": "School and learning"
+    },
+    {
+      "text": "The condition can affect a child's quality of life, especially if they have cognitive difficulties or if the epilepsy causes stress for the family.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Quality of life may be compromised in children with benign rolandic epilepsy and is related to cognitive variables and emotional impact of the epilepsy on the parent."
+        },
+        {
+          "src": "S21",
+          "quote": "We observed that a lower functioning in EFs was associated with lower overall HRQoL scores."
+        }
+      ],
+      "title": "Quality of life"
+    },
+    {
+      "text": "Sleep can be affected, with some children taking longer to fall asleep.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "In meta-analysis, a longer sleep latency was the most significant finding among epileptic patients."
+        }
+      ],
+      "title": "Sleep"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is the condition truly benign?",
+      "a": {
+        "text": "Some sources describe it as benign with a good prognosis, as seizures usually stop on their own.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Self-limited Epilepsy with Centrotemporal Spikes (ECTS) is a self-limiting childhood epilepsy with an overall good prognosis."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources highlight that it may not be as benign as previously thought, due to cognitive and behavioural difficulties.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "There is evidence supporting that SeLECTS may not be as benign as previously assumed due to the possible neurocognitive comorbidities."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What are the chances of my child's seizures stopping on their own?",
+        "How will we know if the EEG spikes are still active?",
+        "What kind of speech or learning support might my child need?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the side effects of this medication on my child's speech or memory?",
+        "How often should we check my child's progress?",
+        "What should we do if a seizure happens at home?"
+      ]
+    },
+    {
+      "when": "Looking ahead",
+      "qs": [
+        "Will my child's learning difficulties go away after the seizures stop?",
+        "How can we support my child at school?",
+        "What are the signs that the condition is changing or becoming more severe?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The long-term effects of medication on sleep and behaviour are not fully understood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "the effect of pharmacological treatment over sleep stages and its possible long-term behavioural/cognitive effect in children with epilepsy with centrotemporal spikes must also be better clarified."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "orpha": "2369",
+  "slug": "limb-body-wall-complex",
+  "name": "Limb body wall complex",
+  "synonyms": [
+    "Body stalk anomaly",
+    "LBWC syndrome"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:2369",
+      "url": "https://www.orpha.net/en/disease/detail/2369",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Smrcek 2003: Prenatal ultrasound diagnosis and management of body stalk anomaly: analysis of nine singleton and two multiple pregnancies",
+      "url": "https://doi.org/10.1002/uog.84",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Panaitescu 2016: Ultrasound Features and Management of Body Stalk Anomaly",
+      "url": "https://doi.org/10.1159/000444299",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Caldas 2018: Dichorionic twins discordant for body-stalk anomaly: a management challenge",
+      "url": "https://doi.org/10.1136/bcr-2017-223825",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Bohîlţea 2017: Body stalk anomaly in a monochorionic-diamniotic twin pregnancy - case report and review of the literature",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29556640/",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Zhang 2025: Characteristic Analysis of Ultrasound Diagnosis of Limb Body Wall Complex in Early Pregnancy",
+      "url": "https://doi.org/10.1002/pd.6808",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Kähler 2003: A case report of body stalk anomaly complicating a twin pregnancy",
+      "url": "https://doi.org/10.1007/s00404-002-0339-y",
+      "kind": "study"
+    },
+    "S11": {
+      "label": "Quijano 2014: Body stalk anomaly in a 9-week pregnancy",
+      "url": "https://doi.org/10.1155/2014/357285",
+      "kind": "study"
+    },
+    "S13": {
+      "label": "Kashyap 2021: Limb body wall complex complicating a dichorionic diamniotic twin pregnancy: MRI for demonstration of fetal morphology",
+      "url": "https://doi.org/10.1136/bcr-2021-242783",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Limb body wall complex is a rare birth defect where the body wall fails to form properly, leaving organs outside the body and attached to the placenta.",
+    "evidence": [
+      {
+        "src": "S4",
+        "quote": "Body-stalk anomaly is a sporadic and rare maldevelopment disorder characterised by large abdominal wall defect, spinal deformity and rudimentary umbilical cord. It is considered a lethal condition as there are only few reports of survival"
+      },
+      {
+        "src": "S5",
+        "quote": "the anomaly is characterized by finding the intrathoracic and abdominal organs outside the cavity comprised by amnio-peritoneal membrane attached directly to the placenta"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Limb body wall complex, also known as body stalk anomaly, is a rare developmental disorder where the fetal body wall does not form correctly. This results in a large opening in the abdomen or chest, with organs such as the liver and bowel sitting outside the body and attached directly to the placenta. The umbilical cord is typically very short or missing entirely.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Also called limb-body wall complex, the anomaly is characterized by finding the intrathoracic and abdominal organs outside the cavity comprised by amnio-peritoneal membrane attached directly to the placenta and the umbilical cord short or absent."
+        },
+        {
+          "src": "S4",
+          "quote": "Body-stalk anomaly is a sporadic and rare maldevelopment disorder characterised by large abdominal wall defect, spinal deformity and rudimentary umbilical cord."
+        }
+      ]
+    },
+    {
+      "text": "The condition can be found during pregnancy using ultrasound scans. Doctors can often see the characteristic features, such as the organs outside the body and the short cord, as early as the first trimester. This early detection allows parents to receive counselling and make informed decisions about their pregnancy.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "BSA can be easily diagnosed from 11 weeks' gestation. Examination of the amniotic membrane continuity, content of both the amniotic sac and coelomic cavity and a short umbilical cord help in differentiating this condition from other abdominal wall defects."
+        },
+        {
+          "src": "S5",
+          "quote": "An early prenatal diagnosis offers the possibility of parental counseling and the termination of pregnancy."
+        }
+      ]
+    },
+    {
+      "text": "The condition is very rare and is not usually passed down from parents. It is thought to happen because of a problem with how the embryo folds during the very early stages of development. In twin pregnancies, it is possible for only one baby to be affected, which presents a specific challenge for medical teams.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The body stalk anomaly is described as a maldevelopment during embryonic folding in the third week after conception, resulting in a severe defect of the fetal abdominal wall."
+        },
+        {
+          "src": "S4",
+          "quote": "Twin pregnancies discordant for the anomaly represent a challenge to prenatal management as a healthy fetus should also be considered."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Reported prevalence ranges from 0.4 to 3.2 per 100 000 live births."
+        }
+      ],
+      "value": "0.4 to 3.2 per 100,000 live births"
+    },
+    {
+      "text": "When it can be found",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "BSA can be easily diagnosed from 11 weeks' gestation."
+        }
+      ],
+      "value": "First trimester"
+    },
+    {
+      "text": "Main physical feature",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Body-stalk anomaly is a sporadic and rare maldevelopment disorder characterised by large abdominal wall defect, spinal deformity and rudimentary umbilical cord."
+        }
+      ],
+      "value": "Large body wall defect"
+    },
+    {
+      "text": "Typical outcome",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Body stalk anomaly (BSA) is a rare abdominal defect, generally considered to be lethal."
+        }
+      ],
+      "value": "Generally lethal"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "During the third week of pregnancy, the embryo normally folds to form the body wall. In this condition, this process does not happen correctly.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The body stalk anomaly is described as a maldevelopment during embryonic folding in the third week after conception, resulting in a severe defect of the fetal abdominal wall."
+        }
+      ]
+    },
+    {
+      "text": "The space outside the embryo, called the extra-embryonic coelom, does not close up as it should. Because of this, parts of the baby's body stay in a position outside the main body cavity.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The extra-embryonic coelom fails to obliterate and parts of the fetal body remain in an exo-coelomic situation."
+        }
+      ]
+    },
+    {
+      "text": "This leaves the chest and abdominal organs sitting outside the normal body cavity, attached to the placenta.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "the anomaly is characterized by finding the intrathoracic and abdominal organs outside the cavity comprised by amnio-peritoneal membrane attached directly to the placenta"
+        }
+      ]
+    },
+    {
+      "text": "The umbilical cord is usually very short, and the baby often has other problems with their spine.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Body-stalk anomaly is a sporadic and rare maldevelopment disorder characterised by large abdominal wall defect, spinal deformity and rudimentary umbilical cord."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "The condition is present from before birth (antenatal).",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Antenatal, Infancy, Neonatal."
+        }
+      ],
+      "age": "Before birth",
+      "title": "Prenatal diagnosis"
+    }
+  ],
+  "body": [
+    {
+      "text": "The main feature is a large opening in the front of the body (abdominal wall).",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Body-stalk anomaly is a sporadic and rare maldevelopment disorder characterised by large abdominal wall defect, spinal deformity and rudimentary umbilical cord."
+        }
+      ],
+      "part": "Body wall",
+      "name": "Abdominal wall defect"
+    },
+    {
+      "text": "The spine is often severely curved (kyphoscoliosis).",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The typical ultrasonographic features were a major abdominal wall defect, severe kyphoscoliosis, limb abnormalities, neural tube defects, and a malformed, short umbilical cord with a single artery."
+        }
+      ],
+      "part": "Spine",
+      "name": "Kyphoscoliosis"
+    },
+    {
+      "text": "The arms and legs may be abnormal.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of limbs: Very frequent (99-80%)."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limb abnormalities"
+    },
+    {
+      "text": "The umbilical cord is usually very short and may only have one artery instead of the usual two.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "a malformed, short umbilical cord with a single artery."
+        }
+      ],
+      "part": "Umbilical cord",
+      "name": "Short or absent cord"
+    },
+    {
+      "text": "Other organs such as the heart, kidneys, and brain can also be affected, with defects in the heart or problems with the central nervous system.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormality of the kidney: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal heart morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Morphological central nervous system abnormality: Frequent (79-30%)."
+        }
+      ],
+      "part": "Other organs",
+      "name": "Organ defects"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "The condition can be found using ultrasound scans during pregnancy. Doctors look for the content of the amniotic sac and coelomic cavity and a short umbilical cord.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "BSA can be easily diagnosed from 11 weeks' gestation. Examination of the amniotic membrane continuity, content of both the amniotic sac and coelomic cavity and a short umbilical cord help in differentiating this condition from other abdominal wall defects."
+        }
+      ]
+    },
+    {
+      "text": "Magnetic Resonance Imaging (MRI) can be used to get a clearer picture of the baby's body if the ultrasound is not clear enough.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "MRI helps to demonstrate the fetal morphology better when there are limitations to the US due to unfavourable fetal position, multifetal gestation, maternal obesity or reduced liquor."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing, such as checking the baby's chromosomes, is sometimes done. In most cases, the results are normal.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Genetic testing (7 CNV-seq, 12 CMA, 1 karyotype only) in 20 cases revealed normal results in 18 without clear cause and effect in the remaining two."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "It can be mistaken for other conditions where there is a hole in the belly, such as an omphalocele or gastroschisis.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Differential diagnosis includes isolated omphalocele or gastroschisis, short umbilical cord, amniotic band, limb body-wall complex and other polymalformative syndromes."
+        }
+      ],
+      "name": "Omphalocele or gastroschisis"
+    },
+    {
+      "text": "It can also be confused with amniotic band syndrome.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Differential diagnosis includes isolated omphalocele or gastroschisis, short umbilical cord, amniotic band, limb body-wall complex and other polymalformative syndromes."
+        }
+      ],
+      "name": "Amniotic band syndrome"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In the study, doctors reduced the number of fetuses in four twin pregnancies. This led to the birth of a healthy baby. In all other cases, the pregnancy was ended.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Selective fetal reduction was performed in four twin pregnancies, resulting in successful delivery of healthy neonate; all remaining cases underwent pregnancy termination."
+        }
+      ],
+      "name": "Pregnancy termination",
+      "use": "Management of the pregnancy",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "In the very rare cases where a baby is born, they may receive surgery, though survival is extremely unlikely.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "It is considered a lethal condition as there are only few reports of survival but there was at least one case of long-term survival after neonatal surgery."
+        }
+      ],
+      "name": "Neonatal surgery",
+      "use": "For babies born with the condition",
+      "watch": "Survival is extremely rare",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "The condition is not usually passed down from parents. It is thought to happen by chance during development.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Body-stalk anomaly is a sporadic and rare maldevelopment disorder"
+        }
+      ],
+      "q": "Is this passed down in the family?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What exactly does the ultrasound show, and how certain are you of the diagnosis?",
+        "What are the options for us, and what are the risks of each?",
+        "Can we see a specialist in fetal medicine for a second opinion?"
+      ]
+    },
+    {
+      "when": "Making decisions",
+      "qs": [
+        "What would happen if we chose to continue the pregnancy?",
+        "What support is available for us emotionally and practically?",
+        "If we have twins, how would you protect the healthy baby?"
+      ]
+    },
+    {
+      "when": "After the decision",
+      "qs": [
+        "What will the process look like, and who will be there to support us?",
+        "Can we have a copy of the ultrasound images and reports?",
+        "What can we expect in terms of follow-up care for us?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact reason why this condition happens is not fully understood. The specific triggers are still unknown.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Body stalk anomaly is a rare and severe malformation syndrome in which the exact pathophysiology and trigger factors are still unknown."
+        }
+      ]
+    }
+  ]
+}

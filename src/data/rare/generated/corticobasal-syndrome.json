@@ -1,0 +1,818 @@
+{
+  "orpha": "454887",
+  "slug": "corticobasal-syndrome",
+  "name": "Corticobasal syndrome",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S2": {
+      "label": "Bluett 2021: Best Practices in the Clinical Management of Progressive Supranuclear Palsy and Corticobasal Syndrome: A Consensus Statement of the CurePSP Centers of Care",
+      "url": "https://doi.org/10.3389/fneur.2021.694872",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "Nouh 2024: Diagnosis and Management of Progressive Corticobasal Syndrome",
+      "url": "https://doi.org/10.1007/s11940-024-00797-4",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "McGeachan 2023: Clinical course in corticobasal syndrome and corticobasal degeneration: implications for diagnosis and management",
+      "url": "https://doi.org/10.1093/braincomms/fcad321",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Koga 2022: Neuropathology and emerging biomarkers in corticobasal syndrome",
+      "url": "https://doi.org/10.1136/jnnp-2021-328586",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Constantinides 2019: Corticobasal degeneration and corticobasal syndrome: A review",
+      "url": "https://doi.org/10.1016/j.prdoa.2019.08.005",
+      "kind": "review"
+    },
+    "S7": {
+      "label": "Peterson 2021: Language impairment in progressive supranuclear palsy and corticobasal syndrome",
+      "url": "https://doi.org/10.1007/s00415-019-09463-1",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Lyons 2023: The prevalence and incidence of progressive supranuclear palsy and corticobasal syndrome: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1007/s00415-023-11791-2",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Arienti 2021: Unravelling Genetic Factors Underlying Corticobasal Syndrome: A Systematic Review",
+      "url": "https://doi.org/10.3390/cells10010171",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Alster 2023: Sleep disturbances in progressive supranuclear palsy syndrome (PSPS) and corticobasal syndrome (CBS)",
+      "url": "https://doi.org/10.5603/pjnns.a2023.0019",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Tsai 2020: Reactions to Multiple Ascending Doses of the Microtubule Stabilizer TPI-287 in Patients With Alzheimer Disease, Progressive Supranuclear Palsy, and Corticobasal Syndrome: A Randomized Clinical Trial",
+      "url": "https://doi.org/10.1001/jamaneurol.2019.3812",
+      "kind": "study"
+    },
+    "S16": {
+      "label": "Mathew 2011: Screening for cognitive dysfunction in corticobasal syndrome: utility of Addenbrooke's cognitive examination",
+      "url": "https://doi.org/10.1159/000327169",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Häckert 2026: Repetitive transcranial magnetic stimulation (rTMS) for improving apraxia in corticobasal syndrome (CBS): an interventional pilot study",
+      "url": "https://doi.org/10.1007/s00415-026-14268-0",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "NCT05653778: Scrambler Therapy for Corticobasal Syndrome-Associated Pain",
+      "url": "https://clinicaltrials.gov/study/NCT05653778",
+      "kind": "trial"
+    },
+    "S33": {
+      "label": "NCT06162013: The NADAPT Study: a Randomized Double-blind Trial of NAD Replenishment Therapy for Atypical Parkinsonism",
+      "url": "https://clinicaltrials.gov/study/NCT06162013",
+      "kind": "trial"
+    }
+  },
+  "tldr": {
+    "text": "Corticobasal syndrome is a progressive brain disorder that causes one arm or leg to become stiff, clumsy, and slow, often with trouble using the limb on purpose. It usually starts in the mid-60s and is caused by several different diseases, most often corticobasal degeneration or progressive supranuclear palsy.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "CBS presents with prominent and usually asymmetric dystonia, apraxia, myoclonus, pyramidal signs, and cortical sensory loss."
+      },
+      {
+        "src": "S2",
+        "quote": "Progressive supranuclear palsy (PSP) and corticobasal syndrome (CBS; the most common phenotype of corticobasal degeneration) are tauopathies with a relentless course, usually starting in the mid-60s and leading to death after an average of 7 years."
+      },
+      {
+        "src": "S4",
+        "quote": "Corticobasal syndrome had various underlying pathologies, with the most prevalent being CBD at 33.3%, followed by PSP at 29.2%, Alzheimer’s disease at 12.5%, frontotemporal lobar degeneration with TAR DNA-binding protein 43 pathology (FTLD-TDP-43) at 6.3%, globular glial tauopathy at 4.2%, dementia with Lewy bodies at 4.2%, and other conditions at 10.4%."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Corticobasal syndrome is a clinical pattern, not a single disease. It is a progressive syndrome characterised by asymmetric limb rigidity, apraxia, dystonia, myoclonus, and cortical sensory loss. Corticobasal degeneration, a 4-repeat tauopathy, is one of the most common underlying pathologies, but progressive supranuclear palsy, Alzheimer's disease, and frontotemporal lobar degeneration with TDP-43 inclusions can also cause it.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Corticobasal syndrome (CBS) is a clinical syndrome characterised by progressive asymmetric limb rigidity and apraxia with dystonia, myoclonus, cortical sensory loss and alien limb phenomenon."
+        },
+        {
+          "src": "S5",
+          "quote": "Corticobasal degeneration (CBD) is one of the most common underlying pathologies of CBS, but other disorders, such as progressive supranuclear palsy (PSP), Alzheimer's disease (AD) and frontotemporal lobar degeneration with TDP-43 inclusions, are also associated with this syndrome."
+        },
+        {
+          "src": "S6",
+          "quote": "CBD and PSP are 4R-tauopathies, FTD (Pick's disease) is a 3R-tauopathy and AD harbors both 3R- and 4R-tau isoforms."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is difficult because the same symptoms can be caused by several different diseases. In a cohort of 48 people with corticobasal syndrome, only about a third had corticobasal degeneration on examination; progressive supranuclear palsy was the second most common cause. Clinical features alone cannot reliably predict the underlying pathology, so biomarkers such as amyloid and tau scans or fluid tests can help distinguish the causes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Additionally, the study provides insights into the clinical course of CBS ( n = 48), with the objective of identifying potential clinical markers indicative of underlying pathology."
+        },
+        {
+          "src": "S4",
+          "quote": "Therefore, it is crucial from a clinical perspective to recognize that while CBS has historically been closely associated with CBD, only approximately a third of CBS patients in this cohort exhibited pathology characteristics of CBD."
+        },
+        {
+          "src": "S4",
+          "quote": "Corticobasal syndrome had various underlying pathologies, with the most prevalent being CBD at 33.3%, followed by PSP at 29.2%, Alzheimer’s disease at 12.5%, frontotemporal lobar degeneration with TAR DNA-binding protein 43 pathology (FTLD-TDP-43) at 6.3%, globular glial tauopathy at 4.2%, dementia with Lewy bodies at 4.2%, and other conditions at 10.4%."
+        },
+        {
+          "src": "S5",
+          "quote": "Clinical features that can predict the underlying pathology of CBS remain unclear."
+        },
+        {
+          "src": "S5",
+          "quote": "Using AD-related biomarkers (ie, amyloid and tau positron emission tomography (PET) and fluid biomarkers), CBS caused by AD often can be differentiated from other causes of CBS."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no treatment that changes the course of the disease. Care focuses on easing physical and emotional suffering and delaying disability. Doctors may try levodopa if slowness, stiffness, or tremor make daily activities hard. However, any benefit is usually small and short-lived. Injections of botulinum toxin are the most effective treatment for localised muscle spasms, localised stiffness, and related pain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is as yet no specific or disease-modifying treatment."
+        },
+        {
+          "src": "S2",
+          "quote": "While treatment of PSP and CBS remains symptomatic, much can in fact be offered to ease both physical and emotional suffering and by avoiding complications, to delay disability and perhaps death."
+        },
+        {
+          "src": "S2",
+          "quote": "levodopa treatment should be attempted only in patients for whom rigidity, bradykinesia, or tremor are impairing daily activities."
+        },
+        {
+          "src": "S2",
+          "quote": "In two small series of pathologically confirmed patients (total n = 20), approximately half reported transient, modest improvement."
+        },
+        {
+          "src": "S2",
+          "quote": "In our experience, botulinum toxin (BoNT) injections are the most effective treatment for focal dystonia, focal rigidity, and associated pain in PSP and CBS."
+        }
+      ]
+    },
+    {
+      "text": "The condition usually starts in the mid-60s and gets steadily worse. Swallowing difficulty is a key source of morbidity and can lead to aspiration pneumonia. Falls are common and can cause serious injury.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progressive supranuclear palsy (PSP) and corticobasal syndrome (CBS; the most common phenotype of corticobasal degeneration) are tauopathies with a relentless course, usually starting in the mid-60s and leading to death after an average of 7 years."
+        },
+        {
+          "src": "S2",
+          "quote": "Dysphagia (swallowing difficulty) impairs the safety and efficiency of oral intake and is a key source of morbidity and mortality in PSP/CBS."
+        },
+        {
+          "src": "S2",
+          "quote": "Dysphagia can impair nutrition, hydration and medication administration, and may cause death through aspiration pneumonia."
+        },
+        {
+          "src": "S2",
+          "quote": "Falls may lead to significant injury including lacerations and fractures."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "A random effects model meta-analysis of studies with similar methodologies yielded a pooled prevalence estimate for PSP of 6.92 (4.33-11.06, I 2 = 89%, τ 2 = 0.3907) and 3.91 (2.03-7.51, I 2 = 72%, τ 2 = 0.2573) per 100,000 for CBS."
+        }
+      ],
+      "value": "3.91 per 100,000"
+    },
+    {
+      "text": "Age at onset",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Mean age at disease onset is about 64 years, whereas the youngest pathologically confirmed case was 43 years old."
+        }
+      ],
+      "value": "About 64 years"
+    },
+    {
+      "text": "Most common cause",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Corticobasal syndrome had various underlying pathologies, with the most prevalent being CBD at 33.3%, followed by PSP at 29.2%, Alzheimer’s disease at 12.5%, frontotemporal lobar degeneration with TAR DNA-binding protein 43 pathology (FTLD-TDP-43) at 6.3%, globular glial tauopathy at 4.2%, dementia with Lewy bodies at 4.2%, and other conditions at 10.4%."
+        }
+      ],
+      "value": "Corticobasal degeneration"
+    },
+    {
+      "text": "Treatment",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is as yet no specific or disease-modifying treatment."
+        }
+      ],
+      "value": "Symptomatic only"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Coughing, choking, or a wet-sounding voice while eating or drinking can mean food or liquid is going into the airway. This needs urgent assessment by a speech and language therapist, because silent aspiration can lead to pneumonia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dysphagia (swallowing difficulty) impairs the safety and efficiency of oral intake and is a key source of morbidity and mortality in PSP/CBS."
+        },
+        {
+          "src": "S2",
+          "quote": "Once dysphagia is suspected, typically signified by coughing while drinking liquids, a referral should be made to a speech-language pathologist SLP."
+        },
+        {
+          "src": "S2",
+          "quote": "As the clinical swallow evaluation alone cannot rule out silent aspiration, which is common in PSP, the SLP usually requires instrumental assessments, even at the initial evaluation."
+        },
+        {
+          "src": "S2",
+          "quote": "Dysphagia can impair nutrition, hydration and medication administration, and may cause death through aspiration pneumonia."
+        }
+      ],
+      "sign": "Coughing or choking while drinking"
+    }
+  ],
+  "how": [
+    {
+      "text": "Proteins such as tau build up in the brain. Damage in the front and side areas that control movement and planning is associated with the condition.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinicopathological studies on neurodegenerative disorders associated with CBS have shown that regardless of the underlying pathology, frontoparietal, as well as motor and premotor pathology is associated with CBS."
+        },
+        {
+          "src": "S5",
+          "quote": "Tauopathy, a collective term for neurodegenerative disorders characterised by accumulation of hyperphosphorylated tau proteins in neurons and glia, is the most common pathology associated with CBS."
+        }
+      ]
+    },
+    {
+      "text": "As these areas are damaged, one arm or leg becomes stiff and clumsy, often more on one side than the other.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Corticobasal syndrome (CBS) is a clinical syndrome characterised by progressive asymmetric limb rigidity and apraxia with dystonia, myoclonus, cortical sensory loss and alien limb phenomenon."
+        }
+      ]
+    },
+    {
+      "text": "Trouble with planning and carrying out actions (apraxia) is a core feature.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Apraxia is the clinical hallmark of CBS."
+        }
+      ]
+    },
+    {
+      "text": "Over time, the condition progresses, affecting speech, swallowing, balance, and thinking.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Progressive supranuclear palsy (PSP) and corticobasal syndrome (CBS; the most common phenotype of corticobasal degeneration) are tauopathies with a relentless course, usually starting in the mid-60s and leading to death after an average of 7 years."
+        },
+        {
+          "src": "S2",
+          "quote": "Clinical deficits in PSP are numerous, involve the entire neuraxis, and present as several discrete phenotypes. They center on rigidity, bradykinesia, postural instability, gait freezing, supranuclear ocular motor impairment, dysarthria, dysphagia, incontinence, sleep disorders, frontal cognitive dysfunction, and a variety of behavioral changes."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Most people are in their mid-60s when symptoms start. The youngest confirmed case was 43.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Mean age at disease onset is about 64 years, whereas the youngest pathologically confirmed case was 43 years old."
+        }
+      ],
+      "age": "Mid-60s",
+      "title": "Typical onset"
+    },
+    {
+      "text": "Dystonia, a twisting or cramping of the muscles, often appears within the first two years.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "Usually dystonia presents within the first two years of the disease course and is highly related to myoclonus."
+        }
+      ],
+      "age": "First two years",
+      "title": "Early symptoms"
+    }
+  ],
+  "body": [
+    {
+      "text": "Arms and legs become stiff. One side is usually worse. Movements can be clumsy and uncoordinated, and the limb may feel foreign or act on its own.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Corticobasal syndrome (CBS) is a clinical syndrome characterised by progressive asymmetric limb rigidity and apraxia with dystonia, myoclonus, cortical sensory loss and alien limb phenomenon."
+        },
+        {
+          "src": "S6",
+          "quote": "The alien-limb syndrome was initially described as a subjective difficulty recognizing one's limb as his own, particularly in the absence of visual input."
+        }
+      ],
+      "part": "Limbs",
+      "name": "Limbs"
+    },
+    {
+      "text": "Swallowing can become difficult, leading to coughing when drinking, and a risk of food or liquid going into the lungs. This is a serious problem.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dysphagia (swallowing difficulty) impairs the safety and efficiency of oral intake and is a key source of morbidity and mortality in PSP/CBS."
+        },
+        {
+          "src": "S2",
+          "quote": "Once dysphagia is suspected, typically signified by coughing while drinking liquids, a referral should be made to a speech-language pathologist SLP."
+        },
+        {
+          "src": "S2",
+          "quote": "Dysphagia can impair nutrition, hydration and medication administration, and may cause death through aspiration pneumonia."
+        }
+      ],
+      "part": "Swallowing",
+      "name": "Swallowing"
+    },
+    {
+      "text": "Balance and walking are affected, with a high risk of falls. The eyelids may spasm or be hard to open.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Falls tend to begin within the first 3 years of symptom onset and their sudden and unpredictable nature makes them difficult to prevent."
+        },
+        {
+          "src": "S2",
+          "quote": "PSP/CBS patients commonly suffer from blepharospasm (abnormal contraction of the eyelid closing muscles) or lid levator inhibition (inability to initiate voluntary eyelid opening; “apraxia of eyelid opening”)."
+        }
+      ],
+      "part": "Balance and eyes",
+      "name": "Balance and eyes"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Swallowing function should be reassessed with a modified barium swallow as soon as the person reports worsening difficulty swallowing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "It is important to reassess swallow function with MBS as soon as patients report worsening dysphagia."
+        }
+      ],
+      "organ": "Swallowing",
+      "test": "Modified barium swallow",
+      "who": "Anyone with worsening swallowing",
+      "start": "When symptoms worsen",
+      "repeat": "As soon as worsening is reported"
+    },
+    {
+      "text": "Medications should be reviewed regularly for effectiveness and side effects.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "We emphasize the need to assess patients' medications regularly for effectiveness and toxicity over the course of treatment."
+        }
+      ],
+      "organ": "General",
+      "test": "Medication review",
+      "who": "All people on treatment",
+      "start": "At start of treatment",
+      "repeat": "Regularly"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the pattern of symptoms and signs. There is no single blood test or scan that confirms it. Because several diseases can look the same, the underlying cause is often uncertain until after death.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "At present, pathological assessment is required for definitive diagnosis, but in the future, it may be possible to predict the underlying pathology during life based on a combination of clinical symptoms and signs with supporting information from various biomarkers."
+        },
+        {
+          "src": "S2",
+          "quote": "Throughout, we use the term CBS rather than corticobasal degeneration (CBD), a pathologically defined entity very difficult to diagnose during life."
+        }
+      ]
+    },
+    {
+      "text": "Brain scans can show asymmetric shrinkage of the brain, especially around the areas that control movement. Positron emission tomography scans for amyloid and tau proteins can help rule in or rule out Alzheimer's disease as the cause.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The imaging hallmark of CBD is the asymmetrical cortical atrophy, which is more pronounced in the peri-rolandic region (anterior and posterior central gyrus), posterior frontal and parietal lobes, contralaterally to the clinically more severely affected side."
+        },
+        {
+          "src": "S5",
+          "quote": "Using AD-related biomarkers (ie, amyloid and tau positron emission tomography (PET) and fluid biomarkers), CBS caused by AD often can be differentiated from other causes of CBS."
+        }
+      ]
+    },
+    {
+      "text": "Cognitive testing can show impairment. Speech and language assessment is important because language problems can be an early and persistent feature.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Both CBS and PNFA groups showed substantial impairment on the ACE-R (f = 17.3-80.2, p < 0.001) and were significantly impaired in all domains (p < 0.001)."
+        },
+        {
+          "src": "S7",
+          "quote": "Because language impairment is often an early and persistent problem in CBS and PSP, there is a need for improved methods for language screening in primary and secondary care, and more detailed language assessments in tertiary healthcare settings."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Progressive supranuclear palsy can look very similar, and the two conditions overlap. In one study, progressive supranuclear palsy was the second most common cause of corticobasal syndrome. Features like early falls and eye movement problems may point towards progressive supranuclear palsy.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "For example, CBD can present as progressive supranuclear palsy syndrome (PSPS) and PSP can present as CBS ."
+        },
+        {
+          "src": "S4",
+          "quote": "Corticobasal syndrome had various underlying pathologies, with the most prevalent being CBD at 33.3%, followed by PSP at 29.2%, Alzheimer’s disease at 12.5%, frontotemporal lobar degeneration with TAR DNA-binding protein 43 pathology (FTLD-TDP-43) at 6.3%, globular glial tauopathy at 4.2%, dementia with Lewy bodies at 4.2%, and other conditions at 10.4%."
+        },
+        {
+          "src": "S5",
+          "quote": "In typical PSP, macroscopic findings of the brain include atrophy of the subthalamic nucleus, midbrain, superior cerebellar peduncle and dentate nucleus."
+        },
+        {
+          "src": "S5",
+          "quote": "In addition to RS, which is the typical phenotype characterised by postural instability with early falls and supranuclear gaze palsy, seven atypical clinical phenotypes are proposed."
+        }
+      ],
+      "name": "Progressive supranuclear palsy"
+    },
+    {
+      "text": "Alzheimer's disease can cause the same pattern of symptoms. It tends to start at a younger age, and amyloid and tau scans or fluid tests can often distinguish it from other causes.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "The age of onset tends to be younger in AD-CBS than CBD-CBS."
+        },
+        {
+          "src": "S5",
+          "quote": "Using AD-related biomarkers (ie, amyloid and tau positron emission tomography (PET) and fluid biomarkers), CBS caused by AD often can be differentiated from other causes of CBS."
+        }
+      ],
+      "name": "Alzheimer's disease"
+    },
+    {
+      "text": "Frontotemporal lobar degeneration with TDP-43 inclusions, Lewy body disease, and even Creutzfeldt-Jakob disease can present in this way. Creutzfeldt-Jakob disease progresses much faster.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Other neuropathological findings in patients with CBS were Lewy body disease (LBD), frontotemporal lobar degeneration (FTLD) with TDP-43 inclusions (FTLD-TDP), motor neuron disease, FTLD with fused-in-sarcoma pathology (FTLD-FUS), cerebrovascular disease, CJD and atypical multiple system atrophy (MSA)."
+        },
+        {
+          "src": "S5",
+          "quote": "As expected, the disease duration of CJD-CBS was significantly shorter than that of CBD-CBS (5 vs 68 months)."
+        }
+      ],
+      "name": "Other conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Levodopa with a decarboxylase inhibitor is the main medicine tried for stiffness, slowness, and tremor. In a review of 147 people with corticobasal syndrome, about 20% had some improvement. The effect is usually small and does not last. It is only worth trying if these symptoms interfere with daily life.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Retrospective review in 147 clinically diagnosed patients found that the most effective agent appeared to be carbidopa-levodopa, with improvement of Parkinsonism in 20% of treated individuals."
+        },
+        {
+          "src": "S2",
+          "quote": "Existing treatments of Parkinsonism in CBS have minimal to no lasting effects."
+        },
+        {
+          "src": "S2",
+          "quote": "levodopa treatment should be attempted only in patients for whom rigidity, bradykinesia, or tremor are impairing daily activities."
+        }
+      ],
+      "name": "Levodopa",
+      "use": "Stiffness, slowness, tremor",
+      "watch": "Small, short-lived benefit",
+      "standing": "In use"
+    },
+    {
+      "text": "Botulinum toxin injections are the most effective treatment for focal dystonia, focal stiffness, and associated pain. They can also help with drooling by reducing saliva production. In corticobasal syndrome, higher doses may be needed than for other conditions. A key risk is that it can worsen swallowing, so it is not recommended in the neck or jaw if swallowing is already more than mildly affected.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In our experience, botulinum toxin (BoNT) injections are the most effective treatment for focal dystonia, focal rigidity, and associated pain in PSP and CBS."
+        },
+        {
+          "src": "S2",
+          "quote": "Dystonia and spasticity in CBS may require higher BoNT doses than in other conditions."
+        },
+        {
+          "src": "S2",
+          "quote": "The main side effects of salivary gland botulinum toxin injections are dry mouth and worsening of dysphagia. This is of special concern in patients with PSP or CBS and use of botulinum toxin into structures of the lower jaw and neck in patients with more than mild dysphagia is not recommended."
+        }
+      ],
+      "name": "Botulinum toxin",
+      "use": "Dystonia, pain, drooling",
+      "watch": "Can worsen swallowing; higher doses may be needed",
+      "standing": "In use"
+    },
+    {
+      "text": "Baclofen, a muscle relaxant, may be tried for dystonia, though evidence is limited. It can cause weakness, dizziness on standing, and confusion, so caution is needed if walking is already difficult.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Muscle relaxants such as baclofen are primarily used in spasticity treatment. Although no controlled studies have evaluated their efficacy specifically for dystonia, they may have efficacy for this indication in PSP and CBS in certain cases."
+        },
+        {
+          "src": "S2",
+          "quote": "Caution should be used in patients with marginal gait function, as baclofen may cause weakness, orthostatic hypotension, sedation, or confusion."
+        }
+      ],
+      "name": "Baclofen",
+      "use": "Dystonia",
+      "watch": "Weakness, dizziness, confusion",
+      "standing": "In use"
+    },
+    {
+      "text": "Amantadine may improve walking and freezing, the sudden inability to take a step. It can cause confusion, visual hallucinations, and constipation.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "In our experience, amantadine may improve gait and freezing."
+        },
+        {
+          "src": "S2",
+          "quote": "Monitor for psychosis, confusion, and constipation."
+        },
+        {
+          "src": "S2",
+          "quote": "We recommend at most 100 mg TID to minimize adverse events such as delirium, visual hallucinations, livedo reticularis, or peripheral edema."
+        }
+      ],
+      "name": "Amantadine",
+      "use": "Walking difficulty, freezing",
+      "watch": "Confusion, hallucinations, constipation",
+      "standing": "In use"
+    },
+    {
+      "text": "Physical therapy is recommended early to improve walking, balance, and reduce falls. Occupational therapy may be beneficial for dystonia. Speech and language therapy is recommended for swallowing.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Early intervention by physical therapy is recommended to improve gait and balance and avoid falls."
+        },
+        {
+          "src": "S2",
+          "quote": "Occupational therapy may be beneficial for dystonia in PSP/CBS."
+        },
+        {
+          "src": "S2",
+          "quote": "We recommend early SLP referral for swallow therapy and regular reassessment of swallow function."
+        }
+      ],
+      "name": "Therapies",
+      "use": "Walking, balance, daily tasks, swallowing",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "TPI-287 (abeotaxane) is a medicine that stabilises microtubules, the internal scaffolding of cells. In a small randomised trial of 42 people with 4-repeat tauopathies including corticobasal syndrome, it was not well tolerated, with more falls and a worsening of dementia symptoms compared with placebo.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Objective To assess the safety, tolerability, and pharmacodynamics of the microtubule stabilizer TPI-287 (abeotaxane) in Alzheimer disease (AD) or the 4-repeat tauopathies (4RT) progressive supranuclear palsy (PSP) and corticobasal syndrome (CBS)."
+        },
+        {
+          "src": "S14",
+          "quote": "A total of 68 participants (38 men [56%]; median age, 65 [range, 50-85] years) were included in the modified intention-to-treat analysis, of whom 26 had AD (14 women [54%]; median age, 63 [range, 50-76] years), and 42 had 4RT (16 women [38%]; median age, 69 [range, 54-83] years)."
+        },
+        {
+          "src": "S14",
+          "quote": "More falls (3 in the placebo group vs 11 in the TPI-287 group) and a dose-related worsening of dementia symptoms (mean [SD] in the CDR plus NACC FTLD-SB [Clinical Dementia Rating scale sum of boxes with frontotemporal dementia measures], 0.5 [1.8] in the placebo group vs 0.7 [1.6] in the TPI-287 group; median difference, 1.5 [95% CI, 0-2.5]; P = .03) were seen in patients with 4RT."
+        }
+      ],
+      "name": "TPI-287 (abeotaxane)",
+      "use": "Disease-modifying therapy (trial)",
+      "watch": "More falls and worsening dementia symptoms in the trial",
+      "standing": "In trials"
+    },
+    {
+      "text": "Nicotinamide riboside is being tested in a phase 2 trial to see if it can boost cellular NAD levels and slow the disease. It is not yet proven to work.",
+      "evidence": [
+        {
+          "src": "S33",
+          "quote": "Status: RECRUITING. Phase: PHASE2. Tests: Nicotinamide Riboside, Placebo."
+        },
+        {
+          "src": "S33",
+          "quote": "The main hypothesis for the NADAPT trial is that oral administration of NR can boost cellular NAD levels in the central nervous system of patients with PSP, MSA and CBS, and rectify metabolism and inhibit neurodegeneration, resulting in delayed disease progression and amelioration of symptoms for these patients."
+        }
+      ],
+      "name": "Nicotinamide riboside",
+      "use": "Disease-modifying therapy (trial)",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Repetitive transcranial magnetic stimulation, a form of brain stimulation, is being studied to improve apraxia. In a small pilot study of 18 people, it showed some improvement in two apraxia tests. This is a very small study and more research is needed.",
+      "evidence": [
+        {
+          "src": "S21",
+          "quote": "In this bicentric, open-label intervention study, we performed 20 daily sessions of inhibitory rTMS, applied over the clinically more affected parietal cortex. Over a period of 6 months, we examined 18 patients using the Apraxia DATE Testscore Version and, in 15 of these patients, measured cortical GABA+/Cr concentrations in the parietal cortex using proton magnetic resonance spectroscopy ( 1 H-MRS)."
+        },
+        {
+          "src": "S21",
+          "quote": "Inhibitory rTMS applied to the clinically more affected parietal cortex in severely affected CBS patients resulted in significant improvements across two apraxia subtests, an improvement of a pre-existing parietal GABA+/Cr deficiency and enhanced cognitive performance."
+        }
+      ],
+      "name": "Repetitive transcranial magnetic stimulation",
+      "use": "Apraxia (trial)",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Scrambler therapy is being tested in a pilot trial to see if it can reduce neuropathic pain. It is not yet proven to work.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "The goal of this pilot trial is to test whether scrambler therapy (ST) is an effective treatment for neuropathic pain in patients with corticobasal syndrome (CBS)."
+        }
+      ],
+      "name": "Scrambler therapy",
+      "use": "Pain (trial)",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Most cases are sporadic, meaning they happen by chance and are not inherited. However, some families have a pattern of inheritance. Mutations in the GRN gene are the most common genetic cause, followed by MAPT, C9ORF72, and PRNP.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Most CBS cases are sporadic; nevertheless, reports of families and isolated individuals with genetically determined CBS have been reported."
+        },
+        {
+          "src": "S11",
+          "quote": "GRN was the most common gene involved in CBS, representing 28 out of 58 cases, followed by MAPT , C9ORF72, and PRNP ."
+        }
+      ],
+      "q": "Is this inherited?"
+    },
+    {
+      "text": "In a northern Italian cohort, progranulin (PGRN) mutations were found in 30% of people with sporadic corticobasal syndrome and 75% of those with familial corticobasal syndrome.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "In a northern Italian cohort, PGRN mutations were present in 30% of sporadic CBS patients and in 75% of familial CBS patients."
+        }
+      ],
+      "q": "What is the chance for my children?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Falls are a major concern. A weighted walker with a wide base is preferred over a lightweight rollator or standard frame rolling walker. Home safety modifications, such as removing loose rugs, are important.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Since PSP patients have a tendency for posterior falls, a heavier walker with a wide base and reverse braking mechanism such as the U-Step 2 walker (In-Step Mobility Products, Skokie, IL, USA), is preferred over a lightweight rollator or standard frame rolling walker."
+        },
+        {
+          "src": "S2",
+          "quote": "Remove loose rugs, low coffee tables, and children's toys from floors"
+        }
+      ],
+      "title": "Falls and mobility"
+    },
+    {
+      "text": "Sleep problems include insomnia, excessive daytime sleepiness, and acting out dreams. It is important to remove sharp objects from the bedroom to reduce the risk of injury.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "Among sleep abnormalities in PSP and CBS have been reported excessive daytime sleepiness, night-time insomnia, reduction of total sleep time, more pronounced sleep fragmentation, restless leg syndrome (RLS), agrypnia excitata, periodic limb movements, sleep respiratory disturbances, rapid-eye movement behaviour disorder, and others."
+        },
+        {
+          "src": "S2",
+          "quote": "The primary goal of treatment is to decrease the risk for sleep-related injury, including the removal of weapons and sharp-edged furniture from the bedroom."
+        }
+      ],
+      "title": "Sleep"
+    },
+    {
+      "text": "Constipation is common in progressive supranuclear palsy, affecting 71 to 80% of patients. Urinary symptoms are also common, affecting 53 to 93% of people with the condition.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Constipation is common in PSP, affecting 71–80% of patients."
+        },
+        {
+          "src": "S2",
+          "quote": "Urinary symptoms affect 53–93% of people with PSP, and early onset confers poorer disease prognosis."
+        }
+      ],
+      "title": "Bladder and bowel"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Can clinical features predict the underlying cause?",
+      "a": {
+        "text": "One study found that certain signs could help predict corticobasal degeneration. These signs include freezing at the start of the illness or not having slurred speech. When these signs were used together with an age of under 66 for people who did not freeze at the start, the test correctly identified the condition 81.3% of the time. It also correctly ruled out the condition 84.4% of the time.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "For instance, CBD pathology was accurately predicted with a sensitivity of 81.3% and specificity of 84.4% by the presence of freezing at onset or no dysarthria at presentation and an age at onset of less than 66 years in the case without freezing at onset."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other experts caution that these markers should not be relied on alone, as they can lead to misdiagnosis, and that clinical features are not sufficient to predict the underlying pathology.",
+        "evidence": [
+          {
+            "src": "S4",
+            "quote": "Clinicians should not rely solely on these markers but rather use them as part of their diagnostic toolkit, always considering the individual patient’s case and exercising their clinical judgment."
+          },
+          {
+            "src": "S5",
+            "quote": "Clinical features that can predict the underlying pathology of CBS remain unclear."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What is the most likely underlying cause of my symptoms, and how certain are you?",
+        "Which tests, such as brain scans or fluid tests, can help identify the cause?",
+        "Should I be referred to a specialist centre for corticobasal syndrome?",
+        "Are there any clinical trials I could be eligible for?"
+      ]
+    },
+    {
+      "when": "Managing symptoms",
+      "qs": [
+        "Which medicines are likely to help my specific symptoms, and what are the risks?",
+        "When should I see a speech and language therapist for swallowing?",
+        "What type of walker or wheelchair is safest for me?",
+        "How can I manage my sleep problems safely?"
+      ]
+    },
+    {
+      "when": "Planning ahead",
+      "qs": [
+        "What are the signs that my swallowing is becoming unsafe?",
+        "When should we consider a feeding tube, and what are the benefits and drawbacks?",
+        "How can I prepare my home to prevent falls?",
+        "What support is available for me and my family?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "It is not yet known which clinical features can reliably predict the underlying pathology in a person with corticobasal syndrome during their lifetime.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Clinical features that can predict the underlying pathology of CBS remain unclear."
+        }
+      ]
+    },
+    {
+      "text": "There is no approved disease-modifying treatment. It is not yet known whether the therapies currently in trials, such as those targeting tau, will slow or stop the disease.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is as yet no specific or disease-modifying treatment."
+        },
+        {
+          "src": "S3",
+          "quote": "Several candidates are currently being studied in clinical trial pipelines, particularly those targeting tau pathology."
+        }
+      ]
+    }
+  ]
+}

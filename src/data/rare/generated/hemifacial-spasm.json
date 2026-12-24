@@ -1,0 +1,505 @@
+{
+  "orpha": "221083",
+  "slug": "hemifacial-spasm",
+  "name": "Hemifacial spasm",
+  "synonyms": [
+    "Facial hemispasm",
+    "Focal myoclonus of face"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S7": {
+      "label": "Jesuthasan 2025: Hemifacial spasm: an update on pathophysiology, investigations and management",
+      "url": "https://doi.org/10.1007/s00415-025-13220-y",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Sindou 2018: Microvascular decompression for hemifacial spasm: Outcome on spasm and complications. A review",
+      "url": "https://doi.org/10.1016/j.neuchi.2018.01.001",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Tambasco 2021: Botulinum Toxin for the Treatment of Hemifacial Spasm: An Update on Clinical Studies",
+      "url": "https://doi.org/10.3390/toxins13120881",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Holste 2020: Spasm Freedom Following Microvascular Decompression for Hemifacial Spasm: Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1016/j.wneu.2020.04.001",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Lefaucheur 2018: Diagnosis of primary hemifacial spasm",
+      "url": "https://doi.org/10.1016/j.neuchi.2017.12.003",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Karp 2016: Botulinum Toxin Treatment of Blepharospasm, Orofacial/Oromandibular Dystonia, and Hemifacial Spasm",
+      "url": "https://doi.org/10.1055/s-0036-1571952",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Lawrence 2018: An investigation into quality of life improvement in patients undergoing microvascular decompression for hemifacial spasm",
+      "url": "https://doi.org/10.3171/2016.9.jns161022",
+      "kind": "review"
+    },
+    "S21": {
+      "label": "Tan 2004: Botulinum toxin improves quality of life in hemifacial spasm: validation of a questionnaire (HFS-30)",
+      "url": "https://doi.org/10.1016/j.jns.2004.01.010",
+      "kind": "study"
+    },
+    "S2": {
+      "label": "Elston 1992: The management of blepharospasm and hemifacial spasm",
+      "url": "https://doi.org/10.1007/bf00839203",
+      "kind": "guideline"
+    }
+  },
+  "tldr": {
+    "text": "Hemifacial spasm is a movement disorder causing repeated, involuntary twitches on one side of the face. It usually starts around the eye and can spread to other facial muscles.",
+    "evidence": [
+      {
+        "src": "S7",
+        "quote": "Hemifacial spasm (HFS) is a movement disorder characterized by involuntary, paroxysmal contractions of muscles involved in facial expression, which are innervated by the ipsilateral facial nerve."
+      },
+      {
+        "src": "S12",
+        "quote": "Typical features include involuntary clonic and/or tonic contractions of the muscles of facial expression, usually unilaterally, initiating in the periorbital musculature, progressing to involve the perioral, platysma, and other muscles of facial expression."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Hemifacial spasm is a movement disorder causing repeated twitches on one side of the face. It is more common in women and typically begins in middle age.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Hemifacial spasm (HFS) is a movement disorder characterized by involuntary, paroxysmal contractions of muscles involved in facial expression, which are innervated by the ipsilateral facial nerve."
+        },
+        {
+          "src": "S7",
+          "quote": "A recent study of the Finnish population suggested the mean annual age-standardized incidence of HFS is 1.53 per 100,000 individuals, with a 2:1 predilection for women over men (1.94 vs 1.05 per 100,000, respectively)."
+        },
+        {
+          "src": "S7",
+          "quote": "Disease onset usually occurs from the fourth through to the sixth decades of life."
+        }
+      ]
+    },
+    {
+      "text": "The condition is usually caused by a blood vessel pressing on the facial nerve where it leaves the brainstem. This pressure can damage the nerve's protective coating, making it overly sensitive and causing it to fire incorrectly.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is well established that an ectatic or aberrant arterial loop (typically the anterior-inferior cerebellar artery, posterior-inferior cerebellar artery, or vertebral artery) interacts with facial nerve fibers in the posterior fossa to induce HFS."
+        },
+        {
+          "src": "S7",
+          "quote": "Structural damage of the facial nerve can subsequently result in local demyelination, leading to increased nerve excitability and ephaptic transmission."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis is often made with delay. Magnetic resonance imaging (MRI) is essential to identify the blood vessel causing the compression and to rule out other causes of nerve compression. Electromyography (EMG) can help distinguish it from similar conditions.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The diagnosis of primary hemifacial spasm (pHFS), due to a benign compression of the facial motor nerve by a vessel, within or close to its root exit zone, is often made with delay."
+        },
+        {
+          "src": "S15",
+          "quote": "In addition, magnetic resonance imaging (MRI) is essential to show the offending vessel at the origin of pHFS and the absence of other causes of nerve compression."
+        },
+        {
+          "src": "S15",
+          "quote": "The differential diagnosis between these two entities, whose pathophysiological mechanisms are very different, can be made by electroneuromyographic (ENMG) examination."
+        }
+      ]
+    },
+    {
+      "text": "Treatment options include botulinum toxin injections, which produce significant improvement, and microvascular decompression (MVD) surgery, which can be curative. Surgery is considered for those who do not respond to injections or want a long-term solution.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Botulinum toxin A, continues to produce a significant improvement in symptoms in the majority of patients (efficacy ranging from 73 to 98.4%) and occasionally leads to spontaneous resolution of symptoms."
+        },
+        {
+          "src": "S7",
+          "quote": "Microvascular decompression (MVD) remains the only potential curative treatment for HFS, producing a significant benefit in up to 90% of patients who undergo an operation."
+        },
+        {
+          "src": "S12",
+          "quote": "The surgical treatment can be reserved for those patients who do not respond to BoNT therapy or desire a long-lasting solution."
+        }
+      ]
+    },
+    {
+      "text": "Hemifacial spasm can significantly impact a person's quality of life, causing difficulty with tasks like reading or driving. It can also interfere with social life, leading to isolation and depression.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Hemifacial spasm (HFS) is characterized by involuntary, paroxysmal contractions of muscles innervated by the facial nerve that can lead to a negative impact on daily activities, including reading or driving, as well as psychosocial well-being."
+        },
+        {
+          "src": "S12",
+          "quote": "HFS interferes with social life in about 90% of patients, leading to isolation and even depression, there, in turn, having a negative impact on the quality of life."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Prevalence",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The estimated worldwide prevalence is approximately 14.5 per 100,000 for women and 7.4 per 100,000 for men."
+        }
+      ],
+      "value": "14.5 per 100,000 (women)"
+    },
+    {
+      "text": "Gender difference",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "A recent study of the Finnish population suggested the mean annual age-standardized incidence of HFS is 1.53 per 100,000 individuals, with a 2:1 predilection for women over men (1.94 vs 1.05 per 100,000, respectively)."
+        }
+      ],
+      "value": "2:1 (women to men)"
+    },
+    {
+      "text": "Surgical success",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Overall spasm freedom rate was 90.5% (5652/6249) at a follow-up of 1.25 ± 0.04 years."
+        }
+      ],
+      "value": "90.5%"
+    },
+    {
+      "text": "Botulinum toxin efficacy",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The efficacy of BoNT for HFS treatment ranged from 73% to 98.4%."
+        }
+      ],
+      "value": "73% to 98.4%"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Structural damage to the facial nerve can result in local demyelination, leading to increased nerve excitability.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Structural damage of the facial nerve can subsequently result in local demyelination, leading to increased nerve excitability and ephaptic transmission."
+        }
+      ]
+    },
+    {
+      "text": "A blood vessel pressing on the facial nerve, especially near where it leaves the brain, is strongly linked to hemifacial spasm. This pressure can change the nerve's shape.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "This suggests that NVC resulting in deformity, particularly in the proximal portion of the facial nerve is highly associated with HFS."
+        }
+      ]
+    },
+    {
+      "text": "The result is involuntary, repeated contractions of the facial muscles on the affected side, usually starting around the eye.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Typical features include involuntary clonic and/or tonic contractions of the muscles of facial expression, usually unilaterally, initiating in the periorbital musculature, progressing to involve the perioral, platysma, and other muscles of facial expression."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Onset is most common in middle age, typically between the fourth and sixth decades of life.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Disease onset usually occurs from the fourth through to the sixth decades of life."
+        }
+      ],
+      "age": "fourth to sixth decades",
+      "title": "Middle age"
+    }
+  ],
+  "body": [
+    {
+      "text": "Involuntary twitching or spasms of the muscles on one side of the face, often starting around the eye and spreading to the cheek, mouth, and neck.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Typical features include involuntary clonic and/or tonic contractions of the muscles of facial expression, usually unilaterally, initiating in the periorbital musculature, progressing to involve the perioral, platysma, and other muscles of facial expression."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial muscles"
+    },
+    {
+      "text": "Hemifacial spasm causes sudden, uncontrollable twitches in the muscles of the face. These twitches can make everyday tasks like reading or driving harder, and can also affect a person's mental and social well-being.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Hemifacial spasm (HFS) is characterized by involuntary, paroxysmal contractions of muscles innervated by the facial nerve that can lead to a negative impact on daily activities, including reading or driving, as well as psychosocial well-being."
+        }
+      ],
+      "part": "Face",
+      "name": "Facial muscles"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is usually made based on the clinical features of the spasms. A detailed history and neurological exam are needed to rule out other causes.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Diagnosis of HFS is mainly based on clinical recognition. Additionally, detailed patient history and a neurological examination are required to exclude any signs which might suggest an underlying secondary cause."
+        }
+      ]
+    },
+    {
+      "text": "MRI is essential to identify the blood vessel causing the compression and to rule out other conditions like tumors. It is important that the scan is interpreted by an experienced clinician.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "In addition, magnetic resonance imaging (MRI) is essential to show the offending vessel at the origin of pHFS and the absence of other causes of nerve compression."
+        },
+        {
+          "src": "S7",
+          "quote": "It should also be emphasized that the interpretation of MRI in HFS patients relies on a radiologist or neurosurgeon being familiar with the anatomical details of the facial nerve root."
+        }
+      ]
+    },
+    {
+      "text": "Electromyography (EMG) can help distinguish hemifacial spasm from similar conditions.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "The differential diagnosis between these two entities, whose pathophysiological mechanisms are very different, can be made by electroneuromyographic (ENMG) examination."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition also causes involuntary eye closure but is a focal dystonia.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Blepharospasm is a focal dystonia characterized by involuntary, repetitive eye closure."
+        }
+      ],
+      "name": "Blepharospasm"
+    },
+    {
+      "text": "The condition most similar to hemifacial spasm is abnormal muscle movement after facial nerve damage, because it also only affects one side of the face. A test called electroneuromyography can tell the two apart.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Misdiagnosis includes psychogenic spasm, tics, facial myokymia or blepharospasm, but in fact post-facial palsy synkinesis (post-paralytic HFS) is the closest clinical condition, because it is limited to the territory of the facial nerve of a single hemiface."
+        },
+        {
+          "src": "S15",
+          "quote": "The differential diagnosis between these two entities, whose pathophysiological mechanisms are very different, can be made by electroneuromyographic (ENMG) examination."
+        }
+      ],
+      "name": "Post-facial palsy synkinesis"
+    },
+    {
+      "text": "Other conditions that can cause facial movements include psychogenic spasm, tics, facial myokymia, and blepharospasm. An electromyography test may show specific patterns that help confirm a diagnosis of myokymia.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "Misdiagnosis includes psychogenic spasm, tics, facial myokymia or blepharospasm"
+        },
+        {
+          "src": "S7",
+          "quote": "Electromyography (EMG) may also show short 5–150 Hz bursts of motor unit potentials, that appear as doublets, triplets or multiplets, to support a diagnosis of myokymia."
+        }
+      ],
+      "name": "Tics and myokymia"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Botulinum toxin injections weaken the overactive muscles. With microvascular decompression surgery, they are one of the two highly effective treatments; earlier studies found that only 2.3 to 4.2 per cent of people control their symptoms without one or the other.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The introduction of therapeutic focal muscle weakening with botulinum toxin injections in the early 1980s appeared to offer great promise in the management of these conditions."
+        },
+        {
+          "src": "S7",
+          "quote": "Moreover, recent investigations have shown that botulinum toxin and microvascular decompression are highly effective treatment options for HFS and additionally suggest factors that may further influence the outcomes with these interventions."
+        },
+        {
+          "src": "S7",
+          "quote": "Earlier studies suggested that only a small minority of patients (2.3–4.2%) achieve symptom control without botulinum toxin therapy or microvascular decompression."
+        }
+      ],
+      "name": "Botulinum toxin injections",
+      "use": "A main treatment, injected into the affected muscles",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Microvascular decompression (MVD) is a surgical procedure that can be curative. It is usually considered for people who do not respond to botulinum toxin or who want a long-term solution.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Microvascular decompression (MVD) remains the only potential curative treatment for HFS, producing a significant benefit in up to 90% of patients who undergo an operation."
+        },
+        {
+          "src": "S12",
+          "quote": "The surgical treatment can be reserved for those patients who do not respond to BoNT therapy or desire a long-lasting solution."
+        }
+      ],
+      "name": "Microvascular decompression (MVD)",
+      "use": "To provide a potential cure by removing the pressure on the facial nerve",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Oral medications are sometimes tried. They are often used for people who are not suitable for other treatments.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Oral medications remain a commonly trialed method of treatment for HFS patients, particularly for those who are deemed unsuitable or unkeen to try botulinum toxin or surgical intervention, although the clinical benefit is only observed in a small minority of individuals."
+        }
+      ],
+      "name": "Oral medications",
+      "use": "As an alternative for people who cannot have botulinum toxin or surgery",
+      "watch": "They are only effective in a small minority of people.",
+      "standing": "In use"
+    }
+  ],
+  "family": [
+    {
+      "text": "Hemifacial spasm is usually a sporadic condition, meaning it happens by chance and is not inherited. Familial cases are very rare, accounting for only 2-3% of all cases.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "HFS is often sporadic and unilateral, but in 2.6% of cases may be bilateral. Familial cases are seldom reported in the literature, and account for 2–3% of all HFS cases."
+        }
+      ],
+      "q": "Is this condition inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "The spasms can make everyday tasks like reading and driving difficult. They can also interfere with social life, leading to isolation and depression, which can affect a person's mental well-being.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Hemifacial spasm (HFS) is characterized by involuntary, paroxysmal contractions of muscles innervated by the facial nerve that can lead to a negative impact on daily activities, including reading or driving, as well as psychosocial well-being."
+        },
+        {
+          "src": "S12",
+          "quote": "HFS interferes with social life in about 90% of patients, leading to isolation and even depression, there, in turn, having a negative impact on the quality of life."
+        }
+      ],
+      "title": "Daily life and mental health"
+    },
+    {
+      "text": "Treatment can significantly improve quality of life. Both botulinum toxin and surgery have been shown to reduce the impact of the condition on a person's daily activities and emotional well-being.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Microvascular decompression offers a significant improvement in QOL in well-selected patients suffering from HFS, and may offer an increased benefit for QOL over BT injections."
+        },
+        {
+          "src": "S21",
+          "quote": "BTX improves quality of life in HFS."
+        }
+      ],
+      "title": "Impact of treatment"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is botulinum toxin or surgery the better first-line treatment?",
+      "a": {
+        "text": "Some sources suggest botulinum toxin is the treatment of choice due to its high efficacy and safety profile, and is used in up to 90% of patients.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "BoNT was the treatment of choice for HFS due to its efficacy and safety profile."
+          },
+          {
+            "src": "S7",
+            "quote": "A recent study has therefore implied that it is used in up to 90% of HFS patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources emphasize that microvascular decompression is the only curative treatment and offers a long-term solution.",
+        "evidence": [
+          {
+            "src": "S7",
+            "quote": "Microvascular decompression (MVD) remains the only potential curative treatment for HFS, producing a significant benefit in up to 90% of patients who undergo an operation."
+          },
+          {
+            "src": "S10",
+            "quote": "MVD is an effective curative method for almost all the patients affected with primary HFS."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is the most likely cause of my facial spasms?",
+        "What tests do I need to confirm the diagnosis and rule out other conditions?",
+        "What are the different treatment options available to me, and what are their benefits and risks?"
+      ]
+    },
+    {
+      "when": "When discussing botulinum toxin",
+      "qs": [
+        "How often will I need to have injections?",
+        "What side effects should I watch out for, and how long do they usually last?",
+        "What should I do if the treatment does not seem to be working?"
+      ]
+    },
+    {
+      "when": "When considering surgery",
+      "qs": [
+        "What are the specific risks of microvascular decompression for me?",
+        "What is the chance that the surgery will be successful?",
+        "What does the recovery process look like, and how long will it take?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact mechanism of how the blood vessel compression leads to the spasms is not fully understood. There are several theories proposed to explain these findings.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "Various theories have recently been proposed to explain these findings without being mutually exclusive."
+        }
+      ]
+    },
+    {
+      "text": "Neurovascular conflict in asymptomatic patients is common.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "It is important to note that NVC in asymptomatic patients is common."
+        }
+      ]
+    }
+  ]
+}

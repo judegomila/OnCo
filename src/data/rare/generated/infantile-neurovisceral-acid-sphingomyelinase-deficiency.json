@@ -1,0 +1,346 @@
+{
+  "orpha": "77292",
+  "slug": "infantile-neurovisceral-acid-sphingomyelinase-deficiency",
+  "name": "Infantile neurovisceral acid sphingomyelinase deficiency",
+  "synonyms": [
+    "Infantile neurovisceral ASMD",
+    "NPD-A",
+    "Niemann-Pick disease type A"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:77292",
+      "url": "https://www.orpha.net/en/disease/detail/77292",
+      "kind": "orphanet"
+    },
+    "S3": {
+      "label": "Geberhiwot 2018: Consensus clinical management guidelines for Niemann-Pick disease type C",
+      "url": "https://doi.org/10.1186/s13023-018-0785-7",
+      "kind": "guideline"
+    },
+    "S12": {
+      "label": "Cassiman 2016: Cause of death in patients with chronic visceral and chronic neurovisceral acid sphingomyelinase deficiency (Niemann-Pick disease type B and B variant): Literature review and report of new cases",
+      "url": "https://doi.org/10.1016/j.ymgme.2016.05.001",
+      "kind": "review"
+    }
+  },
+  "tldr": {
+    "text": "Infantile neurovisceral acid sphingomyelinase deficiency is an inherited disorder in which a missing enzyme causes sphingomyelin to build up in the liver, spleen and brain.",
+    "evidence": [
+      {
+        "src": "S12",
+        "quote": "Acid sphingomyelinase deficiency (ASMD), [Niemann-Pick Disease Types A and B (NPD A and B)], is an inherited metabolic disorder resulting from deficiency of the lysosomal enzyme acid sphingomyelinase. Accumulation of sphingomyelin in hepatocytes, reticuloendothelial cells, and in some cases neurons, results in a progressive multisystem disease that encompasses a broad clinical spectrum of neurological and visceral involvement, including: infantile neurovisceral ASMD (NPD A) that is uniformly fatal by 3years of age"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "The condition typically presents in infancy or the neonatal period. The most frequent signs include a very large liver and spleen (hepatosplenomegaly), failure to thrive, raised liver enzymes, and abnormal lung tissue. Neurological features such as low muscle tone, motor delay, and progressive neurological deterioration are also common. A cherry red spot in the centre of the retina is seen in a frequent proportion of cases.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S1",
+          "quote": "Hepatosplenomegaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive in infancy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating hepatic transaminase concentration: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal pulmonary interstitial morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Motor delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive neurologic deterioration: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cherry red spot of the macula: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "There is currently no disease-specific curative therapy for infantile neurovisceral acid sphingomyelinase deficiency. Management is supportive and focuses on managing symptoms. Children with this form usually die by 3 years of age. The main causes of death in the chronic forms of acid sphingomyelinase deficiency are respiratory failure and liver failure.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "infantile neurovisceral ASMD (NPD A) that is uniformly fatal by 3years of age"
+        },
+        {
+          "src": "S12",
+          "quote": "The overall leading causes of death were respiratory failure and liver failure (27.7% each) irrespective of age."
+        },
+        {
+          "src": "S3",
+          "quote": "There is as yet no disease-specific curative therapy available, and the disease usually progresses to premature death. The mainstay of management is symptomatic supportive therapy using multidisciplinary and multiprofessional teams of experts."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is at birth in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "how common: prevalence at birth, europe: 1-9 / 1 000 000. point prevalence, europe: &lt;1 / 1 000 000."
+        }
+      ],
+      "value": "1-9 per 1,000,000"
+    },
+    {
+      "text": "The enzyme that is missing",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Decreased acid sphingomyelinase activity: Obligate (100%)."
+        }
+      ],
+      "value": "Acid sphingomyelinase"
+    },
+    {
+      "text": "The gene involved",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SMPD1."
+        }
+      ],
+      "value": "SMPD1"
+    },
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A baby inherits two copies of a faulty SMPD1 gene, one from each parent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SMPD1."
+        },
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ]
+    },
+    {
+      "text": "Because of the faulty gene, the body does not make enough of the enzyme acid sphingomyelinase.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Genes: SMPD1."
+        },
+        {
+          "src": "S1",
+          "quote": "Decreased acid sphingomyelinase activity: Obligate (100%)."
+        }
+      ]
+    },
+    {
+      "text": "The build-up of sphingomyelin damages these organs, leading to a large liver and spleen, poor growth, and progressive neurological problems.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatosplenomegaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Failure to thrive in infancy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive neurologic deterioration: Frequent (79-30%)."
+        },
+        {
+          "src": "S12",
+          "quote": "Accumulation of sphingomyelin in hepatocytes, reticuloendothelial cells, and in some cases neurons, results in a progressive multisystem disease that encompasses a broad clinical spectrum of neurological and visceral involvement, including: infantile neurovisceral ASMD (NPD A) that is uniformly fatal by 3years of age"
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Babies may show failure to thrive, low muscle tone, motor delay, and a cherry red spot in the eye. Neurological deterioration can begin.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Failure to thrive in infancy: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Motor delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cherry red spot of the macula: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive neurologic deterioration: Frequent (79-30%)."
+        }
+      ],
+      "age": "Infancy",
+      "title": "Infancy"
+    }
+  ],
+  "body": [
+    {
+      "text": "The liver and spleen become very large (hepatosplenomegaly). Liver enzymes are raised, and liver failure can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hepatosplenomegaly: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Elevated circulating hepatic transaminase concentration: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Fatal liver failure in infancy: Frequent (79-30%)."
+        }
+      ],
+      "part": "Liver and spleen",
+      "name": "Liver and spleen"
+    },
+    {
+      "text": "The tissue in the lungs can be abnormal, and respiratory infections and respiratory failure are common.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal pulmonary interstitial morphology: Very frequent (99-80%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Recurrent respiratory infections: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Respiratory failure: Frequent (79-30%)."
+        }
+      ],
+      "part": "Lungs",
+      "name": "Lungs"
+    },
+    {
+      "text": "Low muscle tone, motor delay, and progressive neurological deterioration are frequent. A cherry red spot may be seen in the centre of the retina.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypotonia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Motor delay: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Progressive neurologic deterioration: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Cherry red spot of the macula: Frequent (79-30%)."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "Anaemia and problems with the blood clotting system can occur.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Anemia: Frequent (79-30%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the coagulation cascade: Frequent (79-30%)."
+        }
+      ],
+      "part": "Blood",
+      "name": "Blood"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [],
+  "alike": [],
+  "treatments": [],
+  "family": [
+    {
+      "text": "The condition is inherited in an autosomal recessive way. This means a child needs to inherit two copies of the faulty SMPD1 gene, one from each parent, to have the condition. Parents who are carriers have one copy of the faulty gene but do not have the condition themselves.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S1",
+          "quote": "Genes: SMPD1."
+        }
+      ],
+      "q": "How is this condition inherited?"
+    }
+  ],
+  "living": [],
+  "differ": [],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What tests confirmed the diagnosis?",
+        "What does the genetic result mean for our family?",
+        "Who is on the team that will care for our child?"
+      ]
+    },
+    {
+      "when": "About day-to-day care",
+      "qs": [
+        "What symptoms should we watch for at home?",
+        "How will we manage feeding and growth?",
+        "What support is available for us as a family?"
+      ]
+    },
+    {
+      "when": "About the future",
+      "qs": [
+        "What are the realistic goals for our child's care?",
+        "How will we know if the condition is getting worse?",
+        "What should we do in an emergency?"
+      ]
+    }
+  ],
+  "unknowns": []
+}

@@ -1,0 +1,596 @@
+{
+  "orpha": "1666",
+  "slug": "dextrocardia",
+  "name": "Dextrocardia",
+  "synonyms": [],
+  "generated": "2026-12-22",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:1666",
+      "url": "https://www.orpha.net/en/disease/detail/1666",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Rapoport 2015: Perioperative implications and management of dextrocardia",
+      "url": "https://doi.org/10.1007/s00540-015-2019-7",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Rajab 2019: Management of a young patient with dextrocardia, atrial septal defect, and Eisenmenger syndrome with venous-venous extracorporeal membrane oxygenation and heart-lung transplantation",
+      "url": "https://doi.org/10.1111/jocs.14168",
+      "kind": "guideline"
+    },
+    "S5": {
+      "label": "Vurgun 2018: Management of scar-related atrial flutter in a patient with dextrocardia, inferior vena cava interruption, and azygos continuation",
+      "url": "https://doi.org/10.14744/anatoljcardiol.2017.7950",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Bandel 2002: The versatility of the Amplatzer Septal Occluder for the management of multiple atrial septal defects in a patient with dextrocardia and situs inversus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12042629/",
+      "kind": "guideline"
+    },
+    "S8": {
+      "label": "Abraham 2012: Dextrocardia and ventricular septal defect with situs inversus: Anesthetic implications and management",
+      "url": "https://doi.org/10.4103/0259-1162.108333",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Li 2026: Comprehensive Nursing Management of Anticoagulation and Heart Failure Surveillance in a Chinese Patient With Mirror-Image Dextrocardia Post-MitraClip Surgery: A First Case Report",
+      "url": "https://doi.org/10.1002/ccd.70564",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Yeo 2018: Prenatal Diagnosis of Dextrocardia with Complex Congenital Heart Disease Using Fetal Intelligent Navigation Echocardiography (FINE) and a Literature Review",
+      "url": "https://doi.org/10.1159/000468929",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Zhao 2021: Catheter ablation of atrial fibrillation in situs inversus dextrocardia: Challenge, improved procedure, outcomes, and literature review",
+      "url": "https://doi.org/10.1111/pace.14144",
+      "kind": "review"
+    },
+    "S12": {
+      "label": "Rao 2022: Diagnosis of Dextrocardia with a Pictorial Rendition of Terminology and Diagnosis",
+      "url": "https://doi.org/10.3390/children9121977",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Stiru 2020: Transseptal Approach for Mitral Valve Replacement in Dextrocardia with Situs Inversus Totalis: A Case Report and Review of the Literature",
+      "url": "https://doi.org/10.1532/hsf.2757",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Sinner 2019: Transradial Approach to Coronary Angiography and Percutaneous Intervention in Patients With Dextrocardia",
+      "url": "https://doi.org/10.25270/jic/18.00351",
+      "kind": "review"
+    },
+    "S15": {
+      "label": "Xie 2016: Clinical diagnostic approach to congenital agenesis of right lung with dextrocardia: a case report with review of literature",
+      "url": "https://doi.org/10.1111/crj.12282",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Nie 2023: Mitral valve repair in patients with mirror-image dextrocardia and situs inversus: two cases and a review of the literature",
+      "url": "https://doi.org/10.1177/03000605231189129",
+      "kind": "review"
+    },
+    "S18": {
+      "label": "Fung 2006: Dextrocardia in pregnancy: 20 years' experience",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16913549/",
+      "kind": "study"
+    },
+    "S19": {
+      "label": "Navardi 2018: A case of dextrocardia following maternal exposure to generic Fingolimod during the first trimester of pregnancy",
+      "url": "https://doi.org/10.1016/j.msard.2018.02.015",
+      "kind": "study"
+    },
+    "S20": {
+      "label": "ALGhasab 2025: Incidence, Associated Abnormalities, and Outcomes of Dextrocardia: A Registry-based Study in Saudi Arabia",
+      "url": "https://doi.org/10.37616/2212-5043.1438",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Dextrocardia is a developmental malformation where the heart is positioned in the right hemithorax. It is linked to a number of highly significant cardiac disorders.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Dextrocardia, a term used to describe all varieties of developmental malformations resulting in the positioning of the heart in the right hemithorax, is linked to a number of highly significant cardiac disorders."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Dextrocardia is a group of developmental malformations where the heart is positioned in the right chest. It is not a single defect but a complex association of pathologic findings. The condition is linked to a high incidence of congenital heart defects, with estimates suggesting that close to 100% of cases have associated cardiac pathology, although only about 10% of patients show no substantial cardiac issues.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dextrocardia, a term used to describe all varieties of developmental malformations resulting in the positioning of the heart in the right hemithorax, is linked to a number of highly significant cardiac disorders."
+        },
+        {
+          "src": "S2",
+          "quote": "Only about 10 % of patients with diagnosed dextroversion show no substantial cardiac pathology; however, the incidence of congenital heart defects associated with dextrocardia is close to 100 %."
+        },
+        {
+          "src": "S2",
+          "quote": "In summary, heart malposition is a group of complex pathologic associations within the human body, rather than just a single congenital defect."
+        }
+      ]
+    },
+    {
+      "text": "In adults, the most common form of dextrocardia is with situs inversus totalis, which is a mirror image of the normal position. In babies with isolated dextrocardia, the incidence of congenital heart defects is almost 100%. Situs ambiguous is a condition where the arrangement of organs cannot be classified as normal or reversed.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The commonest form of dextrocardia in adults is with L-loop ventricles and inverted great vessels (situs inversus totalis or the mirror image dextrocardia) present in 1-2 in 20,000 of normal population."
+        },
+        {
+          "src": "S12",
+          "quote": "In subjects with situs inversus totalis, the incidence of CHD is 3 to 10%, while it is almost 100% in babies with isolated dextrocardia and isolated levocardia."
+        },
+        {
+          "src": "S12",
+          "quote": "Situs ambiguous is a phrase used to characterize a condition in which the situs is indeterminate and cannot be classified as situs solitus or situs inversus, usually has a midline liver and may either represent bilateral right-sidedness as seen in asplenia syndrome or bilateral left-sidedness as seen in polysplenia syndrome."
+        }
+      ]
+    },
+    {
+      "text": "Diagnosis requires a systematic approach to distinguish true dextrocardia from dextroposition, where the heart is pushed to the right by lung or chest problems. Segmental analysis using electrocardiogram, chest X-ray, and echocardiography is the most useful method to determine the position of the atria, ventricles, and great arteries. This helps identify the specific type of dextrocardia and any associated defects.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The most useful approach to diagnosis is segmental analysis."
+        },
+        {
+          "src": "S12",
+          "quote": "In segmental analysis, the visceroatrial situs, ventricular location, status of atrioventricular connections, the great artery relationship, and conotruncal relationship are determined with the use of electrocardiogram (ECG), chest X-ray, and echocardiographic studies, and, when necessary, other imaging studies, including angiography."
+        },
+        {
+          "src": "S12",
+          "quote": "The term dextroposition is used when the heart is in the right chest, secondary to extraneous conditions."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on the linked heart defects, not the heart position itself. Care around operations is key to the best result for these patients. Some patients may need advanced treatment, such as a heart and lung transplant, if the disease is very advanced.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Cardiac malposition per se does not need any treatment; instead, the associated cardiac defects and the resulting hemodynamic disturbance should be addressed."
+        },
+        {
+          "src": "S2",
+          "quote": "An appreciation of associated pathogenesis, appropriate diagnosis, and management is paramount in ensuring the best outcome for these patients perioperatively."
+        },
+        {
+          "src": "S4",
+          "quote": "Transplantation of a heart-lung block allowed for the treatment of the patient's underlying congenital heart defect, anatomic reversal of dextrocardia with appropriate venous and arterial connections, and management of pulmonary damage from pulmonary hypertension."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Incidence",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Dextrocardia is detected in approximately 1 in 12,000 live births, and one-third of these have complete situs inversus."
+        }
+      ],
+      "value": "1 in 12,000"
+    },
+    {
+      "text": "Associated heart defects",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Only about 10 % of patients with diagnosed dextroversion show no substantial cardiac pathology; however, the incidence of congenital heart defects associated with dextrocardia is close to 100 %."
+        }
+      ],
+      "value": "Close to 100%"
+    },
+    {
+      "text": "Most common type",
+      "evidence": [
+        {
+          "src": "S20",
+          "quote": "The most common type was isolated dextrocardia (situs solitus), followed by situs inversus totalis, and situs ambiguous."
+        }
+      ],
+      "value": "Isolated dextrocardia"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "In dextrocardia, developmental malformations cause the heart to be positioned in the right hemithorax.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Dextrocardia, a term used to describe all varieties of developmental malformations resulting in the positioning of the heart in the right hemithorax, is linked to a number of highly significant cardiac disorders."
+        }
+      ]
+    },
+    {
+      "text": "The position of the abdominal organs can be affected. In situs inversus, the organs are mirror images. In situs solitus, the organs are in their normal positions.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Situs inversus is a term used to characterize the reversal of the viscera from left to right."
+        },
+        {
+          "src": "S12",
+          "quote": "Situs solitus is a phrase used to characterize the normal location of the visceral structures in which the liver is located on the right side of the abdomen while the stomach is on the left side"
+        }
+      ]
+    },
+    {
+      "text": "Dextrocardia has complex embryology and pathogenesis. Congenital malformation of the great arteries is a frequent finding in people with dextrocardia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is complex embryology and pathogenesis that results in dextrocardia."
+        },
+        {
+          "src": "S1",
+          "quote": "Congenital malformation of the great arteries: Frequent (79-30%)."
+        }
+      ]
+    },
+    {
+      "text": "People with dextrocardia may present with symptoms ranging from being asymptomatic to shortness of breath and cyanosis at rest. An abnormal EKG is very frequent.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Preoperatively, the patients may present with varying clinical features from being asymptomatic to dyspnea and cyanosis at rest."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal EKG: Very frequent (99-80%)."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Newborns and babies: Dextrocardia starts in infancy or the newborn period. Fetal dextrocardia is a heart position problem where the main line from the base to the tip points to the right.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy, Neonatal."
+        },
+        {
+          "src": "S10",
+          "quote": "Fetal dextrocardia is a type of cardiac malposition where the major axis from base to apex points to the right side."
+        }
+      ],
+      "age": "Neonatal/Infancy",
+      "title": "Detection in early life"
+    },
+    {
+      "text": "Childhood: In one report, a 7-year-old child was referred for evaluation after a heart murmur was heard during a routine check-up.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "A 7-year-old male was referred for evaluation of a heart murmur heard on routine check-up."
+        }
+      ],
+      "age": "Childhood",
+      "title": "Diagnosis in childhood"
+    },
+    {
+      "text": "Adults: Thanks to better operations and medical care, people born with serious heart problems are now living into adulthood.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "The patients with complicated congenital heart diseases are reaching adulthood with advances in corrective surgeries and medical management."
+        }
+      ],
+      "age": "Adulthood",
+      "title": "Management in adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The position of the abdominal organs can be affected. In situs inversus, the liver is on the left and the stomach is on the right. Abnormalities of the spleen and kidneys can also occur.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Situs inversus is a term used to characterize the reversal of the viscera from left to right. In this condition, the liver is located on the left while the stomach is placed on the right"
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormality of the spleen: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Abnormal renal morphology: Occasional (29-5%)."
+        }
+      ],
+      "part": "Abdomen",
+      "name": "Abdominal organ position"
+    },
+    {
+      "text": "Abnormal lung lobation can occur. In some cases, dextrocardia is associated with lung agenesis or other pulmonary anomalies. The tracheobronchial tree pattern can also be inverted in situs inversus.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal lung lobation: Occasional (29-5%)."
+        },
+        {
+          "src": "S15",
+          "quote": "Congenital lung agenesis is extremely rare."
+        },
+        {
+          "src": "S12",
+          "quote": "In patients with situs inversus, the tracheobronchial tree configuration is inverted"
+        }
+      ],
+      "part": "Lungs",
+      "name": "Pulmonary involvement"
+    },
+    {
+      "text": "Intestinal malrotation can occur, which can lead to complications such as intestinal obstruction.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Intestinal malrotation: Occasional (29-5%)."
+        },
+        {
+          "src": "S12",
+          "quote": "The Sto is dilated, probably related to intestinal obstruction secondary to malrotation of the gut."
+        }
+      ],
+      "part": "Gastrointestinal",
+      "name": "Gut position"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "On a physical check, pressing on the chest to feel the heart beat may show the heart is on the right side more clearly than listening to the heart sounds. A chest X-ray can confirm that the heart is in the wrong place.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The location of the heart on the right side of the chest may be better determined by palpation of the cardiac impulse than by auscultation of the heart sounds."
+        },
+        {
+          "src": "S12",
+          "quote": "Of course, a chest X-ray is confirmatory of cardiac malposition."
+        }
+      ]
+    },
+    {
+      "text": "An electrocardiogram (ECG) is a simple and cheap test. Looking at the shape of the P wave on the ECG can help tell which way the heart’s upper chambers are facing in people with a misplaced heart. To read the ECG properly in someone with dextrocardia, the right-side chest leads (RV5 and RV6) must be recorded as well as the usual left-side ones.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "ECG is frequently obtained during a routine investigation of any CHD, and review of the P wave morphology in the ECG is an easy and inexpensive way of identifying atrial situs in patients with cardiac malposition."
+        },
+        {
+          "src": "S12",
+          "quote": "It is imperative to record right chest leads (RV5 and RV6) in addition to the usual left chest leads to make an adequate interpretation of ECG of dextrocardia patients."
+        }
+      ]
+    },
+    {
+      "text": "An echocardiogram is used to work out where the lower heart chambers are, how the upper and lower chambers connect, and how the main arteries are arranged. It can also help pick out any holes in the walls between the upper or lower chambers, and any narrowing or blockage of valves or blood vessels.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In segmental analysis, the visceroatrial situs, ventricular location, status of atrioventricular connections, the great artery relationship, and conotruncal relationship are determined with the use of electrocardiogram (ECG), chest X-ray, and echocardiographic studies, and, when necessary, other imaging studies, including angiography."
+        },
+        {
+          "src": "S12",
+          "quote": "Following identification of the afore-mentioned segments, the associated defects in the atrial and ventricular septae, valvar and vascular stenosis or atresia may be determined by a review of the historical information, physical examination, and analysis of chest roentgenogram, ECG, and echocardiographic studies."
+        }
+      ]
+    },
+    {
+      "text": "Magnetic resonance imaging (MRI) or computed tomography (CT) scans are part of the adequate diagnostic workup. A cardiac catheter test with selective cineangiography is usually not needed unless it is part of a catheter-based treatment.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "In the majority of patients, physical examination, chest roentgenogram, electrocardiogram (ECG), echocardiogram, and, more recently, magnetic resonance imaging (MRI) or computed tomography (CT) investigations are adequate to come up with a reasonably accurate diagnosis."
+        },
+        {
+          "src": "S12",
+          "quote": "Cardiac catheterization with selective cineangiography is not usually necessary unless it is an integral part of a catheter-based interventional procedure."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "Dextroposition is when the heart sits in the right chest because of another problem. It can be told apart from true dextrocardia by looking carefully at the windpipe. In dextroposition, the windpipe is usually pushed to the right. In true dextrocardia, it stays near the middle.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The term dextroposition is used when the heart is in the right chest, secondary to extraneous conditions."
+        },
+        {
+          "src": "S12",
+          "quote": "Careful inspection of the tracheal position usually reveals that the trachea is shifted to the right in patients with dextroposition of the heart (, , and ), while the trachea is close to the midline in subjects with innate dextrocardia (, , , and )."
+        }
+      ],
+      "name": "Dextroposition"
+    },
+    {
+      "text": "This is a condition where the heart is in the middle of the chest.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "If the heart is in the middle of the chest, it is described as mesocardia."
+        }
+      ],
+      "name": "Mesocardia"
+    },
+    {
+      "text": "This is a condition where the heart is on the left side (normal), but the viscera are reversed left to right (situs inversus).",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "The term isolated levocardia denotes that the heart is on the left side (levocardia)—normal, but the viscera are reversed left to right (situs inversus)."
+        }
+      ],
+      "name": "Isolated Levocardia"
+    }
+  ],
+  "treatments": [],
+  "family": [
+    {
+      "text": "Dextrocardia can go with Kartagener syndrome. This condition has three main features: the organs are mirror-reversed, chronic sinus infection, and damaged airways. It is caused by poor clearing of mucus and faulty cilia, which can lower fertility.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Kartagener syndrome (KGS) occurs in 25% of individuals who have mirror-image dextrocardia which is characterized by the triad of situs inversus, paranasal sinusitis, and bronchiectasis associated with impaired mucociliary clearance and ciliary dysfunction leading to reduced fertility."
+        }
+      ],
+      "q": "Is there a genetic component to dextrocardia?"
+    },
+    {
+      "text": "Pregnancies in mothers with isolated dextrocardia did not seem to harm the condition, and the condition did not seem to harm the pregnancy. However, babies who are small for their gestational age should be watched in mothers with situs inversus.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Pregnancies complicated by maternal isolated dextrocardia did not have any detrimental effect on the disease or vice versa. However, SGA infants should be watched in patients with situs inversus."
+        }
+      ],
+      "q": "What are the risks of pregnancy with dextrocardia?"
+    },
+    {
+      "text": "There is one report of dextrocardia after a mother took generic Fingolimod in the first three months of pregnancy. Fingolimod is approved for relapsing-remitting multiple sclerosis. It should be stopped at least two months before trying to conceive, as it is not considered safe in pregnancy or when breastfeeding.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "Fingolimod, taken orally once per day, is approved for the treatment of relapsing-remitting multiple sclerosis (MS). It should be stopped at least two months before conception as it is not considered safe during pregnancy or when breast feeding."
+        },
+        {
+          "src": "S19",
+          "quote": "Here, we report a 34-year-old female, with a 10-year history of MS who had unexpected pregnancy with exposure to generic Fingolimod during the first 7 weeks. The infant was born with dextrocardia, but without any further structural cardiac or other abnormalities."
+        }
+      ],
+      "q": "Can medications cause dextrocardia?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Women with dextrocardia can have pregnancies. In a study of 15 singleton pregnancies in 9 patients with dextrocardia, there were no apparent antenatal complications. However, small-for-gestational-age infants should be watched in patients with situs inversus.",
+      "evidence": [
+        {
+          "src": "S18",
+          "quote": "Fifteen singleton pregnancies in 9 patients with dextrocardia were identified."
+        },
+        {
+          "src": "S18",
+          "quote": "There were no apparent antenatal complications."
+        },
+        {
+          "src": "S18",
+          "quote": "However, SGA infants should be watched in patients with situs inversus."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "Patients with dextrocardia may require anesthesia for various procedures. Anesthetic management is challenging due to the complex anatomy and associated pathologies. Local and regional anesthetic techniques are preferred over general anesthesia in some cases.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "Anesthesiologists must have a through understanding of the pathophysiology and anesthetic implications that could be faced when anesthetizing these patients."
+        },
+        {
+          "src": "S8",
+          "quote": "Local and regional anesthetic techniques are preferred over general anesthesia."
+        }
+      ],
+      "title": "Anesthesia"
+    },
+    {
+      "text": "Dextrocardia, a condition where the heart sits on the right side, creates specific difficulties in the catheter lab. Using the artery in the wrist (the radial approach) is safe and works well for these patients. It should be used without hesitation.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Patients with dextrocardia present unique challenges in the catheterization laboratory."
+        },
+        {
+          "src": "S14",
+          "quote": "We conclude that the radial approach is safe and effective in these patients and should be used without hesitation."
+        }
+      ],
+      "title": "Catheterization"
+    }
+  ],
+  "differ": [
+    {
+      "q": "What is the incidence of dextrocardia?",
+      "a": {
+        "text": "One source states that dextrocardia is detected in approximately 1 in 12,000 live births.",
+        "evidence": [
+          {
+            "src": "S5",
+            "quote": "Dextrocardia is detected in approximately 1 in 12,000 live births, and one-third of these have complete situs inversus."
+          }
+        ]
+      },
+      "b": {
+        "text": "One source puts the number of new cases of dextrocardia at 0.12 in every 1,000 people of all ages. In newborns, the figure is a little higher, at 0.29 in every 1,000.",
+        "evidence": [
+          {
+            "src": "S12",
+            "quote": "The prevalence of dextrocardia is estimated to be 0.12 per 1000 new patients of all age groups, while it is slightly higher at 0.29/1000 in neonates."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of dextrocardia does my child have?",
+        "Are there any associated heart defects or other abnormalities?",
+        "What tests are needed to fully understand the condition?"
+      ]
+    },
+    {
+      "when": "During treatment",
+      "qs": [
+        "What are the risks and benefits of the proposed treatment?",
+        "How will the treatment affect my child's daily life?",
+        "What should we watch for after the treatment?"
+      ]
+    },
+    {
+      "when": "Long-term management",
+      "qs": [
+        "What regular check-ups are needed?",
+        "Are there any activities or medications we should avoid?",
+        "How can we support our child's emotional well-being?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "There is complex embryology and pathogenesis that results in dextrocardia.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "There is complex embryology and pathogenesis that results in dextrocardia."
+        }
+      ]
+    },
+    {
+      "text": "The long-term results of catheter ablation for atrial fibrillation in patients with dextrocardia were not favorable, even when managed at a specialist centre by a team of experts.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "However, the long-term outcomes were not favorable, even when managed at a tertiary center by a team of specialists."
+        }
+      ]
+    }
+  ]
+}

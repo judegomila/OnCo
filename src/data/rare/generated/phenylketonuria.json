@@ -1,0 +1,491 @@
+{
+  "orpha": "716",
+  "slug": "phenylketonuria",
+  "name": "Phenylketonuria",
+  "synonyms": [
+    "PKU"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:716",
+      "url": "https://www.orpha.net/en/disease/detail/716",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "van 2017: The complete European guidelines on phenylketonuria: diagnosis and treatment",
+      "url": "https://doi.org/10.1186/s13023-017-0685-2",
+      "kind": "guideline"
+    },
+    "S3": {
+      "label": "van 2017: Key European guidelines for the diagnosis and management of patients with phenylketonuria",
+      "url": "https://doi.org/10.1016/s2213-8587(16)30320-5",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "MacDonald 2010: The reality of dietary compliance in the management of phenylketonuria",
+      "url": "https://doi.org/10.1007/s10545-010-9073-y",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "van 2021: Phenylketonuria",
+      "url": "https://doi.org/10.1038/s41572-021-00267-0",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Blau 2016: Genetics of Phenylketonuria: Then and Now",
+      "url": "https://doi.org/10.1002/humu.22980",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Ashe 2019: Psychiatric and Cognitive Aspects of Phenylketonuria: The Limitations of Diet and Promise of New Treatments",
+      "url": "https://doi.org/10.3389/fpsyt.2019.00561",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Elhawary 2022: Genetic etiology and clinical challenges of phenylketonuria",
+      "url": "https://doi.org/10.1186/s40246-022-00398-9",
+      "kind": "review"
+    },
+    "S55": {
+      "label": "FDA label: Sapropterin",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0688b832-90c5-48d7-9b6c-1d7278fde850",
+      "kind": "label"
+    },
+    "S57": {
+      "label": "FDA label: Sephience",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32ac719c-49f0-4105-9c46-18c19583a5c2",
+      "kind": "label"
+    },
+    "S58": {
+      "label": "FDA label: Palynziq",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6dba844a-db02-44f8-8593-ce497ed9406c",
+      "kind": "label"
+    }
+  },
+  "tldr": {
+    "text": "Phenylketonuria is an inherited condition where the body cannot break down the amino acid phenylalanine, which can build up and harm the brain. If found early and treated, intelligence is within normal limits, though some neurocognitive function may be suboptimal.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Phenylketonuria (PKU) is an autosomal recessive inborn error of phenylalanine metabolism caused by deficiency in the enzyme phenylalanine hydroxylase that converts phenylalanine into tyrosine. If left untreated, PKU results in increased phenylalanine concentrations in blood and brain, which cause severe intellectual disability, epilepsy and behavioural problems."
+      },
+      {
+        "src": "S9",
+        "quote": "Early diagnosis is based on newborn screening, and if treatment is started early and continued, intelligence is within normal limits with, on average, some suboptimal neurocognitive function."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Phenylketonuria (PKU) is an autosomal recessive disorder caused by a deficiency in the enzyme phenylalanine hydroxylase (PAH). This enzyme is responsible for converting the amino acid phenylalanine into tyrosine. Without this conversion, phenylalanine builds up in the blood and brain, leading to severe intellectual disability, epilepsy, and behavioural problems if left untreated.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Phenylketonuria (PKU) is an autosomal recessive inborn error of phenylalanine metabolism caused by deficiency in the enzyme phenylalanine hydroxylase that converts phenylalanine into tyrosine. If left untreated, PKU results in increased phenylalanine concentrations in blood and brain, which cause severe intellectual disability, epilepsy and behavioural problems."
+        }
+      ]
+    },
+    {
+      "text": "Diet is the primary treatment. Some patients may also benefit from tetrahydrobiopterin (BH4). Newborn screening helps with early diagnosis. If treatment starts early and continues, intelligence is within normal limits. On average, some neurocognitive function remains suboptimal.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diet is the cornerstone of treatment, although some patients can benefit from tetrahydrobiopterin (BH4)."
+        },
+        {
+          "src": "S9",
+          "quote": "Early diagnosis is based on newborn screening, and if treatment is started early and continued, intelligence is within normal limits with, on average, some suboptimal neurocognitive function."
+        }
+      ]
+    },
+    {
+      "text": "Treatment targets are based on blood phenylalanine levels. For children aged 0-12 and for women who are pregnant or planning to conceive, the target is 120-360 μmol/L. For non-pregnant individuals over 12, the target is 120-600 μmol/L. Adherence to these targets is often difficult, particularly in teenagers and adults, which can lead to suboptimal metabolic control.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Treatment target concentrations are as follows: 120-360 μmol/L for individuals aged 0-12 years and for maternal PKU, and 120-600 μmol/L for non-pregnant individuals older than 12 years."
+        },
+        {
+          "src": "S7",
+          "quote": "In phenylketonuria (PKU), it is common for blood phenylalanine (Phe) concentrations to be outside optimal target ranges, particularly in teenagers and adults, indicating inadequate compliance."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How it is inherited",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "When it starts",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Age of onset: Infancy."
+        }
+      ],
+      "value": "Infancy"
+    },
+    {
+      "text": "Main treatment",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diet is the cornerstone of treatment, although some patients can benefit from tetrahydrobiopterin (BH4)."
+        }
+      ],
+      "value": "Dietary restriction"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "A person inherits two copies of a faulty gene that makes the enzyme phenylalanine hydroxylase (PAH) not work properly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Phenylketonuria (PKU) is an autosomal recessive inborn error of phenylalanine metabolism caused by deficiency in the enzyme phenylalanine hydroxylase that converts phenylalanine into tyrosine."
+        }
+      ]
+    },
+    {
+      "text": "Because the enzyme is missing or not working, the body cannot turn the amino acid phenylalanine into tyrosine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Phenylketonuria (PKU) is an autosomal recessive inborn error of phenylalanine metabolism caused by deficiency in the enzyme phenylalanine hydroxylase that converts phenylalanine into tyrosine."
+        }
+      ]
+    },
+    {
+      "text": "Phenylalanine builds up in the blood and crosses into the brain.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If left untreated, PKU results in increased phenylalanine concentrations in blood and brain, which cause severe intellectual disability, epilepsy and behavioural problems."
+        }
+      ]
+    },
+    {
+      "text": "High levels of phenylalanine interfere with the brain's development and the production of important chemicals like dopamine and serotonin.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Reduced PAH activity results in significant hyperphenylalaninemia, which leads to alterations in cerebral myelin and protein synthesis, as well as reduced levels of serotonin, dopamine, and noradrenaline in the brain."
+        }
+      ]
+    },
+    {
+      "text": "This damage leads to symptoms such as intellectual disability, seizures, and behavioural problems if the condition is not treated.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "If left untreated, PKU results in increased phenylalanine concentrations in blood and brain, which cause severe intellectual disability, epilepsy and behavioural problems."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Maintaining the diet becomes harder for many people. There is a higher risk of mood, anxiety, and attentional disorders.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "However, few individuals can maintain full dietary control lifelong, and even with good control, an elevated risk remains of-in particular-mood, anxiety, and attentional disorders across the lifespan."
+        }
+      ],
+      "age": "Adolescence and Adulthood",
+      "title": "Adolescence and Adulthood"
+    }
+  ],
+  "body": [
+    {
+      "text": "High phenylalanine levels can cause intellectual disability and seizures. Changes in the brain's white matter are a frequent feature of the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Abnormal cerebral white matter morphology: Frequent (79-30%)."
+        },
+        {
+          "src": "S2",
+          "quote": "If left untreated, PKU results in increased phenylalanine concentrations in blood and brain, which cause severe intellectual disability, epilepsy and behavioural problems."
+        }
+      ],
+      "part": "Brain and nervous system",
+      "name": "Brain and nervous system"
+    },
+    {
+      "text": "People with PKU often have lighter skin, hair, and eyes.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Hypopigmentation of the skin: Frequent (79-30%)."
+        },
+        {
+          "src": "S11",
+          "quote": "The most common outcome is severe intellectual disability often associated with a “mousy” odor, eczema, and reduced hair, skin, and iris pigmentation."
+        }
+      ],
+      "part": "Skin and hair",
+      "name": "Skin and hair"
+    },
+    {
+      "text": "There is a higher chance of developing mood, anxiety, and attentional disorders.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "However, few individuals can maintain full dietary control lifelong, and even with good control, an elevated risk remains of-in particular-mood, anxiety, and attentional disorders across the lifespan."
+        }
+      ],
+      "part": "Mental health",
+      "name": "Mental health"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Neuropsychological assessments (tests of thinking and behaviour) are recommended at ages 12 and 18.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Neuropsychological assessments should be conducted at 12 and 18 years in all patients"
+        }
+      ],
+      "organ": "Brain",
+      "test": "Neuropsychological assessment",
+      "who": "All people with PKU",
+      "start": "Age 12",
+      "repeat": "At 12 and 18 years"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "Early diagnosis is based on newborn screening.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Early diagnosis is based on newborn screening"
+        }
+      ]
+    },
+    {
+      "text": "Newborn screening programs check phenylalanine levels in neonates.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Newborn screening programs for PKU have been implemented worldwide to check Phe levels in neonates."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can be used to identify the specific changes in the PAH gene, which can help predict how well a person might respond to certain treatments.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Advances in genotyping technology and the availability of locus-specific and genotype databases have greatly expanded our understanding of the correlations between individual gene variant, residual PAH activity, tetrahydrobiopterin (BH4 ) responsiveness, and the clinical PKU phenotype."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "PKU can be confused with other conditions that cause high phenylalanine levels, such as defects in the production of a helper molecule called tetrahydrobiopterin (BH4). These are clinically more severe than PKU.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "Inherited deficiencies in BH4 metabolism account for about 1%-2% of all hyperphenylalaninemias and are clinically more severe than PKU."
+        }
+      ],
+      "name": "BH4 deficiency"
+    },
+    {
+      "text": "If the condition is not treated, the brain does not develop properly. This leads to serious problems with thinking and behavior.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "When untreated, brain development is grossly disrupted and significant intellectual impairment and behavioral disturbance occur."
+        }
+      ],
+      "name": "Other developmental conditions"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "Diet is the cornerstone of treatment.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Diet is the cornerstone of treatment, although some patients can benefit from tetrahydrobiopterin (BH4)."
+        }
+      ],
+      "name": "Phenylalanine-restricted diet",
+      "use": "The main treatment: a diet low in phenylalanine",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Sapropterin is indicated to reduce blood phenylalanine levels in patients with tetrahydrobiopterin-responsive phenylketonuria.",
+      "evidence": [
+        {
+          "src": "S55",
+          "quote": "Sapropterin dihydrochloride powder for oral solution ® is indicated to reduce blood phenylalanine (Phe) levels in adult and pediatric patients one month of age and older with hyperphenylalaninemia (HPA) due to tetrahydrobiopterin- (BH4-) responsive Phenylketonuria (PKU)."
+        }
+      ],
+      "name": "Sapropterin",
+      "use": "To reduce blood phenylalanine levels in responsive patients",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "Pegvaliase is a medicine for people aged 12 and over with PKU whose blood phenylalanine stays above 600 micromol/L despite current treatment.",
+      "evidence": [
+        {
+          "src": "S58",
+          "quote": "PALYNZIQ is indicated to reduce blood phenylalanine concentrations in adult and pediatric patients 12 years of age and older with phenylketonuria (PKU) who have uncontrolled blood phenylalanine concentrations greater than 600 micromol/L on existing management."
+        },
+        {
+          "src": "S14",
+          "quote": "The new therapeutic pegvaliase (PALYNZIQ®, BioMarin Pharmaceutical Inc., USA) is a novel enzyme substitution therapy for PKU that the FDA approved in 2018 for adults in the USA and for patients ≥ 16 years of age in Europe who have uncontrolled blood Phe concentrations > 600 μmol/L."
+        }
+      ],
+      "name": "Pegvaliase",
+      "use": "To reduce blood phenylalanine levels in people with uncontrolled PKU",
+      "watch": "",
+      "standing": "Approved"
+    },
+    {
+      "text": "The label says Sephience is for people with phenylketonuria whose condition responds to sepiapterin, from one month of age up. It is used together with a low-phenylalanine diet.",
+      "evidence": [
+        {
+          "src": "S57",
+          "quote": "SEPHIENCE is indicated for the treatment of hyperphenylalaninemia (HPA) in adult and pediatric patients 1 month of age and older with sepiapterin-responsive phenylketonuria (PKU). SEPHIENCE is to be used in conjunction with a phenylalanine (Phe)-restricted diet."
+        }
+      ],
+      "name": "Sepiapterin",
+      "use": "To treat high blood phenylalanine in people with phenylketonuria who respond to it",
+      "watch": "",
+      "standing": "Approved"
+    }
+  ],
+  "family": [
+    {
+      "text": "PKU is inherited in an autosomal recessive way.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "q": "How is PKU inherited?"
+    }
+  ],
+  "living": [
+    {
+      "text": "People with PKU may need extra educational support and counselling to help with planning and organising tasks.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Therefore, individuals with PKU may require additional educational support and counselling to help compensate for executive difficulties."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Poor treatment of PKU in pregnant women may increase the risk of abnormal fetal development and a fetal teratogenic effect.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "Poor treatment of PKU in pregnant women (known as maternal PKU) may increase the risk of abnormal fetal developmental and a fetal teratogenic effect."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "People with PKU have a higher risk of mood, anxiety, and attentional disorders.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "However, few individuals can maintain full dietary control lifelong, and even with good control, an elevated risk remains of-in particular-mood, anxiety, and attentional disorders across the lifespan."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "How strict should the diet be for adults?",
+      "a": {
+        "text": "Some guidelines suggest that adults can have slightly higher phenylalanine levels than children, with a target of up to 600 μmol/L.",
+        "evidence": [
+          {
+            "src": "S3",
+            "quote": "Treatment target concentrations are as follows: 120-360 μmol/L for individuals aged 0-12 years and for maternal PKU, and 120-600 μmol/L for non-pregnant individuals older than 12 years."
+          }
+        ]
+      },
+      "b": {
+        "text": "Current guidelines say people with PKU should keep their lifelong phenylalanine levels between 120 and 360 micromol/L in the US, or up to 600 micromol/L in Europe. This is still up to five times higher than levels in people without PKU.",
+        "evidence": [
+          {
+            "src": "S11",
+            "quote": "Current guidelines indicate that individuals with PKU should aim to maintain lifelong Phe levels between 120 and 360 µmol/L in the US, or up to 600 µmol/L in Europe, even though this is still up to a fivefold increase over Phe levels in non-PKU individuals."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At the first appointment",
+      "qs": [
+        "What is my child's specific type of PKU?",
+        "What are the target blood levels for my child's age?",
+        "How often will we need to do blood tests?"
+      ]
+    },
+    {
+      "when": "When planning a pregnancy",
+      "qs": [
+        "What blood levels do I need to reach before I try to conceive?",
+        "How will my treatment change during pregnancy?",
+        "What are the risks to the baby if my levels are high?"
+      ]
+    },
+    {
+      "when": "When managing daily life",
+      "qs": [
+        "What should I do if I miss a dose of my medical food?",
+        "How can I get support for my child's school needs?",
+        "Who can I talk to if I'm feeling anxious or low?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The transport of phenylalanine across the blood-brain barrier is highly variable, which can lead to different clinical outcomes across individuals even with similar blood levels.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The transport of Phe across the BBB has been found to be highly variable, translating to heterogeneous clinical outcomes across individuals even when “on-diet” or with similar plasma Phe levels."
+        }
+      ]
+    },
+    {
+      "text": "We do not know how long-term diets with less protein affect how the brain works.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "although the effect of long-term protein restricted diets on brain function remains unknown."
+        }
+      ]
+    }
+  ]
+}

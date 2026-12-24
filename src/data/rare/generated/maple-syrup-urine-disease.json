@@ -1,0 +1,698 @@
+{
+  "orpha": "511",
+  "slug": "maple-syrup-urine-disease",
+  "name": "Maple syrup urine disease",
+  "synonyms": [
+    "BCKD deficiency",
+    "BCKDH deficiency",
+    "Branched-chain 2-ketoacid dehydrogenase deficiency",
+    "Branched-chain ketoaciduria",
+    "MSUD"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:511",
+      "url": "https://www.orpha.net/en/disease/detail/511",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Blackburn 2017: Maple syrup urine disease: mechanisms and management",
+      "url": "https://doi.org/10.2147/tacg.s125962",
+      "kind": "guideline"
+    },
+    "S4": {
+      "label": "Strauss 2010: Classical maple syrup urine disease and brain development: principles of management and formula design",
+      "url": "https://doi.org/10.1016/j.ymgme.2009.12.007",
+      "kind": "guideline"
+    },
+    "S6": {
+      "label": "Thompson 1991: Acute illness in maple syrup urine disease: dynamics of protein metabolism and implications for management",
+      "url": "https://doi.org/10.1016/s0022-3476(05)81035-2",
+      "kind": "guideline"
+    },
+    "S7": {
+      "label": "Yoshino 1999: Management of acute metabolic decompensation in maple syrup urine disease: a multi-center study",
+      "url": "https://doi.org/10.1046/j.1442-200x.1999.4121044.x",
+      "kind": "guideline"
+    },
+    "S9": {
+      "label": "Wessel 2015: Management of a Woman With Maple Syrup Urine Disease During Pregnancy, Delivery, and Lactation",
+      "url": "https://doi.org/10.1177/0148607114526451",
+      "kind": "guideline"
+    },
+    "S10": {
+      "label": "Xu 2020: Brain Branched-Chain Amino Acids in Maple Syrup Urine Disease: Implications for Neurological Disorders",
+      "url": "https://doi.org/10.3390/ijms21207490",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Amaral 2022: Pathophysiology of maple syrup urine disease: Focus on the neurotoxic role of the accumulated branched-chain amino acids and branched-chain α-keto acids",
+      "url": "https://doi.org/10.1016/j.neuint.2022.105360",
+      "kind": "review"
+    },
+    "S13": {
+      "label": "Deon 2023: Treatment of maple syrup urine disease: Benefits, risks, and challenges of liver transplantation",
+      "url": "https://doi.org/10.1002/jdn.10283",
+      "kind": "review"
+    },
+    "S14": {
+      "label": "Rostampour 2025: Comprehensive Iranian guidelines for the diagnosis and management of maple syrup urine disease: an evidence- and consensus- based approach",
+      "url": "https://doi.org/10.1186/s13023-025-03533-6",
+      "kind": "review"
+    },
+    "S16": {
+      "label": "Grünert 2018: Successful pregnancy in maple syrup urine disease: a case report and review of the literature",
+      "url": "https://doi.org/10.1186/s12937-018-0357-7",
+      "kind": "review"
+    },
+    "S17": {
+      "label": "Liu 2022: Neonatal maple syrup urine disease case report and literature review",
+      "url": "https://doi.org/10.1097/md.0000000000032174",
+      "kind": "review"
+    },
+    "S19": {
+      "label": "Brunetti-Pierri 2011: Phenylbutyrate therapy for maple syrup urine disease",
+      "url": "https://doi.org/10.1093/hmg/ddq507",
+      "kind": "study"
+    },
+    "S21": {
+      "label": "Jouvet 1997: Continuous venovenous haemodiafiltration in the acute phase of neonatal maple syrup urine disease",
+      "url": "https://doi.org/10.1023/a:1005314025760",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Grünewald 1998: Pregnancy in a woman with maple syrup urine disease",
+      "url": "https://doi.org/10.1023/a:1005396823030",
+      "kind": "study"
+    },
+    "S23": {
+      "label": "Fernhoff 1985: Thiamine response in maple syrup urine disease",
+      "url": "https://doi.org/10.1203/00006450-198510000-00012",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Imtiaz 2017: Twenty novel mutations in BCKDHA , BCKDHB and DBT genes in a cohort of 52 Saudi Arabian patients with maple syrup urine disease",
+      "url": "https://doi.org/10.1016/j.ymgmr.2017.03.006",
+      "kind": "study"
+    },
+    "S28": {
+      "label": "Hauschild 2019: DNA damage induced by alloisoleucine and other metabolites in maple syrup urine disease and protective effect of l-carnitine",
+      "url": "https://doi.org/10.1016/j.tiv.2019.03.007",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Maple syrup urine disease is an inherited metabolic condition that stops the body from breaking down certain building blocks of protein. This causes them to build up in the blood and urine, which can damage the brain.",
+    "evidence": [
+      {
+        "src": "S2",
+        "quote": "Maple syrup urine disease (MSUD) is an inborn error of metabolism caused by defects in the branched-chain α-ketoacid dehydrogenase complex, which results in elevations of the branched-chain amino acids (BCAAs) in plasma, α-ketoacids in urine, and production of the pathognomonic disease marker, alloisoleucine."
+      },
+      {
+        "src": "S11",
+        "quote": "Maple syrup urine disease (MSUD) is an autosomal recessive neurometabolic disorder caused by severe deficiency of branched-chain α-keto acid dehydrogenase complex activity, which catalyzes the oxidative decarboxylation of the branched-chain α-keto acids (BCKA)."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Maple syrup urine disease is an inherited metabolic disorder caused by a lack of an enzyme complex needed to break down three specific protein building blocks: leucine, isoleucine, and valine. When this enzyme is missing or not working well, these building blocks and their by-products pile up in the blood and urine. The build-up of these substances is toxic to the brain, which is the main organ affected by this condition.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Maple syrup urine disease (MSUD) is an autosomal recessive neurometabolic disorder caused by severe deficiency of branched-chain α-keto acid dehydrogenase complex activity, which catalyzes the oxidative decarboxylation of the branched-chain α-keto acids (BCKA). The metabolic blockage results in tissue accumulation and high urinary excretion of the branched-chain amino acids (BCAA) leucine, isoleucine and valine, as well as alloisoleucine, and their respective BCKA α-ketoisocaproic (α-KIC), α-ketoisovaleric and α-keto-β-methylvaleric acids."
+        },
+        {
+          "src": "S14",
+          "quote": "The brain is the major organ involved in MSUD."
+        }
+      ]
+    },
+    {
+      "text": "In the classic form, symptoms usually appear in the first few weeks of life. Babies may have trouble feeding, fail to grow, and develop a sweet, maple syrup-like smell in their urine and earwax. If not treated immediately, the build-up of toxins can cause severe brain swelling, seizures, and permanent brain damage.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The classic presentation occurs in the neonatal period with developmental delay, failure to thrive, feeding difficulties, and maple syrup odor in the cerumen and urine, and can lead to irreversible neurological complications, including stereotypical movements, metabolic decompensation, and death if left untreated."
+        },
+        {
+          "src": "S11",
+          "quote": "Affected patients usually manifest acute episodes of encephalopathy associated with seizures, coma and life-threatening cerebral edema in the first weeks of life, which is followed by progressive neurological deterioration with motor delay, ataxia, intellectual disability and psychiatric symptoms."
+        }
+      ]
+    },
+    {
+      "text": "Treatment focuses on keeping the levels of these protein building blocks low through a strict diet. This involves limiting normal protein intake and using special medical formulas that provide the other necessary nutrients without the three problematic building blocks. Close monitoring of blood levels is essential, especially during times of illness, when the body breaks down its own proteins and can make these toxic substances rise suddenly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment consists of dietary restriction of BCAAs and close metabolic monitoring."
+        },
+        {
+          "src": "S13",
+          "quote": "The recommended treatment consists of a high-calorie diet with restricted protein intake and specific formulas containing essential amino acids, except those accumulated in MSUD."
+        },
+        {
+          "src": "S6",
+          "quote": "These factors suggested that branched-chain amino acid restriction should be commenced at the start of minor illness in children with MSUD, and that intake of other nutrients should be maintained or increased throughout the illness."
+        }
+      ]
+    },
+    {
+      "text": "For some people, a liver transplant can be considered. The new liver provides the missing enzyme, which helps the body process these building blocks more effectively. While a transplant can reduce the risk of severe metabolic crises, it does not always reverse brain damage that has already happened, and it requires lifelong medication to stop the body from rejecting the new organ.",
+      "evidence": [
+        {
+          "src": "S13",
+          "quote": "With transplantation, it is possible to obtain an increase of about 10% of the normal BCKD in the body, an amount sufficient to maintain amino acid homeostasis and reduce metabolic decompensation crises."
+        },
+        {
+          "src": "S10",
+          "quote": "Unfortunately, liver transplantation was not found to improve preexisting impairments and patients are susceptible to postoperative complications and require long-term immunosuppression."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "How common it is",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "MSUD happens in about 1 in 86,800 to 185,000 live births."
+        }
+      ],
+      "value": "1 in 86,800 to 185,000"
+    },
+    {
+      "text": "How it is passed down",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        }
+      ],
+      "value": "Autosomal recessive"
+    },
+    {
+      "text": "The main enzyme missing",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Maple syrup urine disease (MSUD) is an inborn error of metabolism caused by defects in the branched-chain α-ketoacid dehydrogenase complex"
+        }
+      ],
+      "value": "BCKD complex"
+    },
+    {
+      "text": "The main organ affected",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The brain is the major organ involved in MSUD."
+        }
+      ],
+      "value": "Brain"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "A sudden change in behavior, such as becoming very sleepy, confused, or hard to wake up, is a sign of a metabolic crisis. This is a medical emergency because high levels of toxins can cause brain swelling and seizures if not treated immediately.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Complications of acute elevation in plasma leucine include ketoacidosis and risk of cerebral edema, which can be fatal."
+        },
+        {
+          "src": "S11",
+          "quote": "Affected patients usually manifest acute episodes of encephalopathy associated with seizures, coma and life-threatening cerebral edema in the first weeks of life"
+        }
+      ],
+      "sign": "Sudden sleepiness, confusion, or difficulty waking up"
+    }
+  ],
+  "how": [
+    {
+      "text": "biallelic loss of function mutations",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S10",
+          "quote": "MSUD arises from biallelic loss of function mutations in one of the genes that encode BCKDC subunits."
+        }
+      ]
+    },
+    {
+      "text": "Because the enzyme is missing or not working, the body cannot break down the protein building blocks leucine, isoleucine, and valine.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "The metabolic blockage results in tissue accumulation and high urinary excretion of the branched-chain amino acids (BCAA) leucine, isoleucine and valine"
+        }
+      ]
+    },
+    {
+      "text": "These building blocks and their by-products build up in the blood and are passed into the urine, giving it a sweet, maple syrup-like smell.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "which results in elevations of the branched-chain amino acids (BCAAs) in plasma, α-ketoacids in urine, and production of the pathognomonic disease marker, alloisoleucine."
+        },
+        {
+          "src": "S2",
+          "quote": "maple syrup odor in the cerumen and urine"
+        }
+      ]
+    },
+    {
+      "text": "The high levels of these substances are toxic to the brain, causing swelling and preventing other amino acids from entering the brain.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Complications of acute elevation in plasma leucine include ketoacidosis and risk of cerebral edema, which can be fatal."
+        },
+        {
+          "src": "S10",
+          "quote": "Due to BCAA and BCKA elevations, patients with MSUD can demonstrate acute severe ketoacidosis and neurological symptoms such as apnea, seizures, and coma"
+        },
+        {
+          "src": "S10",
+          "quote": "This is thought to arise from the excess levels of BCAAs (specifically leucine) in such patients. Leucine competes with these other amino acids for entry into the brain via the large neutral amino acid transporter (LAT1, encoded by SLC7A5 )."
+        }
+      ]
+    },
+    {
+      "text": "This leads to symptoms like poor feeding, seizures, and developmental delays, which can become permanent if the levels are not brought down quickly.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The classic presentation occurs in the neonatal period with developmental delay, failure to thrive, feeding difficulties"
+        },
+        {
+          "src": "S11",
+          "quote": "Affected patients usually manifest acute episodes of encephalopathy associated with seizures, coma and life-threatening cerebral edema in the first weeks of life, which is followed by progressive neurological deterioration with motor delay, ataxia, intellectual disability and psychiatric symptoms."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "In the first few weeks of life, babies with the classic form may show poor feeding, a sweet smell in their urine, and signs of brain swelling such as seizures or extreme sleepiness.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The classic presentation occurs in the neonatal period with developmental delay, failure to thrive, feeding difficulties, and maple syrup odor in the cerumen and urine"
+        },
+        {
+          "src": "S11",
+          "quote": "Affected patients usually manifest acute episodes of encephalopathy associated with seizures, coma and life-threatening cerebral edema in the first weeks of life"
+        }
+      ],
+      "age": "Neonatal period",
+      "title": "Newborn"
+    },
+    {
+      "text": "In infancy and childhood, children may have movement problems, delays in reaching milestones, and a higher risk of metabolic crises during times of illness or stress.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "which is followed by progressive neurological deterioration with motor delay, ataxia, intellectual disability and psychiatric symptoms."
+        },
+        {
+          "src": "S9",
+          "quote": "Individuals with MSUD are at risk of metabolic crisis throughout life, especially at times of physiological stress."
+        }
+      ],
+      "age": "Infancy and childhood",
+      "title": "Childhood"
+    }
+  ],
+  "body": [
+    {
+      "text": "The brain is the main organ affected. High levels of toxins can cause swelling and seizures. Long-term damage to the white matter is common, and people may have movement problems and learning difficulties.",
+      "evidence": [
+        {
+          "src": "S14",
+          "quote": "The brain is the major organ involved in MSUD."
+        },
+        {
+          "src": "S17",
+          "quote": "Most adolescents and young adults with MSUD have different severity of magnetic resonance imaging (MRI) white matter changes."
+        },
+        {
+          "src": "S11",
+          "quote": "Affected patients usually manifest acute episodes of encephalopathy associated with seizures, coma and life-threatening cerebral edema in the first weeks of life, which is followed by progressive neurological deterioration with motor delay, ataxia, intellectual disability and psychiatric symptoms."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain"
+    },
+    {
+      "text": "The extra by-products can be detected in the urine. The urine often has a distinct sweet, maple syrup-like odor.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "which results in elevations of the branched-chain amino acids (BCAAs) in plasma, α-ketoacids in urine, and production of the pathognomonic disease marker, alloisoleucine."
+        },
+        {
+          "src": "S2",
+          "quote": "maple syrup odor in the cerumen and urine"
+        }
+      ],
+      "part": "Kidneys and Urine",
+      "name": "Kidneys"
+    },
+    {
+      "text": "The body may show signs of poor growth or failure to thrive, especially in the early stages if the condition is not treated.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "The classic presentation occurs in the neonatal period with developmental delay, failure to thrive, feeding difficulties"
+        }
+      ],
+      "part": "Growth",
+      "name": "Growth"
+    }
+  ],
+  "checks": [
+    {
+      "text": "Blood levels of the specific protein building blocks need to be checked regularly to make sure the diet is working. The frequency depends on the person's stability, but it is often done weekly or more often during illness.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Amino acid levels were checked once weekly and more often during illnesses."
+        },
+        {
+          "src": "S16",
+          "quote": "Branched-chain amino acid concentrations were measured at least weekly to adjust dietary leucine intake."
+        }
+      ],
+      "organ": "Blood",
+      "test": "Branched-chain amino acid levels",
+      "who": "People with MSUD",
+      "start": "",
+      "repeat": "Weekly, or more often during illness"
+    }
+  ],
+  "diagnosis": [
+    {
+      "text": "The condition is often found through newborn screening. If the screen is positive, more detailed blood and urine tests are done to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Newborn screening for MSUD is now commonplace in the United States and is included on the Recommended Uniform Screening Panel (RUSP)."
+        },
+        {
+          "src": "S17",
+          "quote": "Blood tandem mass spectrometry, urine organic acid detection, and genetic disease overall genetic tests were performed to further confirm the diagnosis of MSUD."
+        }
+      ]
+    },
+    {
+      "text": "In some cases, the diagnosis is made by looking for the sweet, maple syrup-like smell in the urine or earwax, or by noticing the specific pattern of by-products in the urine.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "maple syrup odor in the cerumen and urine"
+        },
+        {
+          "src": "S2",
+          "quote": "production of the pathognomonic disease marker, alloisoleucine."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing can confirm the diagnosis by looking for changes in the genes that make the enzyme. This is also useful for planning future pregnancies.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "Blood tandem mass spectrometry, urine organic acid detection, and genetic disease overall genetic tests were performed to further confirm the diagnosis of MSUD."
+        },
+        {
+          "src": "S24",
+          "quote": "In addition, prenatal molecular genetic testing was successfully carried out on chorionic villus samples or amniocenteses in 10 expectant mothers with affected children with MSUD"
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "This condition can be mistaken for other conditions, which is why specific blood and urine tests are needed to confirm the diagnosis.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The genetic disease overall genetic tests with blood and urine tandem mass spectrometry can confirm the diagnosis of MSUD."
+        },
+        {
+          "src": "S17",
+          "quote": "highlight physicians must be aware of this entity in newborns so as to reduce misdiagnosis due to unfamiliarity."
+        }
+      ],
+      "name": "Other metabolic disorders"
+    },
+    {
+      "text": "The brain swelling seen in this condition has a specific pattern on brain scans that can help doctors identify it.",
+      "evidence": [
+        {
+          "src": "S17",
+          "quote": "The brain imaging findings were mainly caused by cytotoxic edema. The lesions usually occur at the site consistent with the myelination process of normal neonates. The distribution is mostly symmetric, and the diffusion is obviously limited."
+        }
+      ],
+      "name": "Other causes of brain swelling"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "A special diet is the main treatment. It limits the three problematic protein building blocks and uses medical formulas to provide the rest of the nutrients the body needs. This diet is lifelong and must be adjusted as the person grows.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Treatment consists of dietary restriction of BCAAs and close metabolic monitoring."
+        },
+        {
+          "src": "S13",
+          "quote": "The recommended treatment consists of a high-calorie diet with restricted protein intake and specific formulas containing essential amino acids, except those accumulated in MSUD."
+        },
+        {
+          "src": "S13",
+          "quote": "This treatment will be maintained throughout life, being adjusted according to the patients' nutritional needs and BCAA concentration."
+        }
+      ],
+      "name": "Dietary management",
+      "use": "To keep levels of specific building blocks low",
+      "watch": "Must be strictly followed to prevent crises; can be difficult to maintain.",
+      "standing": "In use"
+    },
+    {
+      "text": "During a severe crisis, when the person cannot eat or the levels are dangerously high, treatments like dialysis or special IV fluids may be used to quickly remove the toxins from the blood.",
+      "evidence": [
+        {
+          "src": "S7",
+          "quote": "The therapeutic measures employed included intravenous infusion of glucose and electrolyte solution or hypertonic glucose and electrolyte solution, exchange transfusion, peritoneal dialysis, a large dose of thiamine and intravenous hyperalimentation."
+        },
+        {
+          "src": "S21",
+          "quote": "In acute neonatal crises, large amounts of leucine may be removed by continuous venovenous haemofiltration."
+        }
+      ],
+      "name": "Dialysis and IV fluids",
+      "use": "To quickly lower toxin levels during a crisis",
+      "watch": "Has risks and is usually only used in severe cases.",
+      "standing": "In use"
+    },
+    {
+      "text": "Thiamine, or vitamin B1, is sometimes given. Some people with the condition have a response to thiamine, which can help lower the levels of the building blocks.",
+      "evidence": [
+        {
+          "src": "S23",
+          "quote": "Three children responded to thiamine therapy with a reduction in concentration of plasma and urinary branched-chain amino and ketoacids."
+        },
+        {
+          "src": "S23",
+          "quote": "We propose that each child with maple syrup urine disease be assessed for their response to thiamine by quantifying the concentration of branched-chain amino acids in plasma before and after vitamin supplementation."
+        }
+      ],
+      "name": "Thiamine (Vitamin B1)",
+      "use": "To lower the levels of the building blocks in some people",
+      "watch": "Only works for a subset of people; response must be tested.",
+      "standing": "In use"
+    },
+    {
+      "text": "L-carnitine is often given as a supplement. It may help the body handle the by-products of the build-up and has been shown to have a protective effect against some of the damage caused by the condition.",
+      "evidence": [
+        {
+          "src": "S28",
+          "quote": "We also evaluated urinary 8-hydroxydeoguanosine (8-OHdG) levels, an oxidative DNA damage biomarker, in MSUD patients submitted to a restricted diet supplemented or not with L-Car."
+        },
+        {
+          "src": "S28",
+          "quote": "In vivo, it was observed a significant increase in 8-OHdG levels, which was reversed by L-Car."
+        }
+      ],
+      "name": "L-carnitine",
+      "use": "To help handle by-products and protect against damage",
+      "watch": "Used as a supplement alongside the diet.",
+      "standing": "In use"
+    },
+    {
+      "text": "Phenylbutyrate is a medicine that has been studied for this condition. It may help lower the levels of the building blocks in some people, but more research is needed to see if it works well over the long term.",
+      "evidence": [
+        {
+          "src": "S19",
+          "quote": "We found that BCAA and BCKA are both significantly reduced following phenylbutyrate therapy in control subjects and in patients with late-onset, intermediate MSUD."
+        },
+        {
+          "src": "S19",
+          "quote": "Phenylbutyrate treatment may be a valuable treatment for reducing the plasma levels of neurotoxic BCAA and their corresponding BCKA in a subset of MSUD patients and studies of its long-term efficacy are indicated."
+        }
+      ],
+      "name": "Phenylbutyrate",
+      "use": "To lower levels of building blocks in some people",
+      "watch": "Long-term effectiveness is still being studied.",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "This condition is passed down in an autosomal recessive way. This means a person needs to inherit two copies of the faulty gene, one from each parent, to have the condition.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Autosomal recessive."
+        },
+        {
+          "src": "S10",
+          "quote": "MSUD arises from biallelic loss of function mutations in one of the genes that encode BCKDC subunits."
+        }
+      ],
+      "q": "How is it inherited?"
+    },
+    {
+      "text": "Genetic testing can be done during pregnancy if the parents are known carriers. This can help them make informed decisions about the pregnancy.",
+      "evidence": [
+        {
+          "src": "S24",
+          "quote": "In addition, prenatal molecular genetic testing was successfully carried out on chorionic villus samples or amniocenteses in 10 expectant mothers with affected children with MSUD"
+        }
+      ],
+      "q": "Can it be tested for during pregnancy?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Pregnancy is possible for women with this condition, but it requires very careful planning and monitoring. The body's needs change during pregnancy, and the risk of a metabolic crisis is higher, especially after delivery. A team of specialists is needed to manage the diet and monitor blood levels closely.",
+      "evidence": [
+        {
+          "src": "S16",
+          "quote": "Management of pregnancy, delivery, postpartum period and lactation may be challenging in patients with MSUD. Careful monitoring and interdisciplinary collaboration is essential to minimize the risk of metabolic crisis, especially after delivery."
+        },
+        {
+          "src": "S22",
+          "quote": "The risk of metabolic decompensation in the postpartum period can be minimized by careful monitoring of the mother after delivery."
+        },
+        {
+          "src": "S16",
+          "quote": "Branched-chain amino acid concentrations were measured at least weekly to adjust dietary leucine intake."
+        }
+      ],
+      "title": "Pregnancy"
+    },
+    {
+      "text": "People with this condition are at a higher risk for mood and anxiety problems, such as depression and panic disorder.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "patients are at a higher lifetime risk for cognitive impairments, mood and anxiety disorders (depression, anxiety, and panic disorder), and attention deficit disorder."
+        }
+      ],
+      "title": "Mental Health"
+    },
+    {
+      "text": "Some people may have movement problems, such as uncoordinated movements or delayed motor skills.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "which is followed by progressive neurological deterioration with motor delay, ataxia, intellectual disability and psychiatric symptoms."
+        }
+      ],
+      "title": "Movement"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Does a liver transplant improve brain damage that has already happened?",
+      "a": {
+        "text": "Some sources suggest that a transplant can help stop new brain damage and may even arrest the effects on brain development.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "A recent study demonstrated that transplants can restore homeostasis and may arrest neurocognitive effects."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other sources state clearly that a transplant does not improve brain damage that was already there before the surgery.",
+        "evidence": [
+          {
+            "src": "S10",
+            "quote": "Unfortunately, liver transplantation was not found to improve preexisting impairments and patients are susceptible to postoperative complications and require long-term immunosuppression."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "At diagnosis",
+      "qs": [
+        "What type of maple syrup urine disease does my child have, and what does that mean for their future?",
+        "How often will we need to check blood levels, and what should we do if we miss an appointment?",
+        "Who can help us with the diet, and how do we get the special formula?"
+      ]
+    },
+    {
+      "when": "During an illness",
+      "qs": [
+        "What are the early signs that my child is having a metabolic crisis?",
+        "When should we go to the hospital, and what should we tell the doctors there?",
+        "How do we adjust the diet and fluids when my child is not eating well?"
+      ]
+    },
+    {
+      "when": "For the future",
+      "qs": [
+        "What are the signs of long-term effects on learning or movement that we should watch for?",
+        "How can we support our child's mental health and social life?",
+        "What should we know about planning for a family in the future?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The exact way that the build-up of these substances causes long-term brain and mood problems is not fully understood. Researchers are still studying how the brain is affected to find better treatments.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "An understanding of the role of BCAAs in the central nervous system may facilitate future identification of novel therapeutic approaches in MSUD and a broad range of neurological disorders."
+        },
+        {
+          "src": "S13",
+          "quote": "The mechanisms involved in the brain damage caused by MSUD are not fully understood."
+        }
+      ]
+    },
+    {
+      "text": "It is not yet known how the diet affects the chemistry of the brain itself.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "However, it is unclear how diet therapy affects the biochemistry of the CNS."
+        }
+      ]
+    }
+  ]
+}

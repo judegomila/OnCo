@@ -1,0 +1,623 @@
+{
+  "orpha": "641496",
+  "slug": "childhood-onset-schizophrenia",
+  "name": "Childhood-onset schizophrenia",
+  "synonyms": [
+    "COS",
+    "VEOS",
+    "Very early-onset schizophrenia"
+  ],
+  "generated": "2026-12-21",
+  "model": "qwen3.8-27b (draft), qwen3.8-27b (check)",
+  "sources": {
+    "S1": {
+      "label": "Orphanet ORPHA:641496",
+      "url": "https://www.orpha.net/en/disease/detail/641496",
+      "kind": "orphanet"
+    },
+    "S2": {
+      "label": "Driver 2020: Childhood-Onset Schizophrenia and Early-onset Schizophrenia Spectrum Disorders: An Update",
+      "url": "https://doi.org/10.1016/j.chc.2019.08.017",
+      "kind": "review"
+    },
+    "S3": {
+      "label": "Ordóñez 2016: Neuroimaging findings from childhood onset schizophrenia patients and their non-psychotic siblings",
+      "url": "https://doi.org/10.1016/j.schres.2015.03.003",
+      "kind": "review"
+    },
+    "S4": {
+      "label": "Hoffmann 2018: Childhood-Onset Schizophrenia: Insights from Induced Pluripotent Stem Cells",
+      "url": "https://doi.org/10.3390/ijms19123829",
+      "kind": "review"
+    },
+    "S5": {
+      "label": "Fernandez 2019: Childhood-Onset Schizophrenia: A Systematic Overview of Its Genetic Heterogeneity From Classical Studies to the Genomic Era",
+      "url": "https://doi.org/10.3389/fgene.2019.01137",
+      "kind": "review"
+    },
+    "S6": {
+      "label": "Forsyth 2020: Genetics of Childhood-onset Schizophrenia 2019 Update",
+      "url": "https://doi.org/10.1016/j.chc.2019.08.007",
+      "kind": "review"
+    },
+    "S8": {
+      "label": "Armita 2025: Neurocognitive dysfunctions in childhood-onset schizophrenia: A systematic review",
+      "url": "https://doi.org/10.1016/j.scog.2024.100342",
+      "kind": "review"
+    },
+    "S9": {
+      "label": "Da 2018: [Very early onset schizophrenia]",
+      "url": "https://doi.org/10.1016/s0013-7006(19)30071-5",
+      "kind": "review"
+    },
+    "S10": {
+      "label": "Giardino 2025: An uncommon neuroradiological finding of hippocampal malrotation in childhood onset schizophrenia and 22q11.2 Deletion Syndrome: a case report and a brief review of the literature",
+      "url": "https://doi.org/10.1007/s00787-024-02569-6",
+      "kind": "review"
+    },
+    "S11": {
+      "label": "Kumra 1996: Childhood-onset schizophrenia. A double-blind clozapine-haloperidol comparison",
+      "url": "https://doi.org/10.1001/archpsyc.1996.01830120020005",
+      "kind": "study"
+    },
+    "S12": {
+      "label": "Shaw 2006: Childhood-onset schizophrenia: A double-blind, randomized clozapine-olanzapine comparison",
+      "url": "https://doi.org/10.1001/archpsyc.63.7.721",
+      "kind": "study"
+    },
+    "S15": {
+      "label": "Mattai 2011: Tolerability of transcranial direct current stimulation in childhood-onset schizophrenia",
+      "url": "https://doi.org/10.1016/j.brs.2011.01.001",
+      "kind": "study"
+    },
+    "S22": {
+      "label": "Mozes 2006: An open-label randomized comparison of olanzapine versus risperidone in the treatment of childhood-onset schizophrenia",
+      "url": "https://doi.org/10.1089/cap.2006.16.393",
+      "kind": "study"
+    },
+    "S24": {
+      "label": "Sholevar 2000: Treatment of childhood-onset schizophrenia with olanzapine",
+      "url": "https://doi.org/10.1089/cap.2000.10.69",
+      "kind": "study"
+    }
+  },
+  "tldr": {
+    "text": "Childhood-onset schizophrenia is a rare, severe psychiatric condition where psychotic symptoms begin before age 13. It involves hallucinations, delusions, and disorganized speech or behavior, and is more severe than adult-onset schizophrenia.",
+    "evidence": [
+      {
+        "src": "S3",
+        "quote": "Childhood onset schizophrenia (COS), with onset of psychosis before age 13, is a rare form of schizophrenia that represents a more severe and chronic form of the adult onset illness."
+      },
+      {
+        "src": "S5",
+        "quote": "Childhood-onset schizophrenia (COS), a very rare and severe chronic psychiatric condition, is defined by an onset of positive symptoms (delusions, hallucinations and disorganized speech or behavior) before the age of 13."
+      }
+    ]
+  },
+  "summary": [
+    {
+      "text": "Childhood-onset schizophrenia (COS) is a rare and severe form of schizophrenia characterized by the onset of psychosis before the age of 13. It is considered a more severe and chronic variant of adult-onset schizophrenia, with a poorer outcome.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Childhood onset schizophrenia (COS), with onset of psychosis before age 13, is a rare form of schizophrenia that represents a more severe and chronic form of the adult onset illness."
+        },
+        {
+          "src": "S4",
+          "quote": "Childhood-onset schizophrenia (COS) is a rare psychiatric disorder characterized by earlier onset, more severe course, and poorer outcome relative to adult-onset schizophrenia (AOS)."
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with significant neurocognitive dysfunction, including deficits in IQ and attention. These cognitive impairments are present before the onset of the disease and throughout its course.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "COS shows neurocognitive dysfunction in IQ with mean scores ranging from one to two standard deviation lower than normative data. Attentional deficits are observed with longer reaction time, more errors of omission and commission and slower processing speed than controls."
+        },
+        {
+          "src": "S8",
+          "quote": "COS is characterized by major cognitive impairments, both before the onset of the disease and throughout its course."
+        }
+      ]
+    },
+    {
+      "text": "Neuroimaging studies reveal structural and functional brain abnormalities in people with COS, including progressive loss of gray matter volume, cortical thinning, and ventricular enlargement. These findings suggest a neurodevelopmental basis for the disorder, with early brain deviations potentially mediated by genetic risk factors.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Studies of COS to date reveal progressive loss of gray matter volume and cortical thinning, ventricular enlargement, progressive decline in cerebellar volume and a significant but fixed deficit in hippocampal volume."
+        },
+        {
+          "src": "S4",
+          "quote": "Early neurodevelopmental deviations in COS are thought to be significantly mediated through poorly understood genetic risk factors that may also predispose to long-term outcome."
+        }
+      ]
+    },
+    {
+      "text": "Genetic studies indicate that COS has a complex genetic architecture, involving copy number variations (CNVs) and single nucleotide variations (SNVs). There is evidence of genetic overlap with autism spectrum disorder, and a potentially higher occurrence of pathogenic CNVs.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Copy number variations (CNVs) represent well documented neurodevelopmental disorder risk factors and, recently, de novo single nucleotide variations (SNVs) in genes involved in brain development have also been implicated in the complex genetic architecture of COS."
+        },
+        {
+          "src": "S5",
+          "quote": "More than 90% of CNVs involved in COS are also involved in ASD, supporting the idea that there may be genetic overlap between these disorders."
+        },
+        {
+          "src": "S6",
+          "quote": "Extant literature suggests that COS is a rare variant of AOS involving greater familial aggregation of schizophrenia spectrum disorders and a potentially higher occurrence of pathogenic copy number variants."
+        }
+      ]
+    },
+    {
+      "text": "Antipsychotic medications, such as clozapine and olanzapine, have been studied in childhood-onset schizophrenia. In one study, clozapine was superior to haloperidol on all measures of psychosis, and in another, clozapine was associated with a significant reduction in all outcome measures while olanzapine showed a less consistent profile. However, neutropenia and seizures were major concerns with clozapine.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Clozapine was superior to haloperidol on all measures of psychosis (P = .04-.002). Positive and negative symptoms of schizophrenia improved. However, neutropenia and seizures were major concerns."
+        },
+        {
+          "src": "S12",
+          "quote": "Clozapine was associated with a significant reduction in all outcome measures, whereas olanzapine showed a less consistent profile of clinical improvement."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": "Age of onset",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Childhood-onset schizophrenia (COS), a very rare and severe chronic psychiatric condition, is defined by an onset of positive symptoms (delusions, hallucinations and disorganized speech or behavior) before the age of 13."
+        }
+      ],
+      "value": "Before age 13"
+    },
+    {
+      "text": "Annual incidence in Europe",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Annual incidence, Europe: 1-5 / 10 000."
+        }
+      ],
+      "value": "1-5 per 10,000"
+    },
+    {
+      "text": "Common symptoms",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Psychosis: Very frequent (99-80%). Autistic behavior: Frequent (79-30%). Hallucinations: Frequent (79-30%)."
+        }
+      ],
+      "value": "Psychosis, hallucinations, autistic behavior"
+    },
+    {
+      "text": "Genetic factors",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "More than 90% of CNVs involved in COS are also involved in ASD, supporting the idea that there may be genetic overlap between these disorders."
+        }
+      ],
+      "value": "Genetic overlap with autism"
+    }
+  ],
+  "urgent": [],
+  "how": [
+    {
+      "text": "Early brain development problems in childhood-onset schizophrenia are thought to be strongly influenced by genetic risk factors. These factors are not well understood. They may also affect long-term outcomes.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early neurodevelopmental deviations in COS are thought to be significantly mediated through poorly understood genetic risk factors that may also predispose to long-term outcome."
+        }
+      ]
+    },
+    {
+      "text": "Brain imaging reveals structural abnormalities, such as gray matter loss and ventricular enlargement.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Studies of COS to date reveal progressive loss of gray matter volume and cortical thinning, ventricular enlargement, progressive decline in cerebellar volume and a significant but fixed deficit in hippocampal volume."
+        }
+      ]
+    },
+    {
+      "text": "The condition is associated with neurocognitive deficits, including impaired IQ and attention.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "COS shows neurocognitive dysfunction in IQ with mean scores ranging from one to two standard deviation lower than normative data. Attentional deficits are observed with longer reaction time, more errors of omission and commission and slower processing speed than controls."
+        }
+      ]
+    },
+    {
+      "text": "As the child develops, positive symptoms such as hallucinations and delusions emerge before age 13.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Childhood-onset schizophrenia (COS), a very rare and severe chronic psychiatric condition, is defined by an onset of positive symptoms (delusions, hallucinations and disorganized speech or behavior) before the age of 13."
+        }
+      ]
+    },
+    {
+      "text": "The condition is a more severe and chronic form of the adult onset illness.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Childhood onset schizophrenia (COS), with onset of psychosis before age 13, is a rare form of schizophrenia that represents a more severe and chronic form of the adult onset illness."
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "text": "Before age 13: Onset of positive symptoms such as delusions, hallucinations, and disorganized speech or behavior.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Childhood-onset schizophrenia (COS), a very rare and severe chronic psychiatric condition, is defined by an onset of positive symptoms (delusions, hallucinations and disorganized speech or behavior) before the age of 13."
+        }
+      ],
+      "age": "Before age 13",
+      "title": "Onset of psychosis"
+    },
+    {
+      "text": "Progressive loss of gray matter volume and cortical thinning, along with ventricular enlargement, are observed on brain imaging.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Studies of COS to date reveal progressive loss of gray matter volume and cortical thinning, ventricular enlargement, progressive decline in cerebellar volume and a significant but fixed deficit in hippocampal volume."
+        }
+      ],
+      "age": "Childhood and adolescence",
+      "title": "Brain changes"
+    },
+    {
+      "text": "Throughout the course: Major cognitive impairments are present before and after the onset of psychosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "COS is characterized by major cognitive impairments, both before the onset of the disease and throughout its course."
+        }
+      ],
+      "age": "Throughout the course",
+      "title": "Cognitive impairments"
+    }
+  ],
+  "body": [
+    {
+      "text": "Progressive loss of gray matter volume, cortical thinning, ventricular enlargement, and decline in cerebellar volume are observed. There is also a fixed deficit in hippocampal volume and slower white matter growth.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Studies of COS to date reveal progressive loss of gray matter volume and cortical thinning, ventricular enlargement, progressive decline in cerebellar volume and a significant but fixed deficit in hippocampal volume. COS is also associated with a slower rate of white matter growth and disrupted local connectivity strength."
+        }
+      ],
+      "part": "Brain",
+      "name": "Brain abnormalities"
+    },
+    {
+      "text": "Significant deficits in IQ and attention are observed in childhood-onset schizophrenia.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "COS shows neurocognitive dysfunction in IQ with mean scores ranging from one to two standard deviation lower than normative data. Attentional deficits are observed with longer reaction time, more errors of omission and commission and slower processing speed than controls."
+        }
+      ],
+      "part": "Cognition",
+      "name": "Cognitive deficits"
+    },
+    {
+      "text": "Psychosis is very frequent. Hallucinations and autistic behavior are frequent.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Psychosis: Very frequent (99-80%). Autistic behavior: Frequent (79-30%). Hallucinations: Frequent (79-30%)."
+        }
+      ],
+      "part": "Behavior",
+      "name": "Psychotic and behavioral symptoms"
+    }
+  ],
+  "checks": [],
+  "diagnosis": [
+    {
+      "text": "Diagnosis is based on the presence of positive symptoms, such as delusions and hallucinations, before age 13. However, hallucinations are not uncommon in healthy children or those with other psychiatric illnesses, so diagnosis should not be based on these alone.",
+      "evidence": [
+        {
+          "src": "S2",
+          "quote": "Positive symptoms in children are necessary for the diagnosis, and hallucinations are more often multimodal. In healthy children and children with a variety of other psychiatric illnesses, hallucinations are not uncommon and diagnosis should not be based on these alone."
+        },
+        {
+          "src": "S5",
+          "quote": "Childhood-onset schizophrenia (COS), a very rare and severe chronic psychiatric condition, is defined by an onset of positive symptoms (delusions, hallucinations and disorganized speech or behavior) before the age of 13."
+        }
+      ]
+    },
+    {
+      "text": "Differentiation from autism spectrum disorder is complex. The condition is often associated with other disorders.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The differential diagnosis with the autistic spectrum disorder is also complex. Finally, other disorders are associated in the majority of the cases."
+        }
+      ]
+    },
+    {
+      "text": "Genetic testing may be used to screen for 22q11.2 Deletion Syndrome in patients with specific brain findings.",
+      "evidence": [
+        {
+          "src": "S10",
+          "quote": "We suggest that patients with Hippocampal Malrotation and Childhood Onset Schizophrenia, should have a chromosomal microarray performed to screen for 22q11.2 Deletion Syndrome."
+        }
+      ]
+    }
+  ],
+  "alike": [
+    {
+      "text": "The differential diagnosis with autism spectrum disorder is complex.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The differential diagnosis with the autistic spectrum disorder is also complex."
+        }
+      ],
+      "name": "Autism spectrum disorder"
+    },
+    {
+      "text": "Some psychotic signs in children can be passing or representative of anxious or depressive disorders, making it difficult to distinguish from COS.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "The differential diagnosis is difficult because some psychotic signs can be passing or be representative of an anxious or depressive disorder."
+        }
+      ],
+      "name": "Anxious or depressive disorders"
+    },
+    {
+      "text": "In most cases, childhood-onset schizophrenia is linked with other health conditions.",
+      "evidence": [
+        {
+          "src": "S9",
+          "quote": "Finally, other disorders are associated in the majority of the cases."
+        }
+      ],
+      "name": "Other disorders"
+    }
+  ],
+  "treatments": [
+    {
+      "text": "In a 6-week double-blind trial in children and adolescents whose schizophrenia had not responded to other treatment, clozapine was better than haloperidol on all measures of psychosis. The authors concluded it was strikingly better for both positive and negative symptoms. One third of the group later stopped taking it.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Results Clozapine was superior to haloperidol on all measures of psychosis (P = .04-.002)."
+        },
+        {
+          "src": "S11",
+          "quote": "Conclusions Clozapine has striking superiority for positive and negative symptoms in treatment-refractory childhood-onset schizophrenia."
+        },
+        {
+          "src": "S11",
+          "quote": "To date, one third of the group has discontinued using clozapine."
+        }
+      ],
+      "name": "Clozapine",
+      "use": "Schizophrenia that has not responded to other medicines",
+      "watch": "One third of the trial group later stopped taking it",
+      "standing": "In use"
+    },
+    {
+      "text": "Olanzapine is used for childhood-onset schizophrenia. It has shown some efficacy in reducing symptoms, but its profile of clinical improvement is less consistent compared to clozapine. Initial sedation is a common side effect.",
+      "evidence": [
+        {
+          "src": "S12",
+          "quote": "Clozapine was associated with a significant reduction in all outcome measures, whereas olanzapine showed a less consistent profile of clinical improvement."
+        },
+        {
+          "src": "S24",
+          "quote": "Initial sedation was the most common side effect observed."
+        }
+      ],
+      "name": "Olanzapine",
+      "use": "Childhood-onset schizophrenia",
+      "watch": "Initial sedation",
+      "standing": "In use"
+    },
+    {
+      "text": "Risperidone is an antipsychotic medication that has been compared to olanzapine in the treatment of childhood-onset schizophrenia. Both medications appear to be efficacious, with a slight nonsignificant advantage of olanzapine in the dropout rate.",
+      "evidence": [
+        {
+          "src": "S22",
+          "quote": "Our open-label, small-scale comparative study suggests that both risperidone and olanzapine appear to be efficacious antipsychotic medications in COS, with a slight nonsignificant advantage of olanzapine in the dropout rate."
+        }
+      ],
+      "name": "Risperidone",
+      "use": "Childhood-onset schizophrenia",
+      "watch": "",
+      "standing": "In trials"
+    },
+    {
+      "text": "Haloperidol is an antipsychotic that has been used in the treatment of childhood-onset schizophrenia. It is less effective than clozapine in reducing psychotic symptoms.",
+      "evidence": [
+        {
+          "src": "S11",
+          "quote": "Clozapine was superior to haloperidol on all measures of psychosis (P = .04-.002)."
+        }
+      ],
+      "name": "Haloperidol",
+      "use": "Childhood-onset schizophrenia",
+      "watch": "",
+      "standing": "In use"
+    },
+    {
+      "text": "Transcranial direct current stimulation (tDCS) has been studied for its tolerability in childhood-onset schizophrenia. A study found that tDCS was well tolerated with no serious adverse events.",
+      "evidence": [
+        {
+          "src": "S15",
+          "quote": "tDCS was well tolerated in the COS population with no serious adverse events occurring during the study."
+        }
+      ],
+      "name": "Transcranial direct current stimulation",
+      "use": "Tolerability study in childhood-onset schizophrenia",
+      "watch": "",
+      "standing": "In trials"
+    }
+  ],
+  "family": [
+    {
+      "text": "Childhood-onset schizophrenia has a multigenic/multifactorial inheritance pattern. There is evidence of greater familial aggregation of schizophrenia spectrum disorders compared to adult-onset schizophrenia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Inheritance: Multigenic/multifactorial."
+        },
+        {
+          "src": "S6",
+          "quote": "Extant literature suggests that COS is a rare variant of AOS involving greater familial aggregation of schizophrenia spectrum disorders and a potentially higher occurrence of pathogenic copy number variants."
+        }
+      ],
+      "q": "What is the inheritance pattern?"
+    },
+    {
+      "text": "Genetic research has found specific changes in DNA linked to schizophrenia that starts in childhood. These changes include extra or missing pieces of DNA, known as copy number variations. Over 90% of the extra or missing DNA pieces seen in this childhood form of schizophrenia are also seen in autism spectrum disorder. This suggests the two conditions may share some genetic roots.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "More than 90% of CNVs involved in COS are also involved in ASD, supporting the idea that there may be genetic overlap between these disorders."
+        }
+      ],
+      "q": "Are there specific genetic risk factors?"
+    },
+    {
+      "text": "Non-psychotic siblings of people with childhood-onset schizophrenia share many brain abnormalities, including decreased cortical thickness and disrupted white matter growth, but these abnormalities normalize with age.",
+      "evidence": [
+        {
+          "src": "S3",
+          "quote": "Sibling studies indicate that non-psychotic siblings of COS patients share many of these brain abnormalities, including decreased cortical thickness and disrupted white matter growth, yet these abnormalities normalize with age."
+        }
+      ],
+      "q": "What about siblings?"
+    }
+  ],
+  "living": [
+    {
+      "text": "Cognitive impairments are often present before the onset of psychosis.",
+      "evidence": [
+        {
+          "src": "S8",
+          "quote": "COS is characterized by major cognitive impairments, both before the onset of the disease and throughout its course."
+        }
+      ],
+      "title": "School"
+    },
+    {
+      "text": "Diminishment of social interactions is a frequent symptom of childhood-onset schizophrenia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Diminishment of social interactions: Frequent (79-30%)."
+        }
+      ],
+      "title": "Social interactions"
+    },
+    {
+      "text": "Depression and suicidal ideation are occasional symptoms of childhood-onset schizophrenia.",
+      "evidence": [
+        {
+          "src": "S1",
+          "quote": "Depression: Occasional (29-5%)."
+        },
+        {
+          "src": "S1",
+          "quote": "Suicidal ideation: Occasional (29-5%)."
+        }
+      ],
+      "title": "Mental health"
+    }
+  ],
+  "differ": [
+    {
+      "q": "Is there a significant difference in IQ scores between childhood-onset schizophrenia and adult-onset schizophrenia?",
+      "a": {
+        "text": "Some studies found that IQ scores in childhood-onset schizophrenia are significantly lower than in adolescent and adult-onset schizophrenia.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "COS' FSIQ scores were significantly lower than adolescent (AdOS) and adult-onset schizophrenia (AOS) patients."
+          }
+        ]
+      },
+      "b": {
+        "text": "Other studies found no significant difference in IQ scores between childhood-onset schizophrenia, adolescent, and adult-onset schizophrenia groups.",
+        "evidence": [
+          {
+            "src": "S8",
+            "quote": "found no significant difference in FSIQ scores between COS, adolescent and adult schizophrenia groups ( p = .523 three groups, p = .699 between COS and AdOS FSIQ and p = .913 between COS and AOS)."
+          }
+        ]
+      }
+    }
+  ],
+  "ask": [
+    {
+      "when": "Diagnosis",
+      "qs": [
+        "What specific symptoms led to the diagnosis of childhood-onset schizophrenia?",
+        "How was the diagnosis differentiated from other conditions, such as autism spectrum disorder?",
+        "What tests or assessments were used to confirm the diagnosis?"
+      ]
+    },
+    {
+      "when": "Treatment",
+      "qs": [
+        "What are the goals of the current treatment plan?",
+        "What side effects should we watch for with the prescribed medication?",
+        "How will the treatment be monitored and adjusted over time?"
+      ]
+    },
+    {
+      "when": "Family and Support",
+      "qs": [
+        "What support services are available for our family?",
+        "How can we help our child manage their symptoms at home and school?",
+        "What resources are available for learning more about childhood-onset schizophrenia?"
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "Early neurodevelopmental deviations are thought to be mediated by poorly understood genetic risk factors.",
+      "evidence": [
+        {
+          "src": "S4",
+          "quote": "Early neurodevelopmental deviations in COS are thought to be significantly mediated through poorly understood genetic risk factors that may also predispose to long-term outcome."
+        }
+      ]
+    },
+    {
+      "text": "Genetic information does not yet help doctors much in treating childhood-onset schizophrenia. However, finding the shared biological routes that risk genes use to affect the brain could lead to new treatments in the future.",
+      "evidence": [
+        {
+          "src": "S6",
+          "quote": "The direct utility of genetics to clinical practice for COS is currently limited; however, identifying common pathways through which risk genes affect brain function offers promise for novel interventions."
+        }
+      ]
+    },
+    {
+      "text": "We probably do not yet know all the genetic changes linked to childhood-onset schizophrenia. The cause of the disease might also involve a mix of different genetic changes, such as multiple extra or missing DNA pieces, or a combination of these and single letter changes. It could also be linked to brain damage acquired early in life, such as from infection, lack of oxygen, or trauma in early childhood.",
+      "evidence": [
+        {
+          "src": "S5",
+          "quote": "Different mutations associated with COS are probably still unknown, and pathogenesis might also be explained by the association of different genetic variations (two or more CNVs or CNVs and SNVs) as well as association with early acquired brain lesions such as infection, hypoxia, or early childhood trauma."
+        }
+      ]
+    }
+  ]
+}

@@ -15,6 +15,8 @@ const RESULT_FILES: Record<string, string[]> = {
   "tnbc-residual": ["paper-results-tnbc-residual-2026-12.json", "paper-results-tnbc-perioperative-2026-12.json"],
   // Six of its results are the HER2-positive rows of the residual cancer burden papers, in the triple-negative file.
   "her2-residual": ["paper-results-her2-residual-2026-12.json", "paper-results-tnbc-residual-2026-12.json"],
+  // Two of its results are the hormone receptor-positive rows of the residual cancer burden papers, in the same file.
+  "hr-positive-cdk46": ["paper-results-hr-positive-cdk46-2026-12.json", "paper-results-tnbc-residual-2026-12.json"],
 };
 
 /**

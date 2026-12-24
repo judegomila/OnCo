@@ -4,6 +4,7 @@ import {
   type DecisionModel,
 } from "@/lib/reasoning/schemas";
 import { her2Residual } from "./her2-residual";
+import { hrPositiveCdk46 } from "./hr-positive-cdk46";
 import { tnbcResidual } from "./tnbc-residual";
 
 /**
@@ -22,6 +23,7 @@ import { tnbcResidual } from "./tnbc-residual";
 const rawSlices = [
   ["tnbc-residual", tnbcResidual],
   ["her2-residual", her2Residual],
+  ["hr-positive-cdk46", hrPositiveCdk46],
 ] as const;
 
 // An area holds no field the schema does not know.

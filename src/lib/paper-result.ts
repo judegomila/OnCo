@@ -1,4 +1,7 @@
 import { z } from "zod";
+import { timeVaryingRatioModel } from "./effect-time";
+
+export { effectTimeText, timeVaryingRatioModel, type EffectTime } from "./effect-time";
 
 const label = z.string().min(1);
 const entityId = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "ids are kebab-case");
@@ -9,7 +12,7 @@ const notReached = z.literal("not-reached");
 const notEstimable = z.literal("not-estimable");
 
 /**
- * The sentence(s) a result was read from, verbatim. Every number in the result must appear here.
+ * The result verbatim. Every number must appear here or in a quoted context.
  * `location` names where in the article the text sits when that is not plain prose: "Table 2", "Figure 3 legend",
  * "Supplementary Table S4". A result read from a figure's bars or curves, not its printed numbers, has no source.
  */
@@ -20,9 +23,20 @@ const source = z.strictObject({
   url: z.httpUrl().optional(),
   /** Set when the cited source prints decimals with a comma, such as 117,88. */
   decimalSeparator: z.literal(",").optional(),
+  /** Verbatim arm headings for a detached table row, with pipes between columns and empty cells preserved. */
+  tableHeader: label.max(700).optional(),
   /** Up to 700 characters of prose; a table row block may run to 4,000 when `location` names the table. */
   text: label.max(4000),
 }).refine(s => s.text.length <= 700 || s.location !== undefined, "Text over 700 characters must name its table in location");
+
+const quotedSource = {
+  source,
+  /** A separately checked run of column headings, even when the result itself is in prose. */
+  contextHeader: z.strictObject({
+    location: label.regex(/^(?:extended\s+data\s+)?table\s+\d+[a-z]?\b/i, "Name the numbered table"),
+    text: label.max(700).regex(/[^|\s]/, "Quote the header cells"),
+  }).optional(),
+};
 
 /**
  * A second verbatim span for the numbers that describe the analysis rather than the result: follow-up, doses, the
@@ -61,13 +75,13 @@ const groupBasis = z.enum(GROUP_BASES);
 const analysis = z.enum(["primary", "co-primary", "secondary", "exploratory", "post-hoc", "interim"]);
 
 /** Which patients the analysis counts, when the publication names the set. */
-const analysisSet = z.enum(["intention-to-treat", "modified-intention-to-treat", "per-protocol", "as-treated", "safety", "evaluable"]);
+export const analysisSet = z.enum(["intention-to-treat", "modified-intention-to-treat", "per-protocol", "as-treated", "safety", "evaluable"]);
 
 /**
  * What one observation is. Results default to patients; preclinical and molecular papers count other things, and a
  * proportion of mice, peptides or one-megabase segments is not a proportion of patients.
  */
-export const ANALYSIS_UNITS = ["patients", "tumours", "lesions", "specimens", "animals", "cell-lines", "cells", "clones", "variants", "peptides", "donors", "cell-products", "genomic-segments", "features", "regions", "spots", "tissue-area"] as const;
+export const ANALYSIS_UNITS = ["patients", "studies", "stakeholders", "tumours", "lesions", "specimens", "animals", "cell-lines", "cells", "clones", "variants", "peptides", "donors", "cell-products", "genomic-segments", "features", "regions", "spots", "tissue-area"] as const;
 const unit = z.enum(ANALYSIS_UNITS);
 
 /** Spatial tissue compartments when a pathology or spatial-omics marker is measured separately by region. */
@@ -98,14 +112,24 @@ const interval = <T extends z.ZodType>(bound: T) => z.strictObject({
   upper: bound,
 });
 const numericInterval = interval(z.number()).refine(ci => ci.lower <= ci.upper, "Reversed confidence interval");
-const percentInterval = interval(percent).refine(ci => ci.lower >= 0 && ci.lower <= ci.upper, "Invalid percent interval");
+/**
+ * The scale an interval's bounds are printed on, when it differs from the scale of the estimate beside them.
+ * "45.9%, 95% CI 0.38 to 0.54" is a percentage with proportion-scale bounds: `{ lower: 0.38, upper: 0.54, scale:
+ * "proportion" }`. A proportion of 0.459 printed with "95% CI 38% to 54%" takes `scale: "percent"`. Absent means the
+ * bounds are on the estimate's own scale. Bounds are kept as printed and never converted. Version 2 reads this as
+ * `Interval.scale` (docs/proposals/paper-result-schema-v2-reconciled.md, "Interval scale").
+ */
+export const INTERVAL_SCALES = ["percent", "proportion"] as const;
+const percentInterval = interval(percent).extend({ scale: z.enum(INTERVAL_SCALES).optional() })
+  .refine(ci => ci.lower >= 0 && ci.lower <= ci.upper, "Invalid percent interval")
+  .refine(ci => ci.scale !== "proportion" || ci.upper <= 1, "Proportion-scale bounds lie between 0 and 1");
 const probabilityInterval = interval(probability).refine(ci => ci.lower >= 0 && ci.lower <= ci.upper, "Invalid probability interval");
 
 const hypothesisTestFields = z.strictObject({
   /** Omit when the publication reports a false discovery rate or evaluates non-inferiority using a confidence bound. */
   pValue: probability.optional(),
-  /** Preserve the direction of a printed bound, such as P < 0.001 or P > 0.1. */
-  relation: z.enum(["equal", "less-than", "greater-than"]).optional(),
+  /** Preserve both the direction and inclusivity of a printed bound. */
+  relation: z.enum(["equal", "less-than", "less-than-or-equal", "greater-than", "greater-than-or-equal"]).optional(),
   /** The prespecified significance boundary, when the publication states one. */
   prespecifiedAlpha: probability.optional(),
   sidedness: z.enum(["one-sided", "two-sided"]).optional(),
@@ -120,6 +144,10 @@ const hypothesisTestFields = z.strictObject({
   /** Scale of the non-inferiority or equivalence margin. */
   marginScale: z.enum(["percentage-points", "hazard-ratio", "odds-ratio", "risk-difference", "ratio", "difference"]).optional(),
 });
+export const pValueOperator = {
+  equal: "=", "less-than": "<", "less-than-or-equal": "≤", "greater-than": ">", "greater-than-or-equal": "≥",
+} as const satisfies Record<NonNullable<z.infer<typeof hypothesisTestFields>["relation"]>, string>;
+
 const hasTestProbability = (test: z.infer<typeof hypothesisTestFields>) =>
   test.pValue !== undefined || test.falseDiscoveryRate !== undefined;
 const hypothesisTest = hypothesisTestFields.refine(hasTestProbability, "A test needs a p-value or a false discovery rate");
@@ -180,6 +208,14 @@ const subgroup = z.strictObject({
   basis: groupBasis,
   /** Whether the publication says the subgroup was planned before the data were seen. */
   prespecified: z.boolean().optional(),
+  /**
+   * When membership of the subgroup was fixed relative to randomization: a stratum measured at baseline (PD-L1, MGMT,
+   * residual disease before an adjuvant trial randomized) was formed before it; a class reached on treatment (pCR or
+   * RCB after randomized neoadjuvant therapy, a response, the treatment actually received) after it. Arms compared
+   * within a group formed after randomization are not protected by it, and a clock started before the group was formed
+   * counts time in which membership was not yet possible (src/lib/reasoning `post-randomization`, `immortal-time`).
+   */
+  formedAt: z.enum(["before-randomization", "after-randomization"]).optional(),
   /**
    * The larger population this subgroup lies inside, when results are reported for both: PD-L1 CPS of 10 or more
    * inside CPS of 1 or more, patients enrolled in Asia inside the global trial. The two results share patients, so
@@ -277,7 +313,7 @@ const maturity = z.strictObject({
  * Comparability, adjustment, co-intervention, clustering and confounding context for a result, as stated in the
  * publication.
  */
-const comparisonContext = z.strictObject({
+export const comparisonContext = z.strictObject({
   comparatorKind: z.enum(["concurrent-randomized", "concurrent-nonrandomized", "historical", "mixed-era", "external"]).optional(),
   adjustment: z.strictObject({
     status: z.enum(["adjusted", "matched", "weighted", "unadjusted"]),
@@ -336,6 +372,14 @@ const clustering = z.strictObject({
 const validation = z.enum(["apparent", "cross-validated", "bootstrap", "held-out", "external"]);
 
 /** The regression or longitudinal model behind an estimate or test, and the covariates the publication lists for it. */
+const duration = z.strictObject({ value: z.number().positive(), unit: timeUnit });
+/** See `effectTime` on a relative effect. A moment, or a stretch of follow-up open at either end. */
+const effectTime = z.union([
+  z.strictObject({ at: duration }),
+  z.strictObject({ from: duration.optional(), until: duration.optional() })
+    .refine(p => p.from !== undefined || p.until !== undefined, "A period needs a start or an end")
+    .refine(p => !p.from || !p.until || p.from.unit !== p.until.unit || p.from.value < p.until.value, "A period ends after it starts"),
+]);
 const regressionModel = z.strictObject({
   /** Statistical model family. */
   type: z.enum(["cox", "logistic", "fine-gray", "linear", "longitudinal", "other"]),
@@ -357,7 +401,47 @@ const perturbation = z.strictObject({
   detail: label.optional(),
 });
 
+/**
+ * When the clock starts for a time-to-event result or a landmark rate. KEYNOTE-522 counts event-free survival from
+ * randomization, before eight months of neoadjuvant treatment; CREATE-X counts from enrolment after surgery. A 3-year
+ * rate from one origin is not a 3-year rate from the other, and an argument that moves a number between them must say so
+ * (src/lib/reasoning).
+ */
+export const TIME_ORIGINS = [
+  "randomization", "registration", "surgery", "start-of-neoadjuvant-therapy", "end-of-neoadjuvant-therapy", "start-of-adjuvant-therapy", "diagnosis",
+  "sample-collection", "not-stated",
+  // SINS counts from treatment initiation. The Dutch topical trial describes post-treatment follow-up.
+  "start-of-treatment", "post-treatment",
+  // Duration of response can start at the first documented complete or partial response.
+  "first-response",
+  // AMETHISTA (PMID 39874903) measures post-progression survival from first disease progression.
+  "first-progression",
+  // Gallbladder polyp follow-up starts with the scan, before any cancer diagnosis.
+  "index-ultrasound",
+  // I-SPY 2 measures recurrence from treatment consent (PMID 40849380).
+  "treatment-consent",
+  // HD18/HD21 (PMID 42379221) start the PFS landmark models at PET-2.
+  "pet-after-two-cycles",
+  // Population risk starting at age zero and post-sequencing survival use distinct clocks.
+  // An age cutoff alone does not identify the lower bound of a conditional risk.
+  "birth", "sequencing",
+] as const;
+
 const clinical = {
+  /**
+   * A stable name other records cite this result by, unique across every batch: trial or study, endpoint, population,
+   * as `keynote-522-efs-36m-itt`. Set where an argument (src/data/reasoning) cites the result.
+   */
+  id: entityId.optional(),
+  timeOrigin: z.enum(TIME_ORIGINS).optional(),
+  /**
+   * The patients the result counts, named so two results drawn from the same people are recognisable
+   * (`keynote-522-itt`, `keynote-522-residual-disease`). The cohort registry in src/data/reasoning says which cohort
+   * lies inside which; results from one cohort are not independent confirmation of each other.
+   */
+  cohort: entityId.optional(),
+  /** The id of an earlier result for the same comparison that this later data cut replaces. */
+  supersedes: entityId.optional(),
   endpoint: label,
   /** The publication's own definition, when it states one: "ypT0/is ypN0", "RECIST 1.1", "from randomization to recurrence or death". */
   endpointDefinition: label.optional(),
@@ -372,6 +456,13 @@ const clinical = {
   subgroup: subgroup.optional(),
   analysis: analysis.optional(),
   analysisSet: analysisSet.optional(),
+  /**
+   * How the comparison was estimated, when it departs from analysing people as randomized: a per-protocol estimate, or
+   * a model that re-weights or re-times the people who crossed over (inverse probability of censoring weights, a
+   * rank-preserving structural failure time model, a two-stage estimator). A crossover-adjusted estimate answers what
+   * would have happened without crossover, under the model's assumptions; it is not the randomized comparison.
+   */
+  analysisMethod: z.enum(["itt", "per-protocol", "ipcw", "rpsft", "two-stage"]).optional(),
   validation: validation.optional(),
   hypothesisTest: hypothesisTest.optional(),
   /** How many patients (or units) this result analysed, when it is not the whole population label. */
@@ -390,7 +481,7 @@ const clinical = {
   replicates: replicates.optional(),
   ...assayContext,
   perturbation: z.array(perturbation).min(1).optional(),
-  source,
+  ...quotedSource,
   context: context.optional(),
   sourceConflict: sourceConflict.optional(),
   /** The authors’ significance wording when a numeric test result is unavailable. */
@@ -452,6 +543,23 @@ const continuousValue = z.strictObject({
   .refine(v => v.relation === undefined || v.value !== undefined, "A bound qualifies a value");
 
 /** Distinguish what was counted, estimated, stated or measured, and cite the document that reports it. */
+/**
+ * True when an interval marks its printed scale as the scale its estimate already has. The estimate beside it is a
+ * proportion when its object holds `proportion`, `auroc` or `auprc`, and a percentage otherwise (a percent, a
+ * percentage range, an estimated percent, or the share counts imply).
+ */
+function intervalScaleRepeats(value: unknown): boolean {
+  if (Array.isArray(value)) return value.some(intervalScaleRepeats);
+  if (!value || typeof value !== "object") return false;
+  const o = value as Record<string, unknown>;
+  const estimate = [o.proportion, o.auroc, o.auprc].some(v => typeof v === "number") ? "proportion" : "percent";
+  for (const key of ["confidenceInterval", "credibleInterval"]) {
+    const ci = o[key] as { scale?: string } | undefined;
+    if (ci?.scale === estimate) return true;
+  }
+  return Object.entries(o).some(([k, v]) => k !== "source" && k !== "context" && intervalScaleRepeats(v));
+}
+
 export const PaperResultSchema = z.discriminatedUnion("kind", [
   /** Both numerator and denominator are stated. */
   z.strictObject({
@@ -461,6 +569,8 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
       group: label,
       numerator: count,
       denominator: z.number().int().positive(),
+      /** The percentage the publication prints beside the counts, kept as printed. Never computed from the counts. */
+      percent: percent.optional(),
       confidenceInterval: percentInterval.optional(),
     }).refine(g => g.numerator <= g.denominator, "Numerator exceeds denominator")),
     difference: difference.optional(),
@@ -479,7 +589,7 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
       denominator: z.number().int().positive().optional(),
       confidenceInterval: percentInterval.optional(),
     })
-      .refine(g => (g.percent === undefined) !== (g.percentRange === undefined), "Give a percentage or a percentage range")
+      .refine(g => (g.percent === undefined) !== (g.percentRange === undefined), "Give a printed percent or percentRange. For counts alone (even one of one), use observed-proportion without inferring a percentage.")
       .refine(g => g.numerator === undefined || g.denominator === undefined || g.numerator <= g.denominator, "Numerator exceeds denominator")),
     difference: difference.optional(),
   }).refine(groupCountMatchesBasis, GROUP_COUNT_MESSAGE),
@@ -526,7 +636,8 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
     })
       .refine(g => (g.percent === undefined) !== (g.proportion === undefined), "Give the rate as a percent or as a proportion, as printed")
       .refine(g => g.percent !== "not-estimable" || g.confidenceInterval === undefined, "A not-estimable rate has no confidence interval")
-      .refine(g => g.proportion === undefined || !g.confidenceInterval || (g.confidenceInterval.upper <= 1), "A proportion takes proportion bounds")),
+      .refine(g => g.proportion === undefined || !g.confidenceInterval || g.confidenceInterval.upper <= 1 || ("scale" in g.confidenceInterval && g.confidenceInterval.scale === "percent"),
+        "A proportion takes proportion bounds, unless they are printed as percents (scale: percent)")),
     difference: difference.optional(),
   })
     .refine(r => !r.hypothesisTest || hasTestProbability(r.hypothesisTest) || r.difference?.confidenceInterval || r.difference?.confidenceBound,
@@ -582,6 +693,8 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
     /** "risk-ratio" is a ratio of proportions (relative risk), which a publication may report beside or instead of odds. "rate-ratio" is a ratio of rates per person-time. */
     measure: z.enum(["hazard-ratio", "odds-ratio", "risk-ratio", "rate-ratio"]),
     ...clinical,
+    // REFLECT and HIMALAYA report non-inferiority by the upper confidence limit alone.
+    hypothesisTest: intervalHypothesisTest.optional(),
     group: label.optional(),
     /** "not-stated" when the publication gives a ratio without naming its comparator. */
     referenceGroup: label.optional(),
@@ -595,6 +708,27 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
     adjustment: z.enum(["adjusted", "unadjusted"]).optional(),
     /** The model and the covariates the publication lists for it. */
     model: regressionModel.optional(),
+    /**
+     * Whether a hazard ratio's proportional-hazards assumption held, as the publication reports it: "non-proportional"
+     * when it says the assumption was violated or the curves crossed, so that one ratio averages an effect that changed
+     * over time; "not-assessed" when it says it did not check. Omitted when the publication says nothing.
+     * Set for the population and analysis the publication names, never carried to a neighbouring one. Where the
+     * publication answers a failed test by printing ratios for separate times, each carries `effectTime` as well.
+     */
+    hazards: z.enum(["proportional", "non-proportional", "not-assessed"]).optional(),
+    /**
+     * The part of follow-up a ratio belongs to, when the publication prints it for one time or one period and not for
+     * the whole follow-up. Counted from `timeOrigin`. Absent means the ratio covers the follow-up analysed.
+     *
+     * `at`: the ratio of the hazards at that moment, as a flexible parametric model prints "HR at 2 years". It is not
+     * the effect accumulated up to that time and says nothing of another time: POSH prints 0.59 at 2 years and 2.12 at
+     * 10 for one comparison. `from` and `until`: a ratio fitted to one stretch of follow-up, as PARADIGM prints one
+     * for the first 28 months and another after.
+     *
+     * Not for a ratio whose endpoint is merely named with a horizon ("5-year overall survival" from one Cox model),
+     * nor for an odds or risk ratio of an outcome measured at a time. Those keep the time in `endpoint`.
+     */
+    effectTime: effectTime.optional(),
     /** Zero is a real estimate when a group had no events, as an odds ratio of 0.00 (0.00 to 1.04) shows. */
     estimate: z.number().nonnegative(),
     confidenceInterval: numericInterval.optional(),
@@ -609,10 +743,19 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
     posteriorProbability: z.strictObject({ statement: label, probability }).optional(),
   })
     .refine(r => r.confidenceInterval || r.confidenceBound || r.credibleInterval || r.hypothesisTest, "A ratio needs a confidence or credible interval, a one-sided bound, or a hypothesis test")
+    .refine(r => !r.hypothesisTest || hasTestProbability(r.hypothesisTest) ||
+      ((r.confidenceInterval || r.confidenceBound) && (r.hypothesisTest.marginScale === r.measure || r.hypothesisTest.marginScale === "ratio")),
+      "A ratio margin without a p-value needs a confidence interval or bound on the same scale")
     .refine(r => !(r.confidenceInterval && r.confidenceBound), "Give a two-sided interval or a one-sided bound, not both")
     .refine(r => (r.perUnit === undefined) === (r.group !== undefined && r.referenceGroup !== undefined),
-      "A ratio compares a group with a reference group, or is per unit of a continuous predictor, not both")
-    .refine(r => r.model === undefined || r.adjustment !== "unadjusted" || !r.model.covariates, "An unadjusted ratio has no covariates"),
+      "For a comparison give group and referenceGroup. For a continuous predictor give perUnit and omit both group fields.")
+    .refine(r => r.model === undefined || r.adjustment !== "unadjusted" || !r.model.covariates, "An unadjusted ratio has no covariates")
+    .refine(r => r.hazards === undefined || r.measure === "hazard-ratio", "Proportional hazards is an assumption of a hazard ratio")
+    .refine(r => r.effectTime === undefined || r.measure === "hazard-ratio" || (r.measure === "rate-ratio" && !("at" in r.effectTime)),
+      "Only a hazard ratio is read at one time and only a hazard or rate ratio covers one period; an odds or risk ratio names the time in its endpoint")
+    .refine(r => r.effectTime === undefined || r.hazards !== "proportional", "Under proportional hazards one ratio holds throughout follow-up, so it has no time of its own")
+    .refine(r => r.effectTime !== undefined || r.measure !== "hazard-ratio" || !timeVaryingRatioModel(r.model?.name),
+      "A hazard ratio from a model whose ratio changes over time needs the time or period it belongs to (effectTime)"),
   /** A cohort's observed deaths or diagnoses divided by the expected count from a standard population. */
   z.strictObject({
     kind: z.literal("standardised-ratio"),
@@ -731,7 +874,7 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
     ...assayContext,
     /** Adjustment for multiple association tests, when reported. */
     multiplicity: multiplicity.optional(),
-    source,
+    ...quotedSource,
     context: context.optional(),
     sourceConflict: sourceConflict.optional(),
   })
@@ -775,18 +918,22 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
       denominator: z.number().int().positive().optional(),
       /** Bounds on the same scale as the estimate. */
       confidenceInterval: z.union([percentInterval, probabilityInterval]).optional(),
-      /** Some figures print a percentage estimate with its confidence interval on the proportion scale. */
+      /**
+       * Some figures print a percentage estimate with its confidence interval on the proportion scale. The older spelling
+       * of `confidenceInterval` with `scale: "proportion"`, which new readings use; both mean the same.
+       */
       confidenceIntervalProportion: probabilityInterval.optional(),
     })
       .refine(m => [m.percent, m.proportion, m.percentRange].filter(v => v !== undefined).length === 1, "Give the measure as a percent, a proportion or a percent range, as printed")
-      .refine(m => m.proportion === undefined || !m.confidenceInterval || m.confidenceInterval.upper <= 1, "A proportion takes proportion bounds")
-      .refine(m => m.percent === undefined || m.percent <= 1 || !m.confidenceInterval || m.confidenceInterval.upper > 1,
-        "Use confidenceIntervalProportion for proportion-scale bounds beside a percentage estimate")
+      .refine(m => m.proportion === undefined || !m.confidenceInterval || m.confidenceInterval.upper <= 1 || ("scale" in m.confidenceInterval && m.confidenceInterval.scale === "percent"),
+        "A proportion takes proportion bounds, unless they are printed as percents (scale: percent)")
+      .refine(m => m.percent === undefined || m.percent <= 1 || !m.confidenceInterval || m.confidenceInterval.upper > 1 || ("scale" in m.confidenceInterval && m.confidenceInterval.scale === "proportion"),
+        "Mark proportion-scale bounds beside a percentage estimate with scale: proportion")
       .refine(m => m.confidenceIntervalProportion === undefined || (m.percent !== undefined && m.confidenceInterval === undefined), "A proportion-scale interval for a percentage estimate replaces the usual interval"))
       .min(1).refine(ms => new Set(ms.map(m => m.measure)).size === ms.length, "Each measure appears once"),
     ...assayContext,
     multiplicity: multiplicity.optional(),
-    source,
+    ...quotedSource,
     context: context.optional(),
     sourceConflict: sourceConflict.optional(),
   }),
@@ -832,7 +979,7 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
     hypothesisTest: hypothesisTest.optional(),
     ...assayContext,
     multiplicity: multiplicity.optional(),
-    source,
+    ...quotedSource,
     context: context.optional(),
     sourceConflict: sourceConflict.optional(),
   }).refine(r => r.metric === "auprc" || (r.auroc === undefined) !== (r.aurocPercent === undefined), "Give the discrimination as a proportion or a percent, as printed")
@@ -859,7 +1006,7 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
     }).refine(m => m.measure !== "observed-to-expected-ratio" || m.estimate >= 0,
       "An observed-to-expected ratio cannot be negative"))
       .min(1).refine(ms => new Set(ms.map(m => m.measure)).size === ms.length, "Each calibration measure appears once"),
-    source,
+    ...quotedSource,
     context: context.optional(),
   }),
   /**
@@ -891,7 +1038,7 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
       })
         .refine(c => c.n !== undefined || c.percent !== undefined, "A cell needs a count or a percent")).min(1),
     })).min(1),
-    source,
+    ...quotedSource,
     context: context.optional(),
     sourceConflict: sourceConflict.optional(),
   }).refine(r => r.events.every(e => e.counts.every(c => r.groups.some(g => g.group === c.group))), "Every count names one of the table's groups"),
@@ -925,7 +1072,7 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
     unit: label,
     confidenceInterval: numericInterval.optional(),
     replicates: replicates.optional(),
-    source,
+    ...quotedSource,
     context: context.optional(),
   }),
   z.strictObject({
@@ -937,7 +1084,7 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
     metric: z.enum(["lowest-observed", "mean-detection-threshold", "lod95", "limit-of-detection", "analytical-specificity"]),
     value: z.number().nonnegative(),
     unit: z.enum(["ppm", "percent"]),
-    source,
+    ...quotedSource,
   }),
   /**
    * Qualitative or semiquantitative assay readings by subject, sample or timepoint when a publication reports
@@ -958,7 +1105,7 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
       timepoint: label.optional(),
       value: label,
     })).min(1),
-    source,
+    ...quotedSource,
     context: context.optional(),
     sourceConflict: sourceConflict.optional(),
   }).refine(r => r.observations.every(o => r.scale.includes(o.value)), "Every observation value must appear in scale"),
@@ -1024,6 +1171,7 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
     ]).optional(),
     model: z.strictObject({
       type: label,
+      name: label.optional(),
       covariates: z.array(label).min(1).optional(),
     }).optional(),
   }).refine(r => r.groupBasis !== "single-group", "A score difference compares groups"),
@@ -1096,7 +1244,7 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
       /** Direction of association if the authors report one. */
       direction: label.optional(),
     }).refine(f => f.value !== undefined || f.rank !== undefined, "Give a printed value or rank for each feature")).min(1),
-    source,
+    ...quotedSource,
     context: context.optional(),
     sourceConflict: sourceConflict.optional(),
   }),
@@ -1135,7 +1283,7 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
       /** Whether the authors confirmed this feature in a follow-up assay. */
       validated: z.boolean().optional(),
     })).min(1).optional(),
-    source,
+    ...quotedSource,
     context: context.optional(),
     sourceConflict: sourceConflict.optional(),
   })
@@ -1173,7 +1321,7 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
       /** Inequality for the adjusted p-value, when reported as a bound. */
       adjustedPRelation: z.enum(["equal", "less-than"]).optional(),
     })).min(1),
-    source,
+    ...quotedSource,
     context: context.optional(),
   }),
   /**
@@ -1230,7 +1378,7 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
       .refine(p => p.detectable === undefined || p.evaluable === undefined || p.detectable <= p.evaluable,
         "Detectable count exceeds evaluable count")).min(1).optional(),
     intervention: z.array(intervention).min(1).optional(),
-    source,
+    ...quotedSource,
     context: context.optional(),
     sourceConflict: sourceConflict.optional(),
   })
@@ -1291,8 +1439,10 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
   })
     .refine(r => r.groupBasis !== "single-group", "An effect compares groups")
     .refine(r => r.hypothesisTest === undefined, "A claim backed by an interaction test is an interaction-test"),
-]).refine(r => !("statedSignificance" in r && r.statedSignificance && "hypothesisTest" in r && r.hypothesisTest),
-  "Use stated significance only when a numeric test result is unavailable")
+]).refine(r => !r.contextHeader || r.source.section === "full-text", "A table heading requires a full-text source")
+  .refine(r => !intervalScaleRepeats(r), "An interval's scale marks bounds printed on a different scale from their estimate; omit it when the two match")
+  .refine(r => !("statedSignificance" in r && r.statedSignificance && "hypothesisTest" in r && r.hypothesisTest),
+    "Use stated significance only when a numeric test result is unavailable")
   .refine(r => r.kind !== "effect-modification-claim" || r.statedSignificance === undefined,
     "Significance within a stratum belongs on the stratum result")
   .refine(r => r.kind !== "number-needed" || r.horizon !== undefined || r.followUp !== undefined,
@@ -1302,13 +1452,22 @@ export const PaperResultSchema = z.discriminatedUnion("kind", [
 export type PaperResult = z.infer<typeof PaperResultSchema>;
 export type PaperResultInput = z.input<typeof PaperResultSchema>;
 
+type NumberVisitor = (n: number, key: string, parent: string, row: Record<string, unknown>) => void;
+
+function visitNumbers(value: unknown, visit: NumberVisitor, key = "", parent = "", row: Record<string, unknown> = {}) {
+  if (typeof value === "number") visit(value, key, parent, row);
+  else if (Array.isArray(value)) value.forEach(v => visitNumbers(v, visit, key, parent, row));
+  else if (value && typeof value === "object") {
+    for (const [field, v] of Object.entries(value)) {
+      if (field === "source" || field === "context" || field === "contextHeader" || field === "sourceConflict" || field === "levelPercent") continue;
+      visitNumbers(v, visit, field, key, value as Record<string, unknown>);
+    }
+  }
+}
+
 /** Every number a result asserts, for checking against its source text. */
 export function resultNumbers(value: unknown, out: number[] = []): number[] {
-  if (typeof value === "number") out.push(value);
-  else if (Array.isArray(value)) value.forEach(v => resultNumbers(v, out));
-  else if (value && typeof value === "object") {
-    for (const [key, v] of Object.entries(value)) if (key !== "source" && key !== "context" && key !== "sourceConflict" && key !== "levelPercent") resultNumbers(v, out);
-  }
+  visitNumbers(value, n => out.push(n));
   return out;
 }
 
@@ -1328,9 +1487,10 @@ const ROMAN: Record<string, number> = { I: 1, II: 2, III: 3, IV: 4, V: 5 };
 export function numericText(text: string, decimalSeparator?: ","): string {
   const normalized = text
     // Some journals group thousands with a punctuation, thin or narrow space ("25 413"). Joined before NFKC turns it into a plain one.
-    .replace(/(?<=\d)[\u2008\u2009\u202f](?=\d{3}(?!\d))/g, "")
+    .replace(/(?<!\d[.,])\b\d{1,3}(?:[\u00a0\u2008\u2009\u202f]\d{3})+\b/g, n => n.replace(/\s/g, ""))
     .normalize("NFKC")
     .replace(/\bno (?=dose-limiting toxicities\b|serious adverse events or TLTs\b)/gi, "0 ")
+    .replace(/\babsence of (?=(?:reported )?(?:protocol-defined )?dose-limiting toxicities\b)/gi, "0 ")
     // Toxicity grades printed as Roman numerals: "grade III-IV", "grade III+".
     .replace(/\b(grades?\s+)(IV|I{1,3}|V)((?:\s*(?:-|–|to|or)\s*(?:IV|I{1,3}|V))?)(?![A-Za-z])/gi,
       (_, grade, low, rest) => grade + ROMAN[low.toUpperCase()] + rest.replace(/\b(?:IV|I{1,3}|V)\b/gi, (r: string) => String(ROMAN[r.toUpperCase()])))
@@ -1341,9 +1501,17 @@ export function numericText(text: string, decimalSeparator?: ","): string {
     .replace(/(^|[\s=(])-\s+(\d)/g, "$1-$2");
   const decimals = decimalSeparator === ","
     ? normalized.replace(/(\d)\.(?=\d{3}(?!\d))/g, "$1").replace(/(\d),(?=\d)/g, "$1.")
-    : normalized.replace(/(\d),(?=\d{3}(?!\d))/g, "$1");
+    : normalized
+      // Infer decimal commas only for short percentage fractions. Keep 1,000% as thousands.
+      .replace(/(?<!\d[.,])\b(\d+),(\d{1,2})%/g, "$1.$2%")
+      // A comma after a decimal fraction separates bounds ("0.1711,468.249").
+      .replace(/(?<![\d.])\d+(?:,\d{3})+(?!\d)/g, n => n.replaceAll(",", ""));
   return decimals
-    .replace(/(\d+(?:\.\d+)?)\s*(?:[x×]|\\?times)\s*10\s*\^?\s*\{?\s*(-{1,2})?\s*(\d+)\}?/g, (_, m, sign, e) => `${m} ${String(Number(`${m}e${sign ? "-" : ""}${e}`))}`)
+    .replace(/(\d+(?:\.\d+)?)\s*(?:[x×*]|\\?times)\s*10\s*\^?\s*\{?\s*(-{1,2})?\s*(\d+)\}?/g, (_, m, sign, e) => `${m} ${String(Number(`${m}e${sign ? "-" : ""}${e}`))}`)
+    // A compact comparison ("p-value<10−16") need not have a standalone p/q.
+    // Keep the p/q requirement across whitespace and leave ordinary ranges alone.
+    .replace(/(?:\b[pq]\s*(?:=\s*<|[=<>≤≥])\s*|[=<>≤≥])10\s*\^?\s*\{?\s*-\s*(\d+)\b(?!\.\d)\}?/gi, (m, e) => `${m} ${String(Number(`1e-${e}`))}`)
+    .replace(/(?<![\d.])10\s*\^\s*\{?\s*-\s*(\d+)\}?/g, (m, e) => `${m} ${String(Number(`1e-${e}`))}`)
     .replace(/(^|[^0-9])\.(\d)/g, "$10.$2")
     .replace(/(\d+(?:\.\d+)?)[eE](-?\d+)\b/g, (m, a, e) => `${m} ${String(Number(`${a}e${e}`))}`)
     .replace(/\b(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(one|two|three|four|five|six|seven|eight|nine)\b/gi,
@@ -1353,9 +1521,201 @@ export function numericText(text: string, decimalSeparator?: ","): string {
       w => String(NUMBER_WORDS[w.toLowerCase()]));
 }
 
-/** The numbers a result asserts that its source sentence does not contain. */
-export function unsourcedNumbers(result: PaperResult | PaperResultInput): number[] {
+/** Scope a figure to the printed column, independently of the order used in groups.
+ * Read only unambiguous headings and leading cell values. A CI bound, another
+ * outcome in the same span or a tied estimate cannot establish a transposition. */
+function exchangedArms(result: PaperResult | PaperResultInput): boolean {
+  if (result.kind !== "observed-proportion" && result.kind !== "reported-percentage" && result.kind !== "landmark-rate") return false;
+  const { source, groups } = result;
+  if (groups.length < 2 || !source.text.includes("|")) return false;
+  const labelKey = (s: string) => s.toLowerCase().replace(/\s*\(\s*n\s*=.*$/, "")
+    .replace(/\b(?:plus|with|alone)\b/g, " ").replace(/\bendocrine therapy\b/g, "et").replace(/[^\p{L}\d]+/gu, " ").trim();
+  const arms = groups.map(g => labelKey(g.group));
+  if (arms.includes("") || new Set(arms).size !== arms.length) return false;
+  const values = groups.map(g => "numerator" in g && g.numerator !== undefined ? g.numerator : "percent" in g ? g.percent : undefined);
+  if (values.some(v => typeof v !== "number") || new Set(values).size !== values.length) return false;
+
+  const rows = source.text.split(/[⏎\n]/);
+  const quotedHeader = result.contextHeader?.text ?? source.tableHeader;
+  const headings = quotedHeader ? [quotedHeader] : [...rows, ...(result.context?.text.split(/[⏎\n]/) ?? [])];
+  const leading = /^(\d+(?:\.\d+)?)(?=\s|%|$|\()/;
+  let exchanged = false;
+  for (const header of headings) {
+    const cells = header.split("|").map(s => s.trim());
+    const columns = cells.map(s => arms.indexOf(labelKey(s)));
+    if (!arms.every((_, i) => columns.includes(i))) continue;
+    // An empty heading following an arm extends it over subcolumns (e.g. any grade, severe).
+    for (let i = 1; i < columns.length; i++) if (!cells[i]) columns[i] = columns[i - 1];
+    const first = columns.findIndex(i => i >= 0);
+    const order = columns.slice(first);
+    for (const row of rows) {
+      if (row === header) continue;
+      const data = numericText(row, source.decimalSeparator).split("|").map(s => Number(leading.exec(s.trim())?.[1]));
+      // A flattened excerpt can contain several rows. Anchor each block after its row label.
+      for (let start = 1; start + order.length <= data.length; start++) {
+        if (!Number.isNaN(data[start - 1])) continue;
+        const owners = values.map(value => order.filter((arm, i) => arm >= 0 && data[start + i] === value));
+        if (owners.some(xs => xs.length !== 1) || new Set(owners.flat()).size !== arms.length) continue;
+        // A second row can contain the same values in reverse. Any matching
+        // row makes this evidence ambiguous, so do not raise a swap alarm.
+        if (owners.every(([arm], i) => arm === i)) return false;
+        exchanged = true;
+      }
+    }
+  }
+  return exchanged;
+}
+
+/** Compare structured qualifiers with the scope of the quoted outcome. Do not
+ * promote a nearby grade in a mixed safety paragraph to an all-grade endpoint. */
+function resultConflicts(result: PaperResult | PaperResultInput): string[] {
+  const conflicts: string[] = [];
+  if (exchangedArms(result)) conflicts.push("groups: values under different arm headings");
+  if ((result.kind === "observed-proportion" || result.kind === "reported-percentage") &&
+    result.endpointType === "safety" && /\badverse events?\b/i.test(result.endpoint)) {
+    const range = /\bgrades?\s*([1-5])\s*(?:or|to|[-–/])\s*([1-5])\b/i;
+    const stated = range.exec(result.source.text);
+    const named = range.exec(result.endpoint);
+    const direct = /^(?:treatment-related )?adverse events?$/i.test(result.endpoint) &&
+      /^(?:maximum )?grades?\s*[1-5]\s*(?:or|to|[-–/])\s*[1-5]\s+(?:treatment-related )?adverse events?\b/i.test(result.source.text);
+    if (stated && (direct || (named && named[1] === stated[1] && named[2] === stated[2])) &&
+      (result.adverseEventGrade?.minimum !== Number(stated[1]) || (result.adverseEventGrade?.maximum ?? 5) !== Number(stated[2]))) {
+      conflicts.push("adverseEventGrade: expected " + stated[0]);
+    }
+  }
+  if ("analysisSet" in result && result.analysisSet && "population" in result) {
+    // A treated subset is incompatible with ITT. It need not tell us which
+    // of safety, per-protocol or as-treated the investigators used.
+    const treated = /\b(?:who (?:received|started|began) (?:study )?treatment|treated participants|patients who received (?:at least )?one dose|per[- ]protocol|safety (?:set|population|cohort))\b/i;
+    if (result.analysisSet === "intention-to-treat" && treated.test(result.population)) {
+      conflicts.push("analysisSet: restricted population labelled intention-to-treat");
+    }
+    // Require an explicit scope, not a passing mention of a sensitivity analysis.
+    const scope = /^(?:in|among|for) (?:the )?(safety|per[- ]protocol|as[- ]treated|intent(?:ion)?[- ]to[- ]treat|ITT) (?:population|set|analysis|cohort)\b/i;
+    for (const span of [result.source.text, result.context?.text]) {
+      const match = span && scope.exec(span);
+      if (!match) continue;
+      const expected = /^i/i.test(match[1]) ? "intention-to-treat" : match[1].toLowerCase().replaceAll(" ", "-");
+      if (expected !== result.analysisSet) conflicts.push("analysisSet: " + match[0]);
+    }
+  }
+  return conflicts;
+}
+
+// "No treatment-related grade 3 adverse events occurred in more than 5%" is a threshold, not zero.
+const excludeThreshold = /(?![^.;|]*\bin\s+(?:more than|over|at least|[>≥])\s*\d)/;
+// Require a named event immediately after "no" and its safety qualifiers.
+// Stop at the event or a reporting phrase, excluding e.g. "no toxicity data".
+const noSafetyEvent = new RegExp([
+  /\bno\s+/,
+  excludeThreshold,
+  /(?:(?:serious|severe|(?:treatment|drug)[- ]related|dose[- ]limiting|grade\s+(?:≥\s*)?[1-5](?:\s+or\s+(?:higher|[1-5]))?)\s+){0,2}/,
+  /(?:(?:adverse\s+)?events?|AEs?|infusion(?:[-\s]?site)?\s+reactions?|toxicit(?:y|ies)|deaths?|(?:(?:post[- ]procedure\s+)?infectious\s+)?complications?|major\s+bleeding)\b/,
+  /(?=\s*(?:$|[.,;:)|]|(?:(?:were|was)\s+)?(?:occurred|reported|observed|seen|recorded|noted|related|higher|in|among|during|due|attributed|attributable|considered|or|and)\b))/,
+].map(part => part.source).join(""), "i");
+const noCount = /\bno\s+(?:(?:cases|patient)\b(?![-\s]reported\b|\s+data\b)|grade\s+[1-5](?:\s+or\s+[1-5])?\b(?=\s*(?:$|[.;|])))/i;
+// Require a counted subject, excluding "no group differences" and "no gene expression data".
+const noGenomicHit = new RegExp([
+  /\bno\s+/,
+  excludeThreshold,
+  /(?:group|gene(?:\s+ontology\s+class)?|significant\s+hits)\b/,
+  /(?=\s*(?:$|[.,;:)|]|(?:with|under|was|were|had|showed|met|reached|remained|passed|after|in|for|at)\b))/,
+].map(part => part.source).join(""), "i");
+// A null comparison ("did not observe any interaction") does not establish an event count.
+const noneObserved = new RegExp([
+  /\bdid\s+not\s+(?:observe|detect|find)\s+any\b/,
+  /(?!\s+(?:(?:statistically\s+)?significant\s+)?(?:interactions?|differences?|associations?|changes?|effects?|evidence|data)\b)/,
+  excludeThreshold,
+].map(part => part.source).join(""), "i");
+
+// Plain spaces can separate columns or counts ("19 346 of 600,000"). Require a feature
+// field or a stated unit and never join across excerpts, decimal bounds or longer lists.
+function hasGroupedCount(quote: string, n: number, key: string) {
+  const feature = ["featuresTested", "featuresEvaluated", "totalSignificant", "upregulated", "downregulated"].includes(key);
+  if (!feature && !["n", "nAnalysed", "events", "numerator", "denominator"].includes(key)) return false;
+  for (const match of quote.matchAll(/(?<!\d[.,]|\d )\b[1-9]\d{0,2}(?:[ \u00a0\u2009]\d{3})+\b(?![.,]\d| \d)/g)) {
+    if (Number(match[0].replace(/\s/g, "")) !== n) continue;
+    if (feature || /^\s+(?:patients|participants|(?:cancer )?cases|events|deaths|samples|specimens)\b/i.test(quote.slice(match.index + match[0].length)))
+      return true;
+  }
+  return false;
+}
+
+/** Separate unmatched figures from legacy study descriptors that still need
+ * a fuller excerpt before their source can be checked at token boundaries. */
+export function reviewResultNumbers(result: PaperResult | PaperResultInput) {
   const ctx = "context" in result && result.context ? ` ${result.context.text}` : "";
-  const text = numericText(result.source.text + ctx, result.source.decimalSeparator);
-  return resultNumbers(result).filter(n => ![String(n), n.toFixed(1), n.toFixed(2), n.toFixed(3)].some(form => text.includes(form)));
+  const text = numericText(result.source.text + ctx, result.source.decimalSeparator)
+    + (result.contextHeader ? " " + numericText(result.contextHeader.text, result.source.decimalSeparator) : "");
+  // Read whole tokens at the precision printed. Numeric equality admits .650
+  // for 0.65 without accepting 0.7 (or its prefix in 0.72) for that estimate.
+  const printed = new Set<number>();
+  for (const match of text.matchAll(/\d+(?:\.\d+)?(?:[eE][+-]?\d+)?/g)) {
+    const value = Number(match[0]);
+    printed.add(value);
+    // A hyphen can also separate the two positive ends of an interval.
+    if (text[match.index - 1] === "-") printed.add(-value);
+  }
+  const missing: number[] = [], incompleteContext: number[] = [];
+  visitNumbers(result, (n, key, parent, row) => {
+    if (printed.has(n)) return;
+    if (n >= 1000 && hasGroupedCount(result.source.text, n, key)) return;
+    // Keep excerpts separate and never use the scale to establish an event count or observed person-time.
+    if (result.kind === "incidence-rate" && key === "perPersonYears") {
+      const quotes = [result.source.text, result.context?.text, result.contextHeader?.text];
+      if (n === 100_000 && quotes.some(s => s && /\bper\s+100 000\b(?![.,]\d| \d{3})/i.test(s))) return;
+      if (n === 1_000_000 && quotes.some(s => s && /\bper\s+(?:million\b|1 000 000\b(?![.,]\d| \d{3}))/i.test(s))) return;
+    }
+    // Multiplicative words ("doubled", "tripled", "quadrupled") establish a relative-effect ratio, never an unrelated count.
+    if (result.kind === "relative-effect" && key === "estimate") {
+      if ((n === 2 && /\bdoubled\b/i.test(text)) || (n === 3 && /\btripled\b/i.test(text)) || (n === 4 && /\bquadrupled\b/i.test(text))) return;
+    }
+    // A bare 1 (including "1 of 1") is also a count. A reported 100% needs its own printed figure.
+    if (result.kind === "reported-percentage" && key === "percent" && n === 100) {
+      missing.push(n);
+      return;
+    }
+    // A share printed as a proportion ("0.46") may be recorded as a percent where the result has no field for a
+    // proportion. A landmark rate and a diagnostic measure have one (`proportion`), so theirs is held as printed.
+    // Interval bounds get no such allowance: bounds printed as proportions beside a percentage keep their digits
+    // and record it with `scale`. The December 2026 interval audit restored every converted bound, so a new
+    // conversion now fails here (docs/proposals/paper-result-schema-v2-reconciled.md, "Interval scale").
+    if (key === "percent" && result.kind !== "landmark-rate" && result.kind !== "diagnostic-accuracy" &&
+      n > 1 && printed.has(n / 100)) return;
+    if (key === "prespecifiedAlpha" && [...text.matchAll(/(\d+(?:\.\d+)?)%\s*(CI\b)?/gi)].some(m =>
+      (m[2] ? 100 - Number(m[1]) : Number(m[1])) / 100 === n)) return;
+    // A table cell can flatten a footnote marker against a three-place
+    // inequality. Never round an equality or a point estimate this way.
+    if (key === "pValue" && row.relation === "less-than" &&
+      [...text.matchAll(/\|\s*<\s*(0\.\d{4})\s*\|/g)].some(m => Number(Number(m[1]).toFixed(3)) === n)) return;
+    if (n === 0 && (key === "events" || key === "numerator" || key === "n") &&
+      (noSafetyEvent.test(result.source.text) || noCount.test(result.source.text) ||
+        noGenomicHit.test(result.source.text) || noneObserved.test(result.source.text))) return;
+    if (n === 0 && ["n", "nWithDlt", "events", "numerator", "percent"].includes(key) &&
+      /\b(?:no (?:patients|DLT|objective responses?|(?:unexpected or )?(?:cardiac|treatment-related) deaths|drug-related side effects)|absent in all)\b/i.test(text)) return;
+    if (key === "nWithDlt" && n === 0 && typeof row.level === "string") {
+      // Some tables enumerate the affected patients by dose level in footnotes.
+      const levels = [...text.matchAll(/\bpatient \w+ \((DL\d+)\)/g)].map(m => m[1]);
+      if (levels.length && !levels.includes(row.level.replace(/\s/g, ""))) return;
+    }
+
+    // Some legacy excerpts omit study descriptors from the table header or
+    // methods. Retain their previous digit check only for this integer metadata,
+    // never for a measured value, an interval, a p-value or a fractional figure.
+    const descriptor = parent === "adverseEventGrade" ||
+      (result.kind === "landmark-rate" && key === "value" && (parent === "landmark" || parent === "followUp")) ||
+      (result.kind === "continuous-summary" && parent === "groups" && key === "n") ||
+      (result.kind === "relative-effect" && key === "nEvents");
+    if (descriptor && Number.isInteger(n) && text.includes(String(n))) {
+      incompleteContext.push(n);
+      return;
+    }
+    missing.push(n);
+  });
+  return { missing, incompleteContext, conflicts: resultConflicts(result) };
+}
+
+/** Unmatched figures for the corpus gate. See reviewResultNumbers for context gaps. */
+export function unsourcedNumbers(result: PaperResult | PaperResultInput): number[] {
+  return reviewResultNumbers(result).missing;
 }

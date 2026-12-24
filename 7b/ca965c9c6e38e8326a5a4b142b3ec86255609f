@@ -1,0 +1,25 @@
+src/components/CardEvidence.tsx
+  s_1e233a6be244f1::t_274639b7d3b1ac 1-58
+src/lib/card-evidence.ts
+  s_1e233a6be244f1::t_eaa53bcefe0123 1-166
+src/lib/card-evidence.test.ts
+  s_1e233a6be244f1::t_37df30729948c0 1-111
+src/data/decision-tools/card-evidence-wording.ts
+  s_1e233a6be244f1::t_173b92739266b8 1-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "7bca965c9c6e38e8326a5a4b142b3ec86255609f",
+  "prompts": {},
+  "sessions": {
+    "s_1e233a6be244f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37ad65a2-9126-4075-af38-0a10e402f1c1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jude Gomila <jude.gomila@gmail.com>"
+    }
+  }
+}

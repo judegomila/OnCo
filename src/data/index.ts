@@ -3,6 +3,7 @@ import { SubjectArticleSchema, type Paper, type SubjectArticle } from "@/lib/sch
 import subjectEvidence from "./article-subject-evidence.json";
 import { articleReviewedFindings } from "./article-reviewed-findings";
 import { paperResults } from "./paper-results";
+import { applyProstateReading } from "./prostate-fulltext";
 import { paperAnalysisTiming } from "./paper-analysis-timing";
 import trialPublicationSources from "./trial-publication-sources.json";
 import paperIndexSnapshot from "./paper-pubmed-index.json";
@@ -900,7 +901,8 @@ const RECORDS: EntityInput[] = RAW_INPUTS_DEDUPED.map((base) => {
   // drugs and papers other files own) come next; arrays append, scalars fill gaps.
   // Merge supplements (src/data/merged-records.ts): what a record retired as a duplicate carried and its survivor did
   // not. Applied on the same terms as a spike supplement, so retiring an id loses no relation.
-  const supplemented = applyMergeSupplements(applySpikeSupplements(base.kind === "cancer" ? mergeSpikeInto(base) : base));
+  const withProstateReading = applyProstateReading(base.kind === "cancer" ? mergeSpikeInto(base) : base);
+  const supplemented = applyMergeSupplements(applySpikeSupplements(withProstateReading));
   // A full-text review can correct claims inherited from a supplement.
   const raw = withNewsweekRank(withCensusFillBacklinks(applyFulltextReview(supplemented)));
   // Paper pages written for DOIs a record cites in its external links by scripts/fetch-cited-papers.ts (wave 7): the

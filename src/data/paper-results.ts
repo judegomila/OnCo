@@ -1,13 +1,14 @@
 import { z } from "zod";
 import { PaperResultSchema, type PaperResult } from "@/lib/paper-result";
 import reviewed from "./paper-results.json";
+import lung from "./paper-results-lung.json";
 
 /**
  * PubMed-keyed results read from each article. Each result carries the verbatim sentence it came from,
  * and every number in it must appear in that sentence (src/lib/paper-result.test.ts).
  * A later batch of papers keeps its own file, keyed the same way; no PubMed id appears in two files.
  */
-const batches: Record<string, unknown>[] = [reviewed];
+const batches: Record<string, unknown>[] = [reviewed, lung];
 const byPmid: Record<string, unknown> = {};
 for (const batch of batches) {
   for (const [pmid, results] of Object.entries(batch)) {

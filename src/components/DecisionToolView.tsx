@@ -14,7 +14,7 @@ import { ToolGlyph } from "./ToolGlyph";
  * Small screens follow the sticky-preview pattern (docs/MOBILE.md): the result sticks under the header at no more
  * than 40 percent of the viewport and scrolls inside itself, so a tap on any pill shows its effect.
  */
-export function DecisionToolView({ toolId }: { toolId: string }) {
+export function DecisionToolView({ toolId, evidenceCards = [] }: { toolId: string; evidenceCards?: string[] }) {
   const tool = toolById(toolId);
   const [answers, setAnswers] = useState<Answers>({});
   const [synced, setSynced] = useState(false);
@@ -92,7 +92,7 @@ export function DecisionToolView({ toolId }: { toolId: string }) {
               <span className="text-muted">Your answers:</span>
               {tool.inputs.map((i) => { const o = i.options.find((x) => x.value === answers[i.id]); return o ? <span key={i.id} className="chip bg-foreground/5 inline-flex items-center gap-1"><ToolGlyph name={i.icon} className="h-3 w-3" />{o.label}</span> : null; })}
             </div>
-            {cards.map((c, i) => <ResultCard key={c.id} card={c} headline={i === 0} />)}
+            {cards.map((c, i) => <ResultCard key={c.id} card={c} headline={i === 0} evidence={evidenceCards.includes(c.id)} />)}
             {questions.length > 0 && (
               <div className="card p-4">
                 <div className="kicker mb-2 inline-flex items-center gap-1.5"><ToolGlyph name="question" className="h-3.5 w-3.5" />Questions for your surgeon</div>
@@ -117,8 +117,17 @@ function Quote({ q }: { q: ToolQuote }) {
   );
 }
 
-/** One card of a result: the tone pill with its glyph, the verbatim quotes, the plain line, the links. */
-export function ResultCard({ card, headline = false }: { card: ToolCard; headline?: boolean }) {
+/** Opens the card's "What the evidence shows" section further down the page before the link scrolls to it. */
+function openEvidence(cardId: string) {
+  const el = document.getElementById(`card-${cardId}-evidence`);
+  if (el instanceof HTMLDetailsElement) el.open = true;
+}
+
+/**
+ * One card of a result: the tone pill with its glyph, the verbatim quotes, the plain line, the links. With `evidence`,
+ * a link down to the card's "What the evidence shows" section in the list of every statement, which it opens.
+ */
+export function ResultCard({ card, headline = false, evidence = false }: { card: ToolCard; headline?: boolean; evidence?: boolean }) {
   const tone = TONE_CLASS[card.tone];
   return (
     <section className={`card p-4 border ${tone.card} ${headline ? "ring-1 ring-accent/30" : ""}`} aria-label={card.title}>
@@ -130,6 +139,7 @@ export function ResultCard({ card, headline = false }: { card: ToolCard; headlin
       <div className="mt-3 space-y-3">{card.quotes.map((q, i) => <Quote key={i} q={q} />)}</div>
       <p className="mt-3 text-[15px] leading-relaxed text-foreground/90"><span className="font-medium">What this means: </span>{card.meaning}</p>
       {card.links && card.links.length > 0 && <div className="mt-3 flex flex-wrap gap-1.5">{card.links.map((l) => <Link key={l.href} href={l.href} className="chip border bg-card border-border hover:bg-foreground/5 text-xs">{l.label}</Link>)}</div>}
+      {evidence && <p className="mt-3 text-sm"><a href={`#card-${card.id}-evidence`} onClick={() => openEvidence(card.id)} className="text-muted underline hover:text-foreground">What the evidence shows ↓</a></p>}
     </section>
   );
 }

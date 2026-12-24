@@ -11,10 +11,14 @@ import { CancerIcon } from "@/components/CancerIcon";
 import { PrintButton } from "@/components/PrintButton";
 import { DecisionToolView } from "@/components/DecisionToolView";
 import { ToolGlyph } from "@/components/ToolGlyph";
+import { CardEvidenceSection } from "@/components/CardEvidence";
+import { cardEvidence } from "@/lib/card-evidence";
 
 /**
  * One decision aid (/tools/<id>/). The interactive part is DecisionToolView; below it the page prints every
- * statement the aid can show, with its source, so the quotes are on the page without JavaScript and indexable.
+ * statement the aid can show, with its source, so the quotes are on the page without JavaScript and indexable. A card
+ * that the claims data names (src/lib/card-evidence.ts) carries a closed "What the evidence shows" section here; the
+ * interactive card links down to it rather than carrying a second copy.
  */
 export function generateStaticParams() {
   return DECISION_TOOLS.map((t) => ({ id: t.id }));
@@ -31,6 +35,7 @@ export default async function ToolPage({ params }: { params: Promise<{ id: strin
   const tool = toolById(id);
   if (!tool) notFound();
   const c = graph().must(tool.cancerId);
+  const evidence = new Map(tool.cards.map((card) => [card.id, cardEvidence(tool.id, card.id, card.quotes.map((q) => q.text))] as const).filter(([, e]) => e && e.findings.length > 0));
   return (
     <>
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Decision aids", href: "/tools/" }, { label: tool.short, href: toolRoute(tool.id) }]} />
@@ -41,7 +46,7 @@ export default async function ToolPage({ params }: { params: Promise<{ id: strin
         logo={<span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent-soft text-accent"><CancerIcon cancerId={c.id} className="h-8 w-8" /></span>}
         right={<div className="flex flex-col items-end gap-2 text-xs text-muted"><PrintButton /><Link href={`${routeFor(c)}decisions/`} className="underline">Decisions for this cancer →</Link><Link href="/tools/" className="underline">All decision aids →</Link></div>} />
       <Container className="pb-16">
-        <DecisionToolView toolId={tool.id} />
+        <DecisionToolView toolId={tool.id} evidenceCards={[...evidence.keys()]} />
 
         <section className="mt-12" id="statements">
           <h2 className="text-xl font-semibold tracking-tight inline-flex items-center gap-2"><span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-accent-soft text-accent"><ToolGlyph name="flag" className="h-4 w-4" /></span>Every statement this aid can show</h2>
@@ -64,6 +69,7 @@ export default async function ToolPage({ params }: { params: Promise<{ id: strin
                 <p className="mt-3 text-[15px] leading-relaxed text-foreground/90"><span className="font-medium">What this means: </span>{card.meaning}</p>
                 {card.questions && card.questions.length > 0 && <ul className="mt-2 text-sm list-disc ps-5 space-y-0.5 text-foreground/85">{card.questions.map((qq, i) => <li key={i}>{qq}</li>)}</ul>}
                 {card.links && card.links.length > 0 && <div className="mt-3 flex flex-wrap gap-1.5">{card.links.map((l) => <Link key={l.href} href={l.href} className="chip border bg-card border-border hover:bg-foreground/5 text-xs">{l.label}</Link>)}</div>}
+                {evidence.get(card.id) && <CardEvidenceSection cardId={card.id} evidence={evidence.get(card.id)!} />}
               </li>
             ))}
           </ol>

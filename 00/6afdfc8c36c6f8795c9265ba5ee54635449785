@@ -1,0 +1,9 @@
+src/components/EntityDetail.tsx
+  ai_agent 558
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "006afdfc8c36c6f8795c9265ba5ee54635449785",
+  "prompts": {}
+}

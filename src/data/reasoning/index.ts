@@ -3,6 +3,7 @@ import {
   ClaimSchema, CohortSchema, ConsumerSchema, DecisionModelSchema, DefeaterSchema, ModelInputSchema, ResultBindingSchema, SliceSchema,
   type DecisionModel,
 } from "@/lib/reasoning/schemas";
+import { her2Residual } from "./her2-residual";
 import { tnbcResidual } from "./tnbc-residual";
 
 /**
@@ -20,6 +21,7 @@ import { tnbcResidual } from "./tnbc-residual";
  */
 const rawSlices = [
   ["tnbc-residual", tnbcResidual],
+  ["her2-residual", her2Residual],
 ] as const;
 
 // An area holds no field the schema does not know.

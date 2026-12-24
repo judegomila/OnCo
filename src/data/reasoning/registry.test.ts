@@ -13,6 +13,8 @@ import { argumentData, decisionModels, namedSlices } from "./index";
 /** The result files each area brings with it, from #571, unchanged. */
 const RESULT_FILES: Record<string, string[]> = {
   "tnbc-residual": ["paper-results-tnbc-residual-2026-12.json", "paper-results-tnbc-perioperative-2026-12.json"],
+  // Six of its results are the HER2-positive rows of the residual cancer burden papers, in the triple-negative file.
+  "her2-residual": ["paper-results-her2-residual-2026-12.json", "paper-results-tnbc-residual-2026-12.json"],
 };
 
 /**
@@ -116,7 +118,7 @@ describe("decision areas brought in from #571", () => {
 
   it("parses every result in the areas' files, with every number found in its quoted sentence", () => {
     const problems: string[] = [];
-    for (const file of Object.values(RESULT_FILES).flat()) {
+    for (const file of new Set(Object.values(RESULT_FILES).flat())) {
       for (const [pmid, rs] of Object.entries(read(file))) rs.forEach((r, i) => {
         const parsed = PaperResultSchema.safeParse(r);
         if (!parsed.success) problems.push(`${file} ${pmid}[${i}]: ${parsed.error.issues[0]?.message}`);

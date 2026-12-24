@@ -708,7 +708,9 @@ describe("Ask OnCo end to end", () => {
     // 12 December 2026: the 247 ring 2 rare-disease pages alone measured 0.425 (heme-45 lost revumenib on an exact
     // fused tie after the word weights moved). A drug's class indexed with its tags (search-index.ts) restores it and
     // more. The floor is unchanged.
-    { date: "2026-12-12", recall: 0.433, note: "ring 2 rare-disease pages plus a drug's class searchable; extractive rubric 0.693" },
+    { date: "2026-12-12", recall: 0.433, note: "ring 2 rare-disease pages plus a drug's class searchable; extractive rubric 0.693" },    // 24 December 2026: a pair of question words found together in one name, alias or summary weighs more than the
+    // same words split across fields (search-client.ts askLexical, from Jason Laster's #568). 0.4334 and 0.6925 before.
+    { date: "2026-12-24", recall: 0.4442, note: "adjacent question words together in one field weigh more; extractive rubric 0.6905 (0.4334 and 0.6925 before)" },
   ];
   /** Floors set since the ratchet began, in order. Each entry must be at least the one before it. */
   const EXTRACTIVE_FLOORS: ReadonlyArray<{ date: string; recall: number; rubric: number; change: string }> = [
@@ -721,7 +723,9 @@ describe("Ask OnCo end to end", () => {
     { date: "2026-09-25", recall: 0.4275, rubric: 0.66, change: "breast family review: duplicated base lines folded into the receptor spikes (measured 0.4326, rubric 0.6900)" },
     // Raised by a ranking change (ask.ts namedDrugs): measured 0.4343 and 0.6825, so recall moves to the measurement
     // minus 0.005; the rubric floor stays where it is, below the measurement.
-    { date: "2026-11-11", recall: 0.4293, rubric: 0.66, change: "a medicine the question names placed first in retrieval (measured 0.4343, rubric 0.6825)" },
+    { date: "2026-11-11", recall: 0.4293, rubric: 0.66, change: "a medicine the question names placed first in retrieval (measured 0.4343, rubric 0.6825)" },    // Raised by a ranking change (search-client.ts askLexical phrase weight): measured 0.4442, so recall moves to the
+    // measurement minus 0.005; the rubric floor stays below the measured 0.6905.
+    { date: "2026-12-24", recall: 0.4392, rubric: 0.66, change: "adjacent question words together in one name, alias or summary weigh more (measured 0.4442, rubric 0.6905)" },
   ];
 
   it("only ever raises the extractive floor", () => {

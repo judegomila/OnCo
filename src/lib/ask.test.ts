@@ -723,9 +723,11 @@ describe("Ask OnCo end to end", () => {
     { date: "2026-09-25", recall: 0.4275, rubric: 0.66, change: "breast family review: duplicated base lines folded into the receptor spikes (measured 0.4326, rubric 0.6900)" },
     // Raised by a ranking change (ask.ts namedDrugs): measured 0.4343 and 0.6825, so recall moves to the measurement
     // minus 0.005; the rubric floor stays where it is, below the measurement.
-    { date: "2026-11-11", recall: 0.4293, rubric: 0.66, change: "a medicine the question names placed first in retrieval (measured 0.4343, rubric 0.6825)" },    // Raised by a ranking change (search-client.ts askLexical phrase weight): measured 0.4442, so recall moves to the
-    // measurement minus 0.005; the rubric floor stays below the measured 0.6905.
-    { date: "2026-12-24", recall: 0.4392, rubric: 0.66, change: "adjacent question words together in one name, alias or summary weigh more (measured 0.4442, rubric 0.6905)" },
+    { date: "2026-11-11", recall: 0.4293, rubric: 0.66, change: "a medicine the question names placed first in retrieval (measured 0.4343, rubric 0.6825)" },    // Raised by a ranking change (search-client.ts askLexical phrase weight), measured 0.4442 and 0.6905 on main. The
+    // floor is set from the state after the first full-text paper batch (Jason Laster's #568, step 3a), which lands on
+    // top of this change and measures 0.4392 with it (0.4284 without): the measurement minus 0.005 as usual, so the
+    // ratchet does not fail on a batch it was always going to carry.
+    { date: "2026-12-24", recall: 0.4342, rubric: 0.66, change: "adjacent question words together in one name, alias or summary weigh more (measured 0.4442 on main, 0.4392 with the first full-text paper batch)" },
   ];
 
   it("only ever raises the extractive floor", () => {

@@ -1,6 +1,6 @@
-# Change proposals 2026-12-23
+# Change proposals 2026-12-26
 
-Drafted by scripts/propose-updates.ts from: factcheck 2026-12-07, trialChanges 2026-12-07, fda 2026-12-02, regional 2026-12-09.
+Drafted by scripts/propose-updates.ts from: factcheck 2026-12-07, trialChanges 2026-12-07, fda 2026-12-23, regional 2026-12-23.
 
 Review each line against its source. Apply by editing the file named; nothing in this list is applied automatically. EMA rows carry the reason a person is needed; the rows that passed every check were written on the auto branch by scripts/apply-proposals.ts and are listed at the end.
 
@@ -142,7 +142,7 @@ Review each line against its source. Apply by editing the file named; nothing in
   - evidence: ClinicalTrials.gov now has posted results for NCT05471843 (detected 2026-09-28). ([source](https://clinicaltrials.gov/study/NCT05471843?tab=results))
   - file: `src/data/pipeline-trials-wave5.ts:1547`
 
-## Medium confidence (376)
+## Medium confidence (379)
 
 - [ ] **A Clinical Trial Assessing BT-001 Alone and in Combination With Pembrolizumab in Metastatic or Advanced Solid Tumors** ([page](https://onco.cc/trials/nct04725331/)) · trial-status · `status`
   - current: historic
@@ -474,6 +474,12 @@ Review each line against its source. Apply by editing the file named; nothing in
   - proposed: add { region: "US", year: <from label>, indication: <from label> } and set status to approved
   - evidence: openFDA has a label for "Pancrelipase" ([source](https://open.fda.gov/apis/drug/label/))
   - file: `src/data/spikes/pancreatic-treatment.ts:59`
+- [ ] **Ensartinib** ([page](https://onco.cc/drugs/ensartinib/)) · regional-status · `EU`
+  - current: under-review
+  - proposed: EU entry from the register page (Authorised)
+  - evidence: EMA register: Gevalka (ensartinib) Authorised, 2026-11-16. Register page: "Authorised: This medicine is authorised for use in the European Union", authorised 2026-11-16. ([source](https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka))
+  - why a person: the recorded EU row says under-review but the register page says "Authorised: This medicine is authorised for use in the European Union"; changing a hand-written row
+  - file: `src/data/regional-approvals.ts`
 - [ ] **Cinacalcet** ([page](https://onco.cc/drugs/cinacalcet/)) · regional-status · `EU`
   - current: approved (2004)
   - proposed: EU entry from the register page (Withdrawn)
@@ -485,6 +491,18 @@ Review each line against its source. Apply by editing the file named; nothing in
   - proposed: EU entry from the register page (Withdrawn)
   - evidence: EMA register: DepoCyte (cytarabine) Withdrawn, 2001-07-11. Register page: "Withdrawn: This medicine's authorisation has been withdrawn", authorised 2001-07-11. ([source](https://www.ema.europa.eu/en/medicines/human/EPAR/depocyte))
   - why a person: the recorded EU row says approved but the register page says "Withdrawn: This medicine's authorisation has been withdrawn"; changing a hand-written row
+  - file: `src/data/regional-approvals.ts`
+- [ ] **Taletrectinib** ([page](https://onco.cc/drugs/taletrectinib/)) · regional-row · `EU`
+  - current: (no EU entry)
+  - proposed: EU entry from the register page (Opinion)
+  - evidence: EMA register: Talemqi (taletrectinib) Opinion. Register page: "Opinion: EMA has issued an opinion on this medicine", opinion Positive 2026-12-10. ([source](https://www.ema.europa.eu/en/medicines/human/EPAR/talemqi))
+  - why a person: CHMP opinion (Positive) without a Commission decision yet; the row would change again within weeks
+  - file: `src/data/regional-approvals.ts`
+- [ ] **Sonrotoclax** ([page](https://onco.cc/drugs/sonrotoclax/)) · regional-row · `EU`
+  - current: (no EU entry)
+  - proposed: EU entry from the register page (Opinion)
+  - evidence: EMA register: Beqalzi (sonrotoclax) Opinion (conditional). Register page: "Opinion: EMA has issued an opinion on this medicine", opinion Positive 2026-12-10. ([source](https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi))
+  - why a person: CHMP opinion (Positive) without a Commission decision yet; the row would change again within weeks
   - file: `src/data/regional-approvals.ts`
 - [ ] **Prostate Radiation Therapy or Short-Term Androgen Deprivation Therapy and Pelvic Lymph Node Radiation Therapy With or Without Prostate Radiation Therapy in Treating Patients With a Rising Prostate Specific Antigen (PSA) After Surgery for Prostate Cancer** ([page](https://onco.cc/trials/nct00567580/)) · trial-status · `status`
   - current: positive
@@ -2213,6 +2231,6 @@ Review each line against its source. Apply by editing the file named; nothing in
   - proposed: add phase 3 trial NCT04543617 for Tiragolumab with status completed
   - evidence: A phase 3 study of Tiragolumab moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-09-17). ([source](https://clinicaltrials.gov/study/NCT04543617))
 
-## EMA rows decided without a person (0 written, 0 already on main)
+## EMA rows decided without a person (1 written, 0 already on main)
 
-None this run.
+- pimicotinib: EU rejected 2026 ("Opinion: EMA has issued an opinion on this medicine", [source](https://www.ema.europa.eu/en/medicines/human/EPAR/pimjetmi))

@@ -1,20 +1,21 @@
 {
- "generated": "2026-11-26",
- "register": "2026-11-25",
+ "generated": "2026-12-26",
+ "register": "2026-12-23",
  "rows": [
   {
-   "drugId": "daromun",
-   "product": "Nidlegy",
-   "inn": "bifikafusp alfa onfekafusp alfa",
+   "drugId": "pimicotinib",
+   "product": "Pimjetmi",
+   "inn": "pimicotinib",
    "region": "EU",
-   "status": "withdrawn",
-   "key": "daromun",
-   "expr": "W(undefined, epar(\"nidlegy\"), \"Nidlegy (Philogen S.p.A.): marketing authorisation application withdrawn before a Commission decision. EMA register: 'Application withdrawn: The application for this medicine has been withdrawn'; checked 2026-11-26\")",
-   "body": "{ EU: W(undefined, epar(\"nidlegy\"), \"Nidlegy (Philogen S.p.A.): marketing authorisation application withdrawn before a Commission decision. EMA register: 'Application withdrawn: The application for this medicine has been withdrawn'; checked 2026-11-26\") }",
-   "sourceUrl": "https://www.ema.europa.eu/en/medicines/human/EPAR/nidlegy",
-   "pageStatus": "withdrawn-application",
-   "quotedStatus": "Application withdrawn: The application for this medicine has been withdrawn",
-   "checkedOn": "2026-11-26"
+   "status": "rejected",
+   "year": 2026,
+   "key": "pimicotinib",
+   "expr": "R(2026, \"CHMP negative opinion 10 Dec 2026 on Pimjetmi (Merck Europe B.V.). EMA register: 'Opinion: EMA has issued an opinion on this medicine', opinion status Negative; checked 2026-12-26\", epar(\"pimjetmi\"))",
+   "body": "{ EU: R(2026, \"CHMP negative opinion 10 Dec 2026 on Pimjetmi (Merck Europe B.V.). EMA register: 'Opinion: EMA has issued an opinion on this medicine', opinion status Negative; checked 2026-12-26\", epar(\"pimjetmi\")) }",
+   "sourceUrl": "https://www.ema.europa.eu/en/medicines/human/EPAR/pimjetmi",
+   "pageStatus": "opinion",
+   "quotedStatus": "Opinion: EMA has issued an opinion on this medicine",
+   "checkedOn": "2026-12-26"
   }
  ]
 }

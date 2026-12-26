@@ -622,6 +622,8 @@ export const regionalApprovals: Record<string, RegionalRow> = {
   mangafodipir: { EU: W(2012, epar("teslascan"), "Teslascan: authorised 22 May 1997; marketing authorisation withdrawn 21 Jun 2012. EMA register: 'Withdrawn: This medicine's authorisation has been withdrawn'; checked 2026-11-16") },
   // Proposals bot: EU rows read from the EMA register pages on 2026-11-26 (scripts/apply-proposals.ts); each note quotes the page's status line.
   daromun: { EU: W(undefined, epar("nidlegy"), "Nidlegy (Philogen S.p.A.): marketing authorisation application withdrawn before a Commission decision. EMA register: 'Application withdrawn: The application for this medicine has been withdrawn'; checked 2026-11-26") },
+  // Proposals bot: EU rows read from the EMA register pages on 2026-12-26 (scripts/apply-proposals.ts); each note quotes the page's status line.
+  pimicotinib: { EU: R(2026, "CHMP negative opinion 10 Dec 2026 on Pimjetmi (Merck Europe B.V.). EMA register: 'Opinion: EMA has issued an opinion on this medicine', opinion status Negative; checked 2026-12-26", epar("pimjetmi")) },
 };
 
 /** Convenience: which regions have an approval (approved or conditional). */

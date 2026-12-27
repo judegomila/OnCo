@@ -32,7 +32,15 @@ export type EvidenceSearch = { label: string; href: string; on: string };
  * `quotedInCard` when every passage it rests on is already quoted, word for word, in the card itself, and
  * `alsoInCard` when some are and the rest are listed here.
  */
-export type CardFinding = { id: string; plain: string; quotes: EvidenceQuote[]; searches: EvidenceSearch[]; couldChange: string[]; restsOnAbove: boolean; quotedInCard: boolean; alsoInCard: boolean };
+export type CardFinding = { id: string; plain: string; quotes: EvidenceQuote[]; searches: EvidenceSearch[]; couldChange: string[]; restsOnAbove: boolean; quotedInCard: boolean; alsoInCard: boolean; basis: FindingBasis };
+
+/**
+ * What kind of source a finding rests on, read from its evidence lines: a randomised trial (any line inferred from a
+ * randomised comparison or subgroup), a guideline or regulator, or anything else (studies of past patients, single-arm
+ * series, searches, findings carried over from others). Used only to choose which findings a card's fold shows first;
+ * it is never printed.
+ */
+export type FindingBasis = "randomised" | "guideline" | "other";
 
 export type CardEvidence = { findings: CardFinding[]; held: number };
 
@@ -99,6 +107,35 @@ function quotesFor(claim: ClaimInput, wording: EvidenceWording): EvidenceQuote[]
   return out.filter((q) => q.text || !quoted.has(`${q.source.href}|${q.against}`));
 }
 
+function basisOf(claim: ClaimInput): FindingBasis {
+  const kinds = (claim.evidence ?? []).map((l) => l.inference);
+  if (kinds.some((k) => k === "randomized-comparison" || k === "randomized-subgroup")) return "randomised";
+  if (kinds.some((k) => k === "guideline" || k === "regulatory")) return "guideline";
+  return "other";
+}
+
+const BASIS_ORDER: Record<FindingBasis, number> = { randomised: 0, guideline: 1, other: 2 };
+
+/** How many findings a card's fold on the tool page shows; the rest are on the tool's evidence page. */
+export const FOLD_FINDINGS = 3;
+
+/**
+ * The findings a card's fold shows first: those resting on a randomised trial, then guidelines, then the rest, each
+ * group in the data's own order; at most `n`, listed back in the data's order so a finding that rests on the ones
+ * above still follows them.
+ */
+export function foldFindings(findings: readonly CardFinding[], n = FOLD_FINDINGS): CardFinding[] {
+  const chosen = new Set(findings.map((f, i) => ({ f, i })).sort((a, b) => BASIS_ORDER[a.f.basis] - BASIS_ORDER[b.f.basis] || a.i - b.i).slice(0, n).map((x) => x.f.id));
+  return findings.filter((f) => chosen.has(f.id));
+}
+
+/** Tools that have an evidence page: those the claims data names cards for. */
+export function toolsWithEvidence(): string[] {
+  return [...new Set(AREAS.flatMap((a) => a.consumers.map((c) => c.tool)))];
+}
+
+export const evidenceRoute = (toolId: string) => `/tools/${toolId}/evidence/`;
+
 const REGISTRY_LABEL: Record<string, string> = { "clinicaltrials.gov": "ClinicalTrials.gov", pubmed: "PubMed", "europe-pmc": "Europe PMC" };
 
 /** The ids of the claims a card rests on, in the order the data lists them. */
@@ -160,7 +197,7 @@ export function cardEvidence(toolId: string, cardId: string, cardQuotes: readonl
       if (!line) throw new Error(`card-evidence: no plain line for ${d.id} in card-evidence-wording.ts`);
       return line;
     });
-    findings.push({ id: claim.id, plain, quotes, searches, couldChange, restsOnAbove: restsOnShown, quotedInCard, alsoInCard });
+    findings.push({ id: claim.id, plain, quotes, searches, couldChange, restsOnAbove: restsOnShown, quotedInCard, alsoInCard, basis: basisOf(claim) });
   }
   return { findings, held };
 }

@@ -4,7 +4,8 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { CardEvidenceSection } from "@/components/CardEvidence";
 import { CARD_EVIDENCE_WORDING } from "@/data/decision-tools/card-evidence-wording";
 import { tnbcResidual } from "@/data/reasoning/tnbc-residual";
-import { cardClaimIds, cardEvidence, cardsWithEvidence, findClaim, standingDoubts } from "./card-evidence";
+import ToolEvidencePage, { generateStaticParams as evidenceParams } from "@/app/tools/[id]/evidence/page";
+import { cardClaimIds, cardEvidence, cardsWithEvidence, evidenceRoute, findClaim, FOLD_FINDINGS, foldFindings, standingDoubts, toolsWithEvidence } from "./card-evidence";
 import { DECISION_TOOLS, toolById } from "./decision-tools";
 
 /**
@@ -108,4 +109,31 @@ describe("the evidence behind each card", () => {
     expect(f.quotes.map((q) => q.text)).toEqual(["Do not perform mammography of the ipsilateral soft tissues after mastectomy."]);
     expect(f.alsoInCard).toBe(true);
   });
+
+  it("a card's fold shows at most three findings, randomised trials first, and links to the rest", () => {
+    for (const card of tool.cards) {
+      const e = cardEvidence(TOOL, card.id, card.quotes.map((q) => q.text));
+      if (!e) continue;
+      const fold = foldFindings(e.findings);
+      expect(fold.length).toBe(Math.min(FOLD_FINDINGS, e.findings.length));
+      // Nothing left out rests on a randomised trial while something shown rests on less.
+      const order = { randomised: 0, guideline: 1, other: 2 } as const;
+      const worstShown = Math.max(...fold.map((f) => order[f.basis]));
+      for (const f of e.findings.filter((x) => !fold.includes(x))) expect(order[f.basis], `${card.id}/${f.id}`).toBeGreaterThanOrEqual(worstShown);
+      const html = renderToStaticMarkup(createElement(CardEvidenceSection, { cardId: card.id, evidence: e, limit: FOLD_FINDINGS, allHref: `${evidenceRoute(TOOL)}#card-${card.id}` }));
+      const link = `See all ${e.findings.length} findings`;
+      if (e.findings.length > FOLD_FINDINGS) expect(html).toContain(link); else expect(html).not.toContain("See all");
+    }
+  });
+
+  it("the evidence page exists only for tools with evidence and lists every finding, open, with a way back", async () => {
+    expect(evidenceParams()).toEqual(toolsWithEvidence().map((id) => ({ id })));
+    expect(evidenceParams().map((p) => p.id)).toContain(TOOL);
+    const html = renderToStaticMarkup(await ToolEvidencePage({ params: Promise.resolve({ id: TOOL }) }));
+    for (const card of cardsWithEvidence(TOOL)) for (const f of cardEvidence(TOOL, card)!.findings) expect(html).toContain(f.plain.replace(/'/g, "&#x27;"));
+    expect(html).toMatch(/href="\/tools\/tnbc-after-chemotherapy\/?">← Back/);
+    expect(html).toMatch(/<details[^>]* open=""/);
+    const j = JARGON.exec(ownWords(html.slice(html.indexOf("<main") >= 0 ? html.indexOf("<main") : 0)));
+    expect(j?.[0]).toBeUndefined();
+  }, 120000);
 });

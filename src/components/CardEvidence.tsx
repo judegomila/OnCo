@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { CardEvidence, EvidenceLink } from "@/lib/card-evidence";
+import { foldFindings, type CardEvidence, type EvidenceLink } from "@/lib/card-evidence";
 import { longDate } from "@/lib/registry-status";
 
 /**
@@ -7,15 +7,19 @@ import { longDate } from "@/lib/registry-status";
  * finding is a plain sentence, then the sentence quoted from each study it rests on with a link to the study, then
  * what could change it. Nothing is graded or ranked; the section shows what the studies say and where to read them.
  * The data comes from src/lib/card-evidence.ts. A server component: it adds markup, not client code.
+ *
+ * With `limit`, a card with more findings shows that many (chosen by `foldFindings`) and links to `allHref`, the tool's
+ * evidence page, which shows every finding with `open`.
  */
-export function CardEvidenceSection({ cardId, evidence }: { cardId: string; evidence: CardEvidence }) {
+export function CardEvidenceSection({ cardId, evidence, limit, allHref, open = false }: { cardId: string; evidence: CardEvidence; limit?: number; allHref?: string; open?: boolean }) {
   const n = evidence.findings.length;
   if (!n) return null;
+  const shown = limit && n > limit ? foldFindings(evidence.findings, limit) : evidence.findings;
   return (
-    <details id={`card-${cardId}-evidence`} className="mt-3 group scroll-mt-24" data-fold="card-evidence">
+    <details id={`card-${cardId}-evidence`} className="mt-3 group scroll-mt-24" data-fold="card-evidence" open={open || undefined}>
       <summary className="cursor-pointer text-sm text-muted hover:text-foreground select-none">What the evidence shows <span className="tabular-nums">({n} finding{n === 1 ? "" : "s"})</span></summary>
       <ol className="mt-3 space-y-4">
-        {evidence.findings.map((f) => (
+        {shown.map((f) => (
           <li key={f.id} className="text-sm leading-relaxed">
             <p className="text-[15px] text-foreground/90">{f.plain}</p>
             {f.restsOnAbove && <p className="text-xs text-muted mt-1">It rests on the findings above.</p>}
@@ -45,6 +49,7 @@ export function CardEvidenceSection({ cardId, evidence }: { cardId: string; evid
           </li>
         ))}
       </ol>
+      {shown.length < n && allHref && <p className="mt-3 text-sm"><Link href={allHref} className="underline">See all {n} findings</Link></p>}
       {evidence.held > 0 && <p className="mt-3 text-xs text-muted">{evidence.held} further finding{evidence.held === 1 ? " is" : "s are"} not shown yet, because {evidence.held === 1 ? "the study it rests on is" : "the studies they rest on are"} not quoted on OnCo yet.</p>}
       <p className="mt-3 text-xs text-muted">These findings show what the studies report. They do not weigh one option against another, and they cannot say what applies to one person.</p>
     </details>

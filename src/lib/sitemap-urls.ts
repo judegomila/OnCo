@@ -14,7 +14,8 @@ import { RANKING_SLUGS } from "./rankings";
 import { engineRoute, FORMATS, modalityRoute } from "./modular-formats";
 import { allTags } from "./tags";
 import { ukPathwayCancerIds, ukPathwayRoute } from "./uk-pathway";
-import { DECISION_TOOLS, toolRoute } from "./decision-tools";
+import { DECISION_TOOLS, toolById, toolRoute } from "./decision-tools";
+import { evidenceRoute, toolsWithEvidence } from "./card-evidence";
 import { COMPARE_SETS, compareRoute } from "./cancer-compare";
 import { pagedSectionParams, sectionRoute } from "./record-sections";
 import { autoCountryCodes, countryRoute } from "./country-pages";
@@ -111,6 +112,7 @@ export function sitemapUrls(): SitemapUrl[] {
   for (const id of guidelineCancerIds()) out.push({ url: absoluteUrl(`/guidelines/${id}/`) });
   for (const id of ukPathwayCancerIds()) add(ukPathwayRoute(id));
   for (const t of DECISION_TOOLS) add(toolRoute(t.id), t.asOf);
+  for (const id of toolsWithEvidence()) add(evidenceRoute(id), toolById(id)?.asOf);
   for (const s of COMPARE_SETS) add(compareRoute(s.anchorId), s.asOf);
   for (const slug of RANKING_SLUGS) add(`/rankings/${slug}/`);
   for (const f of FORMATS) add(engineRoute(f.id), newest.drug);

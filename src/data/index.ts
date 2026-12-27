@@ -80,6 +80,7 @@ import { ivermectinDrugs, ivermectinTrials, ivermectinPapers } from "./ivermecti
 import { papersTrialsWave1 } from "./papers-trials-wave1";
 import { trialKeyPapersWave1 } from "./trial-key-papers-wave1";
 import { papersCitedWave7 } from "./papers-cited-wave7";
+import { breastDecisionPaperLinks, papersBreastDecisions202612 } from "./papers-breast-decisions-2026-12";
 import { citedPaperLinksWave7 } from "./cited-paper-links-wave7";
 import { TRIAL_REGISTRY_OUTCOMES } from "./trial-registry-outcomes";
 import { TRIAL_REGISTRY_STATUS } from "./trial-registry-status";
@@ -592,6 +593,7 @@ const RAW_INPUTS: EntityInput[] = [
   ...papersWatch202609, ...papersWatch202611, ...trialsWatch202611, ...papersLandmark202612, ...shasqiTechnologies, ...shasqiDrugs, ...shasqiTrials, ...shasqiPapers, ...ivermectinDrugs, ...ivermectinTrials, ...ivermectinPapers,
   ...papersTrialsWave1,
   ...papersCitedWave7,
+  ...papersBreastDecisions202612,
   ...papersPeopleWave6,
   ...papersIdeasWave6,
   ...trialsIdeasWave6,
@@ -874,8 +876,9 @@ const RECORDS: EntityInput[] = RAW_INPUTS_DEDUPED.map((base) => {
   const raw = withNewsweekRank(withCensusFillBacklinks(applyMergeSupplements(applySpikeSupplements(base.kind === "cancer" ? mergeSpikeInto(base) : base))));
   // Paper pages written for DOIs a record cites in its external links by scripts/fetch-cited-papers.ts (wave 7): the
   // citing record, whatever its kind, gains the paper in `keyPapers`. Applied first so the kind-specific steps below see it.
-  const cited = citedPaperLinksWave7[raw.id];
-  let e: EntityInput = cited ? { ...raw, keyPapers: [...(raw.keyPapers ?? []), ...cited.filter((id) => !(raw.keyPapers ?? []).includes(id))] } : raw;
+  // The papers the early breast cancer decision claims cite (src/data/papers-breast-decisions-2026-12.ts) join the same way.
+  const cited = [...(citedPaperLinksWave7[raw.id] ?? []), ...(breastDecisionPaperLinks[raw.id] ?? [])];
+  let e: EntityInput = cited.length ? { ...raw, keyPapers: [...(raw.keyPapers ?? []), ...cited.filter((id) => !(raw.keyPapers ?? []).includes(id))] } : raw;
   const prs = PROTOCOLS_BY_RECORD[e.id];
   if (prs) e = { ...e, related: [...(e.related ?? []), ...prs.filter((id) => !(e.related ?? []).includes(id))] };
   // Patient education links (src/data/patient-education-links-2026-11.ts): NCCN Guidelines for Patients, NCI PDQ patient

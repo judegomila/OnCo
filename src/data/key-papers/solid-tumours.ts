@@ -16,7 +16,7 @@ export const papersSolidTumours: PaperInput[] = [
   p({ id: "paper-keynote-522-nejm-2022", name: "KEYNOTE-522: adding pembrolizumab before and after surgery in early triple-negative breast cancer",
     tldr: "Adding the immunotherapy pembrolizumab to chemotherapy before surgery, then continuing it afterwards, cut the risk of relapse or death by about a third in stage II-III triple-negative breast cancer and later improved survival.",
     summary: "Phase 3, double-blind trial randomising 1,174 patients with untreated stage II-III triple-negative breast cancer (2:1) to neoadjuvant pembrolizumab or placebo plus carboplatin-paclitaxel then anthracycline-cyclophosphamide, followed by surgery and nine cycles of adjuvant pembrolizumab or placebo. Dual primary endpoints were pathological complete response (pCR) and event-free survival (EFS).\n\nThe 2020 report showed pCR 64.8% vs 51.2%. This 2022 report showed the EFS benefit: 36-month EFS 84.5% vs 76.8% (HR 0.63). A 2024 report added an overall survival benefit (5-year OS 86.6% vs 81.7%, HR 0.66). It established chemo-immunotherapy as the standard for stage II-III TNBC regardless of PD-L1 status.",
-    journal: "New England Journal of Medicine", year: 2022, doi: "10.1056/NEJMoa2112651",
+    journal: "New England Journal of Medicine", year: 2022, doi: "10.1056/NEJMoa2112651", pmid: "35139274",
     authors: "Schmid P, Cortes J, Dent R, et al.", paperType: "rct", participants: 1174, changedPractice: true,
     findings: [
       "pCR (ypT0/Tis ypN0) 64.8% with pembrolizumab vs 51.2% with placebo, a 13.6-point absolute gain (2020 interim report).",
@@ -128,7 +128,7 @@ export const papersSolidTumours: PaperInput[] = [
   p({ id: "paper-natalee-nejm-2024", name: "NATALEE: three years of ribociclib after surgery in a broad population of hormone-receptor-positive early breast cancer",
     tldr: "Three years of the CDK4/6 inhibitor ribociclib added to hormone therapy reduced relapses in stage II-III hormone-receptor-positive breast cancer, including some node-negative patients.",
     summary: "Open-label phase 3 trial of 5,101 patients with hormone-receptor-positive, HER2-negative stage II or III early breast cancer, including node-negative patients with high-risk features, randomised to a non-steroidal aromatase inhibitor with or without three years of ribociclib at a reduced dose (400 mg daily). Primary endpoint was invasive disease-free survival.\n\nThree-year iDFS was 90.4% vs 87.1% (HR 0.75). Together with monarchE it established adjuvant CDK4/6 inhibition, but in a broader, lower-risk population and with a longer, lower-dose schedule.",
-    journal: "New England Journal of Medicine", year: 2024, doi: "10.1056/NEJMoa2305488",
+    journal: "New England Journal of Medicine", year: 2024, doi: "10.1056/NEJMoa2305488", pmid: "38507751",
     authors: "Slamon D, Lipatov O, Nowecki Z, et al.", paperType: "rct", participants: 5101, changedPractice: true,
     findings: [
       "Three-year invasive disease-free survival 90.4% vs 87.1%; HR 0.75 (95% CI 0.62-0.91).",
@@ -155,7 +155,7 @@ export const papersSolidTumours: PaperInput[] = [
   p({ id: "paper-olympia-nejm-2021", name: "OlympiA: a year of olaparib after surgery for BRCA-mutated, high-risk early breast cancer",
     tldr: "In women born with a BRCA1 or BRCA2 mutation whose early breast cancer was high risk, a year of the PARP inhibitor olaparib after standard treatment cut relapses by more than 40% and later improved survival.",
     summary: "Double-blind, placebo-controlled phase 3 trial of 1,836 patients with germline BRCA1/2 mutations and HER2-negative early breast cancer at high risk of recurrence, randomised to one year of olaparib or placebo after completing local therapy and chemotherapy. Primary endpoint was invasive disease-free survival.\n\nThree-year iDFS was 85.9% vs 77.1% (HR 0.58) and distant disease-free survival 87.5% vs 80.4%. A 2022 update showed improved overall survival (HR 0.68). It was the first adjuvant PARP inhibitor and made germline testing part of treatment planning rather than only risk counselling.",
-    journal: "New England Journal of Medicine", year: 2021, doi: "10.1056/NEJMoa2105215",
+    journal: "New England Journal of Medicine", year: 2021, doi: "10.1056/NEJMoa2105215", pmid: "34081848",
     authors: "Tutt ANJ, Garber JE, Kaufman B, et al.", paperType: "rct", participants: 1836, changedPractice: true,
     findings: [
       "Three-year invasive disease-free survival 85.9% vs 77.1%, an 8.8-point gain; HR 0.58 (99.5% CI 0.41-0.82).",
@@ -182,7 +182,7 @@ export const papersSolidTumours: PaperInput[] = [
   p({ id: "paper-katherine-nejm-2019", name: "KATHERINE: switching to T-DM1 when HER2-positive breast cancer survives pre-surgery treatment",
     tldr: "Women whose HER2-positive breast cancer was still present at surgery after chemotherapy and trastuzumab had half the risk of relapse if their post-surgery treatment was switched to the antibody-drug conjugate T-DM1 instead of continuing trastuzumab.",
     summary: "Open-label phase 3 trial of 1,486 patients with HER2-positive early breast cancer who had residual invasive disease in the breast or axilla after neoadjuvant taxane- and trastuzumab-based therapy, randomised to 14 cycles of adjuvant trastuzumab emtansine (T-DM1) or trastuzumab. Primary endpoint was invasive disease-free survival.\n\nThree-year iDFS was 88.3% vs 77.0% (HR 0.50). Later follow-up confirmed an overall survival benefit. It established the response-adapted strategy: treat before surgery, then escalate only for those with residual disease.",
-    journal: "New England Journal of Medicine", year: 2019, doi: "10.1056/NEJMoa1814017",
+    journal: "New England Journal of Medicine", year: 2019, doi: "10.1056/NEJMoa1814017", pmid: "30516102",
     authors: "von Minckwitz G, Huang CS, Mano MS, et al.", paperType: "rct", participants: 1486, changedPractice: true,
     findings: [
       "Three-year invasive disease-free survival 88.3% with T-DM1 vs 77.0% with trastuzumab, an 11.3-point gain; HR 0.50 (95% CI 0.39-0.64).",
@@ -240,7 +240,7 @@ export const papersSolidTumours: PaperInput[] = [
   p({ id: "paper-ascent-nejm-2021", name: "ASCENT: sacituzumab govitecan doubles survival in heavily pretreated metastatic triple-negative breast cancer",
     tldr: "In triple-negative breast cancer that had already been through at least two treatments, the TROP2 antibody-drug conjugate sacituzumab govitecan roughly doubled the time patients lived compared with standard chemotherapy.",
     summary: "Open-label phase 3 trial of 529 patients with relapsed or refractory metastatic triple-negative breast cancer after two or more prior chemotherapy regimens, randomised to sacituzumab govitecan or single-agent chemotherapy (eribulin, vinorelbine, capecitabine or gemcitabine). The primary endpoint was PFS in the 468 patients without brain metastases.\n\nMedian PFS was 5.6 vs 1.7 months (HR 0.41) and median overall survival 12.1 vs 6.7 months (HR 0.48). It converted the 2020 accelerated approval into a full approval and was the first ADC to show a survival benefit in TNBC.",
-    journal: "New England Journal of Medicine", year: 2021, doi: "10.1056/NEJMoa2028485",
+    journal: "New England Journal of Medicine", year: 2021, doi: "10.1056/NEJMoa2028485", pmid: "33882206",
     authors: "Bardia A, Hurvitz SA, Tolaney SM, et al.", paperType: "rct", participants: 529, changedPractice: true,
     findings: [
       "Median PFS 5.6 vs 1.7 months; HR 0.41 (95% CI 0.32-0.52).",

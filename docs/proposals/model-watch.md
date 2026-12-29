@@ -1,16 +1,16 @@
-# Models to consider (2026-12-22)
+# Models to consider (2026-12-29)
 
-Written by scripts/model-watch.ts. 100 more wait for a later run.
+Written by scripts/model-watch.ts. 88 more wait for a later run.
 
-- [MIC-DKFZ/nnFoundationViT](https://huggingface.co/MIC-DKFZ/nnFoundationViT): radiology, medical-imaging; 22 likes; licence cc-by-sa-4.0
-- [InstaDeepAI/NTv3_pretrained](https://huggingface.co/InstaDeepAI/NTv3_pretrained): genomics, biology; 23 likes; licence other
-- [Prior-Labs/tabpfn_3_5](https://huggingface.co/Prior-Labs/tabpfn_3_5): biology; 238 likes; licence other
-- [nvidia/NV-Reason-CT](https://huggingface.co/nvidia/NV-Reason-CT): medical-imaging; 99 likes; licence openmdw-1.1
-- [Aignostics/RudolfV-2-B](https://huggingface.co/Aignostics/RudolfV-2-B): pathology, histopathology, computational-pathology; 9 likes; licence other
-- [Aignostics/RudolfV-2-S](https://huggingface.co/Aignostics/RudolfV-2-S): pathology, histopathology, computational-pathology; 9 likes; licence other
-- [Aignostics/RudolfV-2](https://huggingface.co/Aignostics/RudolfV-2): pathology, histopathology, computational-pathology, biology; 21 likes; licence other
-- [arcinstitute/bolero-models](https://huggingface.co/arcinstitute/bolero-models): single-cell; 2 likes; licence mit
-- [prov-gigapath/prov-gigapath-flash](https://huggingface.co/prov-gigapath/prov-gigapath-flash): pathology, histopathology; 23 likes; licence apache-2.0
-- [prov-gigatime/gigatime-flash](https://huggingface.co/prov-gigatime/gigatime-flash): single-cell, pathology; 17 likes; licence apache-2.0
-- [tahoebio/Rhaister](https://huggingface.co/tahoebio/Rhaister): single-cell, genomics; 12 likes; licence apache-2.0
-- [biohub/ESMC-6B](https://huggingface.co/biohub/ESMC-6B): protein, biology; 45 likes; licence mit
+- [apple/simplefold2_3b](https://huggingface.co/apple/simplefold2_3b): protein, biology; 15 likes; licence apple-amlr
+- [biohub/ESMC-600M](https://huggingface.co/biohub/ESMC-600M): protein, biology; 21 likes; licence mit
+- [biohub/ESMFold2](https://huggingface.co/biohub/ESMFold2): protein, biology; 71 likes; licence mit
+- [HuggingFaceBio/Carbon-3B](https://huggingface.co/HuggingFaceBio/Carbon-3B): biology; 66 likes; licence apache-2.0
+- [Prior-Labs/tabpfn_3](https://huggingface.co/Prior-Labs/tabpfn_3): biology; 279 likes; licence other
+- [MahmoodLab/KRONOS2](https://huggingface.co/MahmoodLab/KRONOS2): pathology; 33 likes; licence cc-by-nc-nd-4.0
+- [genbio-ai/genbio-pathfm](https://huggingface.co/genbio-ai/genbio-pathfm): pathology, histopathology, biology; 39 likes; licence other
+- [Xaira-Therapeutics/X-Cell](https://huggingface.co/Xaira-Therapeutics/X-Cell): single-cell, perturbation-prediction, genomics, biology; 18 likes; licence cc-by-nc-sa-4.0
+- [nvidia/NV-Generate-MR-Brain](https://huggingface.co/nvidia/NV-Generate-MR-Brain): medical-imaging; 39 likes; licence other
+- [MBZUAI/MedMO-8B-Next](https://huggingface.co/MBZUAI/MedMO-8B-Next): histopathology, radiology; 18 likes; licence apache-2.0
+- [MBZUAI/MedMO-4B](https://huggingface.co/MBZUAI/MedMO-4B): histopathology, radiology; 17 likes; licence apache-2.0
+- [arcinstitute/ST-SE-Replogle](https://huggingface.co/arcinstitute/ST-SE-Replogle): single-cell, perturbation-prediction; 2 likes; licence other

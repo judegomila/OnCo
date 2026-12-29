@@ -1,11 +1,46 @@
-# Change proposals 2026-12-26
+# Change proposals 2026-12-29
 
-Drafted by scripts/propose-updates.ts from: factcheck 2026-12-07, trialChanges 2026-12-07, fda 2026-12-23, regional 2026-12-23.
+Drafted by scripts/propose-updates.ts from: factcheck 2026-12-28, trialChanges 2026-12-28, fda 2026-12-23, regional 2026-12-23.
 
 Review each line against its source. Apply by editing the file named; nothing in this list is applied automatically. EMA rows carry the reason a person is needed; the rows that passed every check were written on the auto branch by scripts/apply-proposals.ts and are listed at the end.
 
-## High confidence (27)
+## High confidence (30)
 
+- [ ] **Safety and Efficacy of KRT-232 in Combination With Acalabrutinib in Subjects With R/R DLBCL or R/R CLL** ([page](https://onco.cc/trials/nct04502394/)) · trial-results · `result / outcomes`
+  - current: (none)
+  - proposed: add the posted primary outcome with the registry as source
+  - evidence: ClinicalTrials.gov now has posted results for NCT04502394 (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT04502394?tab=results))
+  - file: `src/data/pipeline-trials-wave5.ts:3003`
+- [ ] **Safety and Efficacy of Mitazalimab in Combination With Chemotherapy in Pancreatic Cancer Patients** ([page](https://onco.cc/trials/nct04888312/)) · trial-results · `result / outcomes`
+  - current: (none)
+  - proposed: add the posted primary outcome with the registry as source
+  - evidence: ClinicalTrials.gov now has posted results for NCT04888312 (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT04888312?tab=results))
+  - file: `src/data/pipeline-trials-wave6.ts:6378`
+- [ ] **MajesTEC-3** ([page](https://onco.cc/trials/majestec-3/)) · trial-results · `result / outcomes`
+  - current: 36-month PFS 83.4% vs 29.7%; HR 0.17 (95% CI 0.12 to 0.23).
+  - proposed: add the posted primary outcome with the registry as source
+  - evidence: ClinicalTrials.gov now has posted results for NCT05083169 (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05083169?tab=results))
+  - file: `src/data/spikes/multiple-myeloma.ts:205`
+- [ ] **A Study to Evaluate the Efficacy and Safety of ONO-4538 in Combination With Ipilimumab and Chemotherapy in Chemotherapy-naïve Participants With HER2-negative Unresectable Advanced or Recurrent Gastric Cancer (Including Esophagogastric Junction Cancer)** ([page](https://onco.cc/trials/nct05144854/)) · trial-results · `result / outcomes`
+  - current: (none)
+  - proposed: add the posted primary outcome with the registry as source
+  - evidence: ClinicalTrials.gov now has posted results for NCT05144854 (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05144854?tab=results))
+  - file: `src/data/pipeline-trials-wave6.ts:5179`
+- [ ] **A Phase III Study of Ceralasertib Plus Durvalumab Versus Docetaxel in Patients With Non Small Cell Lung Cancer (NSCLC) Whose Disease Progressed On or After Prior Anti PD (L)1 Therapy And Platinum Based Chemotherapy** ([page](https://onco.cc/trials/nct05450692/)) · trial-results · `result / outcomes`
+  - current: (none)
+  - proposed: add the posted primary outcome with the registry as source
+  - evidence: ClinicalTrials.gov now has posted results for NCT05450692 (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05450692?tab=results))
+  - file: `src/data/pipeline-trials-wave2.ts:284`
+- [ ] **A Study to Investigate the Efficacy and Safety of ONO-4578 in Combination With Nivolumab and Chemotherapy in Chemotherapy-naïve Participants With HER2-negative Unresectable Advanced or Recurrent Gastric Cancer (Including Esophagogastric Junction Cancer)** ([page](https://onco.cc/trials/nct06256328/)) · trial-results · `result / outcomes`
+  - current: (none)
+  - proposed: add the posted primary outcome with the registry as source
+  - evidence: ClinicalTrials.gov now has posted results for NCT06256328 (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT06256328?tab=results))
+  - file: `src/data/pipeline-trials-wave6.ts:9833`
+- [ ] **CYTALUX™for the Intraoperative Imaging of Prostate Cancer** ([page](https://onco.cc/trials/nct06434909/)) · trial-results · `result / outcomes`
+  - current: (none)
+  - proposed: add the posted primary outcome with the registry as source
+  - evidence: ClinicalTrials.gov now has posted results for NCT06434909 (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT06434909?tab=results))
+  - file: `src/data/trials-entities-wave5.ts:223`
 - [ ] **Epacadostat (INCB024360) Added to Preoperative Chemoradiation in Patients With Locally Advanced Rectal Cancer** ([page](https://onco.cc/trials/nct03516708/)) · trial-results · `result / outcomes`
   - current: (none)
   - proposed: add the posted primary outcome with the registry as source
@@ -121,28 +156,8 @@ Review each line against its source. Apply by editing the file named; nothing in
   - proposed: add the posted primary outcome with the registry as source
   - evidence: ClinicalTrials.gov now has posted results for NCT06331299 (detected 2026-10-05). ([source](https://clinicaltrials.gov/study/NCT06331299?tab=results))
   - file: `src/data/pipeline-trials-wave2.ts:1087`
-- [ ] **Study to Evaluate CCS1477 in Advanced Tumours** ([page](https://onco.cc/trials/nct03568656/)) · trial-results · `result / outcomes`
-  - current: (none)
-  - proposed: add the posted primary outcome with the registry as source
-  - evidence: ClinicalTrials.gov now has posted results for NCT03568656 (detected 2026-09-28). ([source](https://clinicaltrials.gov/study/NCT03568656?tab=results))
-  - file: `src/data/products-portfolio-monitors.ts:367`
-- [ ] **A Study of Pirtobrutinib (LOXO-305) Versus Bendamustine Plus Rituximab (BR) in Untreated Patients With Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Lymphoma (SLL)** ([page](https://onco.cc/trials/nct05023980/)) · trial-results · `result / outcomes`
-  - current: Progression-free survival by independent review: hazard ratio 0.199 (95% CI 0.107 to 0.367) vs bendamustine plus rituximab; 24-month rate 93.4% vs 70.7%.
-  - proposed: add the posted primary outcome with the registry as source
-  - evidence: ClinicalTrials.gov now has posted results for NCT05023980 (detected 2026-09-28). ([source](https://clinicaltrials.gov/study/NCT05023980?tab=results))
-  - file: `src/data/pipeline-trials-wave6.ts:3573`
-- [ ] **ROSELLA / GOG-3073** ([page](https://onco.cc/trials/rosella/)) · trial-results · `result / outcomes`
-  - current: OS 16.0 vs 11.9 months (HR 0.65, final analysis).
-  - proposed: add the posted primary outcome with the registry as source
-  - evidence: ClinicalTrials.gov now has posted results for NCT05257408 (detected 2026-09-28). ([source](https://clinicaltrials.gov/study/NCT05257408?tab=results))
-  - file: `src/data/spikes/ovarian.ts:110`
-- [ ] **Study of BGB-11417 Monotherapy in Participants With Relapsed or Refractory Mantle Cell Lymphoma** ([page](https://onco.cc/trials/nct05471843/)) · trial-results · `result / outcomes`
-  - current: (none)
-  - proposed: add the posted primary outcome with the registry as source
-  - evidence: ClinicalTrials.gov now has posted results for NCT05471843 (detected 2026-09-28). ([source](https://clinicaltrials.gov/study/NCT05471843?tab=results))
-  - file: `src/data/pipeline-trials-wave5.ts:1547`
 
-## Medium confidence (379)
+## Medium confidence (447)
 
 - [ ] **A Clinical Trial Assessing BT-001 Alone and in Combination With Pembrolizumab in Metastatic or Advanced Solid Tumors** ([page](https://onco.cc/trials/nct04725331/)) · trial-status · `status`
   - current: historic
@@ -179,6 +194,11 @@ Review each line against its source. Apply by editing the file named; nothing in
   - proposed: withdrawn
   - evidence: ClinicalTrials.gov overall status is TERMINATED; recorded historic. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT03592264))
   - file: `src/data/company-pipeline-gap.ts:2628`
+- [ ] **A Phase II Clinical Trial Comparing the Efficacy of RO7198457 Versus Watchful Waiting in Patients With ctDNA-positive, Resected Stage II (High Risk) and Stage III Colorectal Cancer** ([page](https://onco.cc/trials/nct04486378/)) · trial-status · `status`
+  - current: active
+  - proposed: withdrawn
+  - evidence: ClinicalTrials.gov overall status is TERMINATED; recorded active. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT04486378))
+  - file: `src/data/pipeline-trials-wave6.ts:5987`
 - [ ] **A Rollover Protocol for Subjects Previously Treated With AGS-003** ([page](https://onco.cc/trials/nct01482949/)) · trial-status · `status`
   - current: historic
   - proposed: withdrawn
@@ -234,6 +254,11 @@ Review each line against its source. Apply by editing the file named; nothing in
   - proposed: withdrawn
   - evidence: ClinicalTrials.gov overall status is TERMINATED; recorded historic. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT05617755))
   - file: `src/data/company-pipeline-gap.ts:1446`
+- [ ] **Addition of Platinum-based Chemotherapy to Tislelizumab in PD-L1high Metastatic Non-small Cell Lung Cancer With a High Tumor Burden** ([page](https://onco.cc/trials/nct07715396/)) · trial-status · `status`
+  - current: planned
+  - proposed: withdrawn
+  - evidence: ClinicalTrials.gov overall status is WITHDRAWN; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07715396))
+  - file: `src/data/spikes/lung-registry-trials.ts:993`
 - [ ] **BI-1607 in Combination with Trastuzumab in Subjects with HER2-positive Advanced Solid Tumors** ([page](https://onco.cc/trials/nct05555251/)) · trial-status · `status`
   - current: historic
   - proposed: withdrawn
@@ -384,6 +409,11 @@ Review each line against its source. Apply by editing the file named; nothing in
   - proposed: withdrawn
   - evidence: ClinicalTrials.gov overall status is TERMINATED; recorded historic. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT06419634))
   - file: `src/data/company-pipeline-gap.ts:2076`
+- [ ] **Study of Eftilagimod Alfa (Efti) in Combination With Pembrolizumab and Chemotherapy Versus Placebo in Combination With Pembrolizumab and Chemotherapy ** ([page](https://onco.cc/trials/nct06726265/)) · trial-status · `status`
+  - current: active
+  - proposed: withdrawn
+  - evidence: ClinicalTrials.gov overall status is TERMINATED; recorded active. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT06726265))
+  - file: `src/data/pipeline-trials-wave4.ts:1347`
 - [ ] **Study of Haplo-HSCT + Rivogenlecleucel vs Haplo-HSCT + Post Transplant Cyclophosphamide in Patients With AML or MDS** ([page](https://onco.cc/trials/nct03699475/)) · trial-status · `status`
   - current: historic
   - proposed: withdrawn
@@ -424,6 +454,16 @@ Review each line against its source. Apply by editing the file named; nothing in
   - proposed: withdrawn
   - evidence: ClinicalTrials.gov overall status is TERMINATED; recorded historic. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT06299761))
   - file: `src/data/company-pipeline-gap.ts:2844`
+- [ ] **Study to Evaluate the Safety and Tolerability of EP0042** ([page](https://onco.cc/trials/nct04581512/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: withdrawn
+  - evidence: ClinicalTrials.gov overall status is TERMINATED; recorded recruiting. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT04581512))
+  - file: `src/data/pipeline-trials-wave6.ts:5293`
+- [ ] **Temozolomide Monotherapy or in Combination With Olaparib in Patients With Triple Negative Breast Cancer (TNBC)** ([page](https://onco.cc/trials/nct05128734/)) · trial-status · `status`
+  - current: planned
+  - proposed: withdrawn
+  - evidence: ClinicalTrials.gov overall status is WITHDRAWN; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT05128734))
+  - file: `src/data/spikes/tnbc-registry-trials.ts:357`
 - [ ] **TOWER** ([page](https://onco.cc/trials/tower/)) · trial-status · `status`
   - current: positive
   - proposed: withdrawn
@@ -449,6 +489,11 @@ Review each line against its source. Apply by editing the file named; nothing in
   - proposed: add { region: "US", year: <from label>, indication: <from label> } and set status to approved
   - evidence: openFDA has a label for "Danazol" ([source](https://open.fda.gov/apis/drug/label/))
   - file: `src/data/drugs-subtypes-wave.ts:249`
+- [ ] **Givinostat** ([page](https://onco.cc/drugs/givinostat/)) · drug-approval · `approvals / status`
+  - current: status phase-3; no US approval recorded
+  - proposed: add { region: "US", year: <from label>, indication: <from label> } and set status to approved
+  - evidence: openFDA has a label for "Givinostat" ([source](https://open.fda.gov/apis/drug/label/))
+  - file: `src/data/drugs-pipeline-wave1.ts:569`
 - [ ] **Ivermectin** ([page](https://onco.cc/drugs/ivermectin/)) · drug-approval · `approvals / status`
   - current: status phase-2; no US approval recorded
   - proposed: add { region: "US", year: <from label>, indication: <from label> } and set status to approved
@@ -474,6 +519,26 @@ Review each line against its source. Apply by editing the file named; nothing in
   - proposed: add { region: "US", year: <from label>, indication: <from label> } and set status to approved
   - evidence: openFDA has a label for "Pancrelipase" ([source](https://open.fda.gov/apis/drug/label/))
   - file: `src/data/spikes/pancreatic-treatment.ts:59`
+- [ ] **Exploratory Study of Super DC Cell Injection in Preventing Recurrence After Radical Surgery for Tumors** ([page](https://onco.cc/trials/nct07146672/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: completed
+  - evidence: ClinicalTrials.gov overall status is COMPLETED; recorded recruiting. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07146672))
+  - file: `src/data/pipeline-trials-wave6.ts:3059`
+- [ ] **Immunogenicity and Safety of Quadrivalent HPV Vaccine in Healthy Chinese Female Subjects Aged 9 to 19 Years** ([page](https://onco.cc/trials/nct05027776/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: completed
+  - evidence: ClinicalTrials.gov overall status is COMPLETED; recorded recruiting. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT05027776))
+  - file: `src/data/pipeline-trials-wave6.ts:8652`
+- [ ] **Safety and Efficacy of KRT-232 in Combination With Acalabrutinib in Subjects With R/R DLBCL or R/R CLL** ([page](https://onco.cc/trials/nct04502394/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: completed
+  - evidence: ClinicalTrials.gov overall status is COMPLETED; recorded recruiting. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT04502394))
+  - file: `src/data/pipeline-trials-wave5.ts:3003`
+- [ ] **To Evaluate the Safety and Immunogenicity of 15-valent HPV Recombinant Vaccine in Chinese People Aged 9-45 Years** ([page](https://onco.cc/trials/nct06756269/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: completed
+  - evidence: ClinicalTrials.gov overall status is COMPLETED; recorded recruiting. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT06756269))
+  - file: `src/data/pipeline-trials-wave6.ts:7253`
 - [ ] **Ensartinib** ([page](https://onco.cc/drugs/ensartinib/)) · regional-status · `EU`
   - current: under-review
   - proposed: EU entry from the register page (Authorised)
@@ -504,6 +569,530 @@ Review each line against its source. Apply by editing the file named; nothing in
   - evidence: EMA register: Beqalzi (sonrotoclax) Opinion (conditional). Register page: "Opinion: EMA has issued an opinion on this medicine", opinion Positive 2026-12-10. ([source](https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi))
   - why a person: CHMP opinion (Positive) without a Commission decision yet; the row would change again within weeks
   - file: `src/data/regional-approvals.ts`
+- [ ] **ESTIMABL2** ([page](https://onco.cc/trials/estimabl2/)) · trial-completion · `yearReported / calendar`
+  - current: 2022-04-01
+  - proposed: 2029-05-09
+  - evidence: Primary completion date moved from 2022-04-01 to 2029-05-09; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT01837745))
+  - file: `src/data/spikes/thyroid.ts:68`
+- [ ] **Abraxane® With or Without Mifepristone for Advanced, Glucocorticoid Receptor-Positive, Triple-Negative Breast Cancer** ([page](https://onco.cc/trials/nct02788981/)) · trial-status · `status`
+  - current: active
+  - proposed: completed
+  - evidence: Registry status moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT02788981))
+  - file: `src/data/trials-entities-wave5.ts:196`
+- [ ] **Abraxane® With or Without Mifepristone for Advanced, Glucocorticoid Receptor-Positive, Triple-Negative Breast Cancer** ([page](https://onco.cc/trials/nct02788981/)) · trial-completion · `yearReported / calendar`
+  - current: 2022-12-21
+  - proposed: 2026-10-23
+  - evidence: Primary completion date moved from 2022-12-21 to 2026-10-23; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT02788981))
+  - file: `src/data/trials-entities-wave5.ts:196`
+- [ ] **A Study of Nemtabrutinib (MK-1026) in Participants With Relapsed or Refractory Hematologic Malignancies (ARQ 531-101/MK-1026-001)** ([page](https://onco.cc/trials/nct03162536/)) · trial-completion · `yearReported / calendar`
+  - current: 2027-09-17
+  - proposed: 2027-01-07
+  - evidence: Primary completion date moved from 2027-09-17 to 2027-01-07; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT03162536))
+  - file: `src/data/pipeline-trials-wave5.ts:486`
+- [ ] **Extended Access of Momelotinib in Adults With Myelofibrosis** ([page](https://onco.cc/trials/nct03441113/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-12-11
+  - proposed: 2027-01-25
+  - evidence: Primary completion date moved from 2026-12-11 to 2027-01-25; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT03441113))
+  - file: `src/data/pipeline-trials-wave6.ts:8719`
+- [ ] **Maintenance Treatment With BGB-290 Versus Placebo in Participants With Platinum-sensitive Recurrent Ovarian Cancer** ([page](https://onco.cc/trials/nct03519230/)) · trial-status · `status`
+  - current: active
+  - proposed: completed
+  - evidence: Registry status moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT03519230))
+  - file: `src/data/pipeline-trials-wave6.ts:5933`
+- [ ] **Maintenance Treatment With BGB-290 Versus Placebo in Participants With Platinum-sensitive Recurrent Ovarian Cancer** ([page](https://onco.cc/trials/nct03519230/)) · trial-completion · `yearReported / calendar`
+  - current: 2025-12-01
+  - proposed: 2020-09-21
+  - evidence: Primary completion date moved from 2025-12-01 to 2020-09-21; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT03519230))
+  - file: `src/data/pipeline-trials-wave6.ts:5933`
+- [ ] **STAMP (EA6174)** ([page](https://onco.cc/trials/stamp-merkel/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-12-31
+  - proposed: 2027-12-31
+  - evidence: Primary completion date moved from 2026-12-31 to 2027-12-31; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT03712605))
+  - file: `src/data/spikes/lung-trial-sponsors.ts:162`
+- [ ] **A Study of Apalutamide in Participants With High-Risk, Localized or Locally Advanced Prostate Cancer Who Are Candidates for Radical Prostatectomy** ([page](https://onco.cc/trials/nct03767244/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-12-01
+  - proposed: 2026-11-30
+  - evidence: Primary completion date moved from 2026-12-01 to 2026-11-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT03767244))
+  - file: `src/data/pipeline-trials-wave6.ts:7319`
+- [ ] **KOMET-001** ([page](https://onco.cc/trials/komet-001/)) · trial-completion · `yearReported / calendar`
+  - current: 2028-10-16
+  - proposed: 2026-10-14
+  - evidence: Primary completion date moved from 2028-10-16 to 2026-10-14; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04067336))
+  - file: `src/data/spikes/aml.ts:347`
+- [ ] **A Study of Repotrectinib in Pediatric and Young Adult Subjects Harboring ALK, ROS1, OR NTRK1-3 Alterations** ([page](https://onco.cc/trials/nct04094610/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT04094610))
+  - file: `src/data/pipeline-trials-wave6.ts:606`
+- [ ] **A Study of Repotrectinib in Pediatric and Young Adult Subjects Harboring ALK, ROS1, OR NTRK1-3 Alterations** ([page](https://onco.cc/trials/nct04094610/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-09-30
+  - proposed: 2028-01-17
+  - evidence: Primary completion date moved from 2026-09-30 to 2028-01-17; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04094610))
+  - file: `src/data/pipeline-trials-wave6.ts:606`
+- [ ] **A Study of Tulmimetostat DZR123 (CPI-0209) in Patients With Advanced Solid Tumors and Lymphomas** ([page](https://onco.cc/trials/nct04104776/)) · trial-completion · `yearReported / calendar`
+  - current: 2030-02-27
+  - proposed: 2030-06-27
+  - evidence: Primary completion date moved from 2030-02-27 to 2030-06-27; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04104776))
+  - file: `src/data/pipeline-trials-wave5.ts:3675`
+- [ ] **A Study to Compare Standard Chemotherapy to Therapy With CPX-351 and/or Gilteritinib for Patients With Newly Diagnosed AML With or Without FLT3 Mutations** ([page](https://onco.cc/trials/nct04293562/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT04293562))
+  - file: `src/data/spikes/trial-sponsor-companies.ts:214`
+- [ ] **A Study to Compare Standard Chemotherapy to Therapy With CPX-351 and/or Gilteritinib for Patients With Newly Diagnosed AML With or Without FLT3 Mutations** ([page](https://onco.cc/trials/nct04293562/)) · trial-completion · `yearReported / calendar`
+  - current: 2029-06-30
+  - proposed: 2029-03-31
+  - evidence: Primary completion date moved from 2029-06-30 to 2029-03-31; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04293562))
+  - file: `src/data/spikes/trial-sponsor-companies.ts:214`
+- [ ] **Study to Evaluate Loncastuximab Tesirine With Rituximab Versus Immunochemotherapy in Participants With Relapsed or Refractory Diffuse Large B-Cell Lym** ([page](https://onco.cc/trials/nct04384484/)) · trial-status · `status`
+  - current: active
+  - proposed: completed
+  - evidence: Registry status moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT04384484))
+  - file: `src/data/pipeline-trials-wave4.ts:328`
+- [ ] **Study of Efficacy and Safety of LXH254 Combinations in Patients With Previously Treated Unresectable or Metastatic Melanoma** ([page](https://onco.cc/trials/nct04417621/)) · trial-completion · `yearReported / calendar`
+  - current: 2027-02-02
+  - proposed: 2027-06-04
+  - evidence: Primary completion date moved from 2027-02-02 to 2027-06-04; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04417621))
+  - file: `src/data/pipeline-trials-wave5.ts:3435`
+- [ ] **Evaluate the Efficacy, Immunogenicity and Safety of 9-valent HPV Recombinant Vaccine in Chinese Healthy Females** ([page](https://onco.cc/trials/nct04422366/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT04422366))
+  - file: `src/data/pipeline-trials-wave4.ts:658`
+- [ ] **TROPION-Lung05** ([page](https://onco.cc/trials/tropion-lung05/)) · trial-completion · `yearReported / calendar`
+  - current: 2023-03-10
+  - proposed: 2022-12-14
+  - evidence: Primary completion date moved from 2023-03-10 to 2022-12-14; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04484142))
+  - file: `src/data/spikes/nsclc.ts:85`
+- [ ] **Safety and Efficacy of KRT-232 in Combination With Acalabrutinib in Subjects With R/R DLBCL or R/R CLL** ([page](https://onco.cc/trials/nct04502394/)) · trial-completion · `yearReported / calendar`
+  - current: 2022-10
+  - proposed: 2024-04-04
+  - evidence: Primary completion date moved from 2022-10 to 2024-04-04; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04502394))
+  - file: `src/data/pipeline-trials-wave5.ts:3003`
+- [ ] **MonumenTAL-1** ([page](https://onco.cc/trials/monumental-1/)) · trial-status · `status`
+  - current: positive
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT04634552))
+  - file: `src/data/spikes/multiple-myeloma.ts:219`
+- [ ] **TROPION-Lung01** ([page](https://onco.cc/trials/tropion-lung01/)) · trial-status · `status`
+  - current: mixed
+  - proposed: completed
+  - evidence: Registry status moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT04656652))
+  - file: `src/data/spikes/trial-sponsor-companies.ts:437`
+- [ ] **Efficacy and Safety of Nemtabrutinib (MK-1026) in Participants With Hematologic Malignancies (MK-1026-003)** ([page](https://onco.cc/trials/nct04728893/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT04728893))
+  - file: `src/data/pipeline-trials-wave5.ts:2203`
+- [ ] **Safety and Efficacy of Mitazalimab in Combination With Chemotherapy in Pancreatic Cancer Patients** ([page](https://onco.cc/trials/nct04888312/)) · trial-status · `status`
+  - current: active
+  - proposed: completed
+  - evidence: Registry status moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT04888312))
+  - file: `src/data/pipeline-trials-wave6.ts:6378`
+- [ ] **Safety and Efficacy of Mitazalimab in Combination With Chemotherapy in Pancreatic Cancer Patients** ([page](https://onco.cc/trials/nct04888312/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-06-01
+  - proposed: 2025-07-03
+  - evidence: Primary completion date moved from 2026-06-01 to 2025-07-03; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04888312))
+  - file: `src/data/pipeline-trials-wave6.ts:6378`
+- [ ] **A Study of 177Lu-FAP-2286 in Advanced Solid Tumors** ([page](https://onco.cc/trials/nct04939610/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT04939610))
+  - file: `src/data/pipeline-trials-wave6.ts:4288`
+- [ ] **A Phase 1b/2 Study of Sonrotoclax (BGB-11417) as Monotherapy and in Various Combinations With Dexamethasone Plus Carfilzomib, Dexamethasone Plus Darat** ([page](https://onco.cc/trials/nct04973605/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-11
+  - proposed: 2029-09
+  - evidence: Primary completion date moved from 2026-11 to 2029-09; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04973605))
+  - file: `src/data/pipeline-trials-wave5.ts:3883`
+- [ ] **A Trial of AK117 (Anti-CD47 Antibody) in Patients With Acute Myeloid Leukemia** ([page](https://onco.cc/trials/nct04980885/)) · trial-status · `status`
+  - current: active
+  - proposed: completed
+  - evidence: Registry status moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT04980885))
+  - file: `src/data/pipeline-trials-wave6.ts:4410`
+- [ ] **A Trial of AK117 (Anti-CD47 Antibody) in Patients With Acute Myeloid Leukemia** ([page](https://onco.cc/trials/nct04980885/)) · trial-completion · `yearReported / calendar`
+  - current: 2025-09
+  - proposed: 2025-05-30
+  - evidence: Primary completion date moved from 2025-09 to 2025-05-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04980885))
+  - file: `src/data/pipeline-trials-wave6.ts:4410`
+- [ ] **TRAK-ER** ([page](https://onco.cc/trials/trak-er/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT04985266))
+  - file: `src/data/spikes/breast-residual-subclones.ts:636`
+- [ ] **TRAK-ER** ([page](https://onco.cc/trials/trak-er/)) · trial-completion · `yearReported / calendar`
+  - current: 2027-09-01
+  - proposed: 2028-09-01
+  - evidence: Primary completion date moved from 2027-09-01 to 2028-09-01; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04985266))
+  - file: `src/data/spikes/breast-residual-subclones.ts:636`
+- [ ] **Combination Therapy for the Treatment of Diffuse Midline Gliomas** ([page](https://onco.cc/trials/nct05009992/)) · trial-completion · `yearReported / calendar`
+  - current: 2027-12-31
+  - proposed: 2030-12-31
+  - evidence: Primary completion date moved from 2027-12-31 to 2030-12-31; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05009992))
+  - file: `src/data/company-pipeline-gap.ts:2538`
+- [ ] **A Study of Anvumetostat in Participants With Advanced MTAP-null Solid Tumors (MTAPESTRY 101)** ([page](https://onco.cc/trials/nct05094336/)) · trial-status · `status`
+  - current: active
+  - proposed: completed
+  - evidence: Registry status moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05094336))
+  - file: `src/data/pipeline-trials-wave6.ts:2398`
+- [ ] **Ivermectin with balstilimab or pembrolizumab in metastatic triple-negative breast cancer (Cedars-Sinai phase 1/2)** ([page](https://onco.cc/trials/nct05318469/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-10
+  - proposed: 2027-10
+  - evidence: Primary completion date moved from 2026-10 to 2027-10; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05318469))
+  - file: `src/data/ivermectin.ts:147`
+- [ ] **A Study to Evaluate Safety, Drug Levels and Effectiveness of CC-92480 (BMS-986348) in Combination With Other Treatments in Participants With Relapsed ** ([page](https://onco.cc/trials/nct05372354/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05372354))
+  - file: `src/data/pipeline-trials-wave5.ts:588`
+- [ ] **A Study to Evaluate Safety, Drug Levels and Effectiveness of CC-92480 (BMS-986348) in Combination With Other Treatments in Participants With Relapsed ** ([page](https://onco.cc/trials/nct05372354/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-10-12
+  - proposed: 2027-06-14
+  - evidence: Primary completion date moved from 2026-10-12 to 2027-06-14; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05372354))
+  - file: `src/data/pipeline-trials-wave5.ts:588`
+- [ ] **A Study of Treatment for Medulloblastoma Using Sodium Thiosulfate to Reduce Hearing Loss** ([page](https://onco.cc/trials/nct05382338/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05382338))
+  - file: `src/data/spikes/trial-sponsor-companies.ts:247`
+- [ ] **A Study of AK112 With or Without AK117 in Metastatic Colorectal Cancer** ([page](https://onco.cc/trials/nct05382442/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-05-15
+  - proposed: 2027-12-30
+  - evidence: Primary completion date moved from 2026-05-15 to 2027-12-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05382442))
+  - file: `src/data/pipeline-trials-wave5.ts:2901`
+- [ ] **Study of AZD9574 as Monotherapy and in Combination With Anti-cancer Agents in Participants With Advanced Solid Malignancies** ([page](https://onco.cc/trials/nct05417594/)) · trial-completion · `yearReported / calendar`
+  - current: 2028-02-07
+  - proposed: 2028-07-12
+  - evidence: Primary completion date moved from 2028-02-07 to 2028-07-12; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05417594))
+  - file: `src/data/pipeline-trials-wave6.ts:5595`
+- [ ] **A Study Comparing Talquetamab in Combination With Daratumumab or in Combination With Daratumumab and Pomalidomide Versus Daratumumab in Combination Wi** ([page](https://onco.cc/trials/nct05455320/)) · trial-completion · `yearReported / calendar`
+  - current: 2027-07-30
+  - proposed: 2025-11-03
+  - evidence: Primary completion date moved from 2027-07-30 to 2025-11-03; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05455320))
+  - file: `src/data/pipeline-trials-wave4.ts:1801`
+- [ ] **Study of Dato-DXd as Monotherapy and in Combination With Anti-cancer Agents in Patients With Advanced Solid Tumours (TROPION-PanTumor03)** ([page](https://onco.cc/trials/nct05489211/)) · trial-completion · `yearReported / calendar`
+  - current: 2027-10-01
+  - proposed: 2027-12-31
+  - evidence: Primary completion date moved from 2027-10-01 to 2027-12-31; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05489211))
+  - file: `src/data/pipeline-trials-wave5.ts:3729`
+- [ ] **A Phase 2 Study of ACR-368 in Endometrial Adenocarcinoma** ([page](https://onco.cc/trials/nct05548296/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05548296))
+  - file: `src/data/pipeline-trials-wave6.ts:4553`
+- [ ] **Safety and Efficacy Analysis of an Antibody Associated With a Chemotherapy for Patients With a Triple Negative Metastatic Breast Cancer** ([page](https://onco.cc/trials/nct05552001/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-10-01
+  - proposed: 2027-03-01
+  - evidence: Primary completion date moved from 2026-10-01 to 2027-03-01; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05552001))
+  - file: `src/data/spikes/tnbc-registry-trials.ts:49`
+- [ ] **SX-682 With Pembrolizumab for the Treatment of Metastatic or Recurrent Stage IIIC or IV Non-Small Cell Lung Cancer** ([page](https://onco.cc/trials/nct05570825/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05570825))
+  - file: `src/data/spikes/lung-registry-trials.ts:1496`
+- [ ] **Restoring Sensitivity To Immunotherapy In Advanced Triple Negative Breast Cancer Exploiting Ceralasertib Priming Followed By Combined Durvalumab/Nab-Paclitaxel** ([page](https://onco.cc/trials/nct05582538/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05582538))
+  - file: `src/data/spikes/tnbc-registry-trials.ts:1041`
+- [ ] **A Study Evaluating the Safety and Efficacy of Multiple Treatments in Participants With Multiple Myeloma** ([page](https://onco.cc/trials/nct05583617/)) · trial-completion · `yearReported / calendar`
+  - current: 2028-07-31
+  - proposed: 2032-05-01
+  - evidence: Primary completion date moved from 2028-07-31 to 2032-05-01; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05583617))
+  - file: `src/data/pipeline-trials-wave5.ts:984`
+- [ ] **ELACESTRANT in Women and Men With CDK4/6 Inhibitor-Naive Estrogen Receptor Positive, HER-2 Negative Metastatic Breast Cancer Study** ([page](https://onco.cc/trials/nct05596409/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-11
+  - proposed: 2026-05-30
+  - evidence: Primary completion date moved from 2026-11 to 2026-05-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05596409))
+  - file: `src/data/pipeline-trials-wave6.ts:2511`
+- [ ] **Combination Therapies With Adagrasib in Patients With Advanced NSCLC With KRAS G12C Mutation** ([page](https://onco.cc/trials/nct05609578/)) · trial-status · `status`
+  - current: active
+  - proposed: completed
+  - evidence: Registry status moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05609578))
+  - file: `src/data/pipeline-trials-wave6.ts:372`
+- [ ] **Combination Therapies With Adagrasib in Patients With Advanced NSCLC With KRAS G12C Mutation** ([page](https://onco.cc/trials/nct05609578/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-09-30
+  - proposed: 2026-10-19
+  - evidence: Primary completion date moved from 2026-09-30 to 2026-10-19; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05609578))
+  - file: `src/data/pipeline-trials-wave6.ts:372`
+- [ ] **Study of AK119 Combined With AK112 in Patients With Advanced Solid Tumors** ([page](https://onco.cc/trials/nct05689853/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05689853))
+  - file: `src/data/pipeline-trials-wave6.ts:6348`
+- [ ] **Study of AK119 Combined With AK112 in Patients With Advanced Solid Tumors** ([page](https://onco.cc/trials/nct05689853/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-12
+  - proposed: 2027-12
+  - evidence: Primary completion date moved from 2026-12 to 2027-12; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05689853))
+  - file: `src/data/pipeline-trials-wave6.ts:6348`
+- [ ] **A Study to Evaluate the Safety and Efficacy of A2B530, a Logic-gated CAR T, in Participants With Solid Tumors That Express CEA and Have Lost HLA-A*02 Expression** ([page](https://onco.cc/trials/nct05736731/)) · trial-status · `status`
+  - current: active
+  - proposed: completed
+  - evidence: Registry status moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05736731))
+  - file: `src/data/pipeline-trials-wave6.ts:9486`
+- [ ] **A Study to Evaluate the Safety and Efficacy of A2B530, a Logic-gated CAR T, in Participants With Solid Tumors That Express CEA and Have Lost HLA-A*02 Expression** ([page](https://onco.cc/trials/nct05736731/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-12
+  - proposed: 2025-04-14
+  - evidence: Primary completion date moved from 2026-12 to 2025-04-14; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05736731))
+  - file: `src/data/pipeline-trials-wave6.ts:9486`
+- [ ] **DETERMINE Trial Treatment Arm 05: Vemurafenib in Combination With Cobimetinib in Adult Patients With BRAF Positive Cancers.** ([page](https://onco.cc/trials/nct05768178/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05768178))
+  - file: `src/data/spikes/colorectal-registry-trials.ts:1485`
+- [ ] **DETERMINE Trial Treatment Arm 05: Vemurafenib in Combination With Cobimetinib in Adult Patients With BRAF Positive Cancers.** ([page](https://onco.cc/trials/nct05768178/)) · trial-completion · `yearReported / calendar`
+  - current: 2029-10
+  - proposed: 2035-11
+  - evidence: Primary completion date moved from 2029-10 to 2035-11; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05768178))
+  - file: `src/data/spikes/colorectal-registry-trials.ts:1485`
+- [ ] **Study to Evaluate Adverse Events, and Change in Disease Activity, When Intravenously (IV) Infused With Livmoniplimab in Combination With IV Infused Bu** ([page](https://onco.cc/trials/nct05822752/)) · trial-status · `status`
+  - current: active
+  - proposed: completed
+  - evidence: Registry status moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05822752))
+  - file: `src/data/pipeline-trials-wave5.ts:318`
+- [ ] **Study to Evaluate Adverse Events, and Change in Disease Activity, When Intravenously (IV) Infused With Livmoniplimab in Combination With IV Infused Bu** ([page](https://onco.cc/trials/nct05822752/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-11
+  - proposed: 2026-11-12
+  - evidence: Primary completion date moved from 2026-11 to 2026-11-12; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05822752))
+  - file: `src/data/pipeline-trials-wave5.ts:318`
+- [ ] **Efficacy and Safety of KN026 in Combination With HB1801 in the First-line Treatment of Subjects With HER2-positive Recurrent or Metastatic Breast Cancer** ([page](https://onco.cc/trials/nct05838066/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05838066))
+  - file: `src/data/pipeline-trials-wave2.ts:554`
+- [ ] **Efficacy and Safety of KN026 in Combination With HB1801 in the First-line Treatment of Subjects With HER2-positive Recurrent or Metastatic Breast Cancer** ([page](https://onco.cc/trials/nct05838066/)) · trial-completion · `yearReported / calendar`
+  - current: 2025-07-31
+  - proposed: 2027-12-31
+  - evidence: Primary completion date moved from 2025-07-31 to 2027-12-31; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05838066))
+  - file: `src/data/pipeline-trials-wave2.ts:554`
+- [ ] **A Study of AK104 With Chemotherapy as First-line Treatment in Patients With Advanced Pancreatic Cancer** ([page](https://onco.cc/trials/nct05859750/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05859750))
+  - file: `src/data/pipeline-trials-wave6.ts:9344`
+- [ ] **A Study of AK104 With Chemotherapy as First-line Treatment in Patients With Advanced Pancreatic Cancer** ([page](https://onco.cc/trials/nct05859750/)) · trial-completion · `yearReported / calendar`
+  - current: 2025-06
+  - proposed: 2027-01
+  - evidence: Primary completion date moved from 2025-06 to 2027-01; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05859750))
+  - file: `src/data/pipeline-trials-wave6.ts:9344`
+- [ ] **Vepdegestrant (ARV-471/PF-07850327) + Palbociclib vs Letrozole + Palbociclib in ER(+)/HER2(-) Advanced Breast Cancer** ([page](https://onco.cc/trials/nct05909397/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-12-30
+  - proposed: 2027-06-30
+  - evidence: Primary completion date moved from 2026-12-30 to 2027-06-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05909397))
+  - file: `src/data/pipeline-trials-wave6.ts:6516`
+- [ ] **Phase 2 Futibatinib in Combination With PD-1 Antibody Based Standard of Care in Solid Tumors** ([page](https://onco.cc/trials/nct05945823/)) · trial-status · `status`
+  - current: active
+  - proposed: completed
+  - evidence: Registry status moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05945823))
+  - file: `src/data/pipeline-trials-wave6.ts:2935`
+- [ ] **Phase 2 Futibatinib in Combination With PD-1 Antibody Based Standard of Care in Solid Tumors** ([page](https://onco.cc/trials/nct05945823/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-10-01
+  - proposed: 2026-01-28
+  - evidence: Primary completion date moved from 2026-10-01 to 2026-01-28; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05945823))
+  - file: `src/data/pipeline-trials-wave6.ts:2935`
+- [ ] **A Phase II/III Study of HR070803 in Combination With Oxaliplatin, 5-fluorouracil, Calcium Folinate and Bevacizumab Versus FOLFOX in Combination With Bevacizumab for First-line Treatment of Advanced Colorectal Cancer** ([page](https://onco.cc/trials/nct05945901/)) · trial-completion · `yearReported / calendar`
+  - current: 2025-12-01
+  - proposed: 2026-09-21
+  - evidence: Primary completion date moved from 2025-12-01 to 2026-09-21; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05945901))
+  - file: `src/data/pipeline-trials-wave2.ts:1105`
+- [ ] **Cetuximab and Envafolimab Plus mFOLFOXIRI as First-line Treatment for RAS/BRAF Wild-type, MSS, Unresectable Left-side Metastatic Colorectal Cancer** ([page](https://onco.cc/trials/nct05959356/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-12-31
+  - proposed: 2027-07-30
+  - evidence: Primary completion date moved from 2026-12-31 to 2027-07-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05959356))
+  - file: `src/data/spikes/colorectal-registry-trials.ts:2378`
+- [ ] **Study of Lutetium (177Lu) Vipivotide Tetraxetan in mCRPC Participants With Moderately and Severely Impaired and With Normal Renal Function** ([page](https://onco.cc/trials/nct06004661/)) · trial-status · `status`
+  - current: active
+  - proposed: completed
+  - evidence: Registry status moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT06004661))
+  - file: `src/data/pipeline-trials-wave5.ts:3889`
+- [ ] **Study of Lutetium (177Lu) Vipivotide Tetraxetan in mCRPC Participants With Moderately and Severely Impaired and With Normal Renal Function** ([page](https://onco.cc/trials/nct06004661/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-11-06
+  - proposed: 2026-11-03
+  - evidence: Primary completion date moved from 2026-11-06 to 2026-11-03; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06004661))
+  - file: `src/data/pipeline-trials-wave5.ts:3889`
+- [ ] **Enhanced Dermatological Care to Reduce Rash and Paronychia in Epidermal Growth Factor Receptor (EGRF)-Mutated Non-Small Cell Lung Cancer (NSCLC) Treated First-line With Amivantamab Plus Lazertinib** ([page](https://onco.cc/trials/nct06120140/)) · trial-completion · `yearReported / calendar`
+  - current: 2027-05-31
+  - proposed: 2027-04-19
+  - evidence: Primary completion date moved from 2027-05-31 to 2027-04-19; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06120140))
+  - file: `src/data/pipeline-trials-wave6.ts:4282`
+- [ ] **A First-in-human Dose Escalation and Expansion Study to Evaluate the Safety, and Tolerability of AZD8421 Alone or in Combination in Participants With ** ([page](https://onco.cc/trials/nct06188520/)) · trial-completion · `yearReported / calendar`
+  - current: 2027-06-30
+  - proposed: 2026-12-01
+  - evidence: Primary completion date moved from 2027-06-30 to 2026-12-01; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06188520))
+  - file: `src/data/pipeline-trials-wave5.ts:102`
+- [ ] **A Study of Sacituzumab Tirumotecan (MK-2870) as a Single Agent and in Combination With Pembrolizumab (MK-3475) Versus Treatment of Physician's Choice in Participants With HR+/HER2- Unresectable Locally Advanced or Metastatic Breast Cancer (MK-2870-010)** ([page](https://onco.cc/trials/nct06312176/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT06312176))
+  - file: `src/data/pipeline-trials-wave6.ts:2300`
+- [ ] **The Sagittarius Trial** ([page](https://onco.cc/trials/nct06490536/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-03-01
+  - proposed: 2031-07-01
+  - evidence: Primary completion date moved from 2026-03-01 to 2031-07-01; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06490536))
+  - file: `src/data/spikes/colorectal-registry-trials.ts:975`
+- [ ] **FDA018-ADC vs Investigator's Choice Chemotherapy to Treat Locally Advanced, Recurrent or Metastatic Triple-negative Breast Cancer** ([page](https://onco.cc/trials/nct06519370/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-08-18
+  - proposed: 2027-12-20
+  - evidence: Primary completion date moved from 2026-08-18 to 2027-12-20; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06519370))
+  - file: `src/data/pipeline-trials-wave2.ts:1117`
+- [ ] **A Study of AZD0486 Monotherapy or in Combination With Other Anti-Cancer Agents for Mature B-Cell Malignancies** ([page](https://onco.cc/trials/nct06564038/)) · trial-completion · `yearReported / calendar`
+  - current: 2030-05-20
+  - proposed: 2029-07-11
+  - evidence: Primary completion date moved from 2030-05-20 to 2029-07-11; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06564038))
+  - file: `src/data/pipeline-trials-wave5.ts:3447`
+- [ ] **A Study of Neoadjuvant Dostarlimab Plus Capecitabine Plus Oxaliplatin (CAPEOX) Vs CAPEOX With Previously Untreated T4N0 or Stage III Mismatch Repair Proficient (MMRp)/Microsatellite Stable (MSS) Colon Cancer** ([page](https://onco.cc/trials/nct06567782/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT06567782))
+  - file: `src/data/pipeline-trials-wave6.ts:1553`
+- [ ] **A Study of Neoadjuvant Dostarlimab Plus Capecitabine Plus Oxaliplatin (CAPEOX) Vs CAPEOX With Previously Untreated T4N0 or Stage III Mismatch Repair Proficient (MMRp)/Microsatellite Stable (MSS) Colon Cancer** ([page](https://onco.cc/trials/nct06567782/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-11-23
+  - proposed: 2027-03-16
+  - evidence: Primary completion date moved from 2026-11-23 to 2027-03-16; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06567782))
+  - file: `src/data/pipeline-trials-wave6.ts:1553`
+- [ ] **Study of Patritumab Deruxtecan in Participants With Gastrointestinal Cancers (MK-1022-011) (HERTHENA-PanTumor02)** ([page](https://onco.cc/trials/nct06596694/)) · trial-completion · `yearReported / calendar`
+  - current: 2028-12-07
+  - proposed: 2027-06-30
+  - evidence: Primary completion date moved from 2028-12-07 to 2027-06-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06596694))
+  - file: `src/data/pipeline-trials-wave6.ts:5125`
+- [ ] **A Study of AK104 in Subjects With Unresectable Locally Advanced NSCLC** ([page](https://onco.cc/trials/nct06617416/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-10-28
+  - proposed: 2027-10-28
+  - evidence: Primary completion date moved from 2026-10-28 to 2027-10-28; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06617416))
+  - file: `src/data/pipeline-trials-wave4.ts:1682`
+- [ ] **Trial to Evaluate Acasunlimab and Pembrolizumab Combination Superiority Over Standard of Care Docetaxel in Non-Small Cell Lung Cancer (ABBIL1TY NSCLC-06)** ([page](https://onco.cc/trials/nct06635824/)) · trial-completion · `yearReported / calendar`
+  - current: 2027-07-30
+  - proposed: 2028-05-31
+  - evidence: Primary completion date moved from 2027-07-30 to 2028-05-31; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06635824))
+  - file: `src/data/pipeline-trials-wave2.ts:889`
+- [ ] **A Study to Investigate Sonrotoclax Combined With Zanubrutinib Versus Zanubrutinib Alone in Participants With Previously Untreated Chronic Lymphocytic Leukemia** ([page](https://onco.cc/trials/nct06637501/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-11
+  - proposed: 2027-03
+  - evidence: Primary completion date moved from 2026-11 to 2027-03; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06637501))
+  - file: `src/data/pipeline-trials-wave6.ts:8616`
+- [ ] **AK112 and Cadonilimab Combined With Chemotherapy for 1L Treatment of Metastatic Pancreatic Cancer** ([page](https://onco.cc/trials/nct06646055/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-12-30
+  - proposed: 2026-07-30
+  - evidence: Primary completion date moved from 2026-12-30 to 2026-07-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06646055))
+  - file: `src/data/pipeline-trials-wave5.ts:756`
+- [ ] **Neoadjuvant Short-Course Radiotherapy With or Without Chemotherapy and AK112 in Locally Advanced Rectal Cancer** ([page](https://onco.cc/trials/nct06718543/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-10-31
+  - proposed: 2027-05-31
+  - evidence: Primary completion date moved from 2026-10-31 to 2027-05-31; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06718543))
+  - file: `src/data/spikes/colorectal-registry-trials.ts:3598`
+- [ ] **Study of ECI830 Single Agent or in Combination in Patients With Advanced HR+/HER2- Breast Cancer and in Patients With Other Advanced Solid Tumors** ([page](https://onco.cc/trials/nct06726148/)) · trial-completion · `yearReported / calendar`
+  - current: 2028-09-25
+  - proposed: 2030-12-19
+  - evidence: Primary completion date moved from 2028-09-25 to 2030-12-19; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06726148))
+  - file: `src/data/pipeline-trials-wave5.ts:2161`
+- [ ] **DOC1021 Dendritic Cell Immunotherapy for Treatment of Newly Diagnosed Adult Glioblastoma (GBM)** ([page](https://onco.cc/trials/nct06805305/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT06805305))
+  - file: `src/data/pipeline-trials-wave6.ts:4933`
+- [ ] **Study of Daraxonrasib (RMC-6236) in Patients With RAS Mutated NSCLC (RASolve 301)** ([page](https://onco.cc/trials/nct06881784/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT06881784))
+  - file: `src/data/pipeline-trials-wave4.ts:1837`
+- [ ] **A Study of Carmustine With and Without Ethanol in Subjects With Lymphoma** ([page](https://onco.cc/trials/nct06915246/)) · trial-completion · `yearReported / calendar`
+  - current: 2027-03-31
+  - proposed: 2027-10-30
+  - evidence: Primary completion date moved from 2027-03-31 to 2027-10-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06915246))
+  - file: `src/data/pipeline-trials-wave5.ts:1695`
+- [ ] **Phase III Study of Rilvegostomig in Combination With Bevacizumab With or Without Tremelimumab as First-line Treatment of Hepatocellular Carcinoma** ([page](https://onco.cc/trials/nct06921785/)) · trial-completion · `yearReported / calendar`
+  - current: 2030-03-15
+  - proposed: 2030-09-30
+  - evidence: Primary completion date moved from 2030-03-15 to 2030-09-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06921785))
+  - file: `src/data/pipeline-trials-wave4.ts:1169`
+- [ ] **AK129 Combination Therapy for Advanced Solid Tumors** ([page](https://onco.cc/trials/nct06943820/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT06943820))
+  - file: `src/data/pipeline-trials-wave5.ts:1433`
+- [ ] **AK129 Combination Therapy for Advanced Solid Tumors** ([page](https://onco.cc/trials/nct06943820/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-12
+  - proposed: 2027-06
+  - evidence: Primary completion date moved from 2026-12 to 2027-06; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06943820))
+  - file: `src/data/pipeline-trials-wave5.ts:1433`
+- [ ] **A Study of INCB123667 in Participants With Platinum-Resistant Ovarian Cancer With Cyclin E1 Overexpression** ([page](https://onco.cc/trials/nct07023627/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT07023627))
+  - file: `src/data/pipeline-trials-wave5.ts:2895`
+- [ ] **Iparomlimab/Tuvonralimab Integrating With Total Neoadjuvant Therapy for pMMR/MSS Locally Advanced Rectal Cancer (IT-TNT)** ([page](https://onco.cc/trials/nct07026422/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT07026422))
+  - file: `src/data/spikes/colorectal-registry-trials.ts:3832`
+- [ ] **Iparomlimab/Tuvonralimab Integrating With Total Neoadjuvant Therapy for pMMR/MSS Locally Advanced Rectal Cancer (IT-TNT)** ([page](https://onco.cc/trials/nct07026422/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-11-30
+  - proposed: 2027-06-30
+  - evidence: Primary completion date moved from 2026-11-30 to 2027-06-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07026422))
+  - file: `src/data/spikes/colorectal-registry-trials.ts:3832`
+- [ ] **Fluorescence Lymph Node Mapping for Colon Cancer Surgery** ([page](https://onco.cc/trials/nct07060443/)) · trial-completion · `yearReported / calendar`
+  - current: 2028-12-31
+  - proposed: 2029-03-31
+  - evidence: Primary completion date moved from 2028-12-31 to 2029-03-31; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07060443))
+  - file: `src/data/spikes/colorectal-registry-trials.ts:1685`
+- [ ] **A Trial of Adebrelimab Plus (SHR-A1811/SHR-A1904 With Chemotherapy) or SHR-8068 as Treatment for Gastric/GEJ Cancer** ([page](https://onco.cc/trials/nct07110571/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-08
+  - proposed: 2027-08
+  - evidence: Primary completion date moved from 2026-08 to 2027-08; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07110571))
+  - file: `src/data/pipeline-trials-wave6.ts:4529`
+- [ ] **A Clinical Trial to Test if an Investigational Combination Therapy With BNT326 and BNT327 is Safe and Potentially Beneficial for People With Advanced ** ([page](https://onco.cc/trials/nct07111520/)) · trial-completion · `yearReported / calendar`
+  - current: 2028-11
+  - proposed: 2029-05
+  - evidence: Primary completion date moved from 2028-11 to 2029-05; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07111520))
+  - file: `src/data/pipeline-trials-wave5.ts:546`
+- [ ] **A Clinical Study of Calderasib (MK-1084) in People With Advanced Solid Tumors (MK-1084-014)** ([page](https://onco.cc/trials/nct07209111/)) · trial-completion · `yearReported / calendar`
+  - current: 2032-04-09
+  - proposed: 2029-03-19
+  - evidence: Primary completion date moved from 2032-04-09 to 2029-03-19; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07209111))
+  - file: `src/data/pipeline-trials-wave6.ts:6120`
+- [ ] **AZD0486 1L Therapy for Elderly or Unfit Participants With LBCL** ([page](https://onco.cc/trials/nct07215585/)) · trial-completion · `yearReported / calendar`
+  - current: 2030-06-10
+  - proposed: 2030-09-09
+  - evidence: Primary completion date moved from 2030-06-10 to 2030-09-09; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07215585))
+  - file: `src/data/pipeline-trials-wave2.ts:1465`
+- [ ] **KEYMAKER-U04 Substudy 04D: A Clinical Study of New Treatments Given With Enfortumab Vedotin and Pembrolizumab in People With Urothelial Cancer (MK-3475-04D/KEYMAKER-U04)** ([page](https://onco.cc/trials/nct07232602/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT07232602))
+  - file: `src/data/pipeline-trials-wave6.ts:1737`
+- [ ] **A Clinical Study of MK-1084 With Other Treatments for Non-small Cell Lung Cancer (MK-3475-01F)** ([page](https://onco.cc/trials/nct07286149/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT07286149))
+  - file: `src/data/pipeline-trials-wave6.ts:3282`
+- [ ] **TROP2 CAREngineered Cord Blood-Derived NK Cells + Belzutifan In Pancreatic Cancer** ([page](https://onco.cc/trials/nct07377526/)) · trial-status · `status`
+  - proposed: recruiting
+  - evidence: Registry status moved from SUSPENDED to RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT07377526))
+  - file: `src/data/trials.ts:1`
+- [ ] **BGB-43395 Plus Letrozole Versus CDK4/6i Plus Letrozole for Patients With Advanced or Metastatic HR+/HER2- Breast Cancer Who Have Not Received Prior Treatment for Advanced or Metastatic Disease** ([page](https://onco.cc/trials/nct07492641/)) · trial-completion · `yearReported / calendar`
+  - current: 2029-04
+  - proposed: 2029-06
+  - evidence: Primary completion date moved from 2029-04 to 2029-06; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07492641))
+  - file: `src/data/pipeline-trials-wave2.ts:1291`
+- [ ] **Evaluation of the Safety and Efficacy of Abenacianine (VGT-309) to Identify Cancer in Subjects Undergoing Surgery for Cancer in the Lung** ([page](https://onco.cc/trials/nct07499674/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: active
+  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT07499674))
+  - file: `src/data/pipeline-trials-wave6.ts:5837`
+- [ ] **Evaluation of the Safety and Efficacy of Abenacianine (VGT-309) to Identify Cancer in Subjects Undergoing Surgery for Cancer in the Lung** ([page](https://onco.cc/trials/nct07499674/)) · trial-completion · `yearReported / calendar`
+  - current: 2026-12
+  - proposed: 2026-12-14
+  - evidence: Primary completion date moved from 2026-12 to 2026-12-14; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07499674))
+  - file: `src/data/pipeline-trials-wave6.ts:5837`
+- [ ] **A Single-arm, Exploratory Clinical Study Evaluating the Efficacy and Safety of Bevacizumab in Combination With Anlotinib and Etoposide as First-line Therapy for** ([page](https://onco.cc/trials/nct07728955/)) · trial-completion · `yearReported / calendar`
+  - current: 2027-12-31
+  - proposed: 2027-11-30
+  - evidence: Primary completion date moved from 2027-12-31 to 2027-11-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07728955))
+  - file: `src/data/spikes/lung-registry-trials.ts:481`
+- [ ] **Study of TUB-040 in Participants With Unresectable or Metastatic Nonsquamous Non-small Cell Lung Cancer** ([page](https://onco.cc/trials/nct07806773/)) · trial-completion · `yearReported / calendar`
+  - current: 2029-05
+  - proposed: 2028-06
+  - evidence: Primary completion date moved from 2029-05 to 2028-06; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07806773))
+  - file: `src/data/spikes/lung-registry-trials.ts:896`
 - [ ] **Prostate Radiation Therapy or Short-Term Androgen Deprivation Therapy and Pelvic Lymph Node Radiation Therapy With or Without Prostate Radiation Therapy in Treating Patients With a Rising Prostate Specific Antigen (PSA) After Surgery for Prostate Cancer** ([page](https://onco.cc/trials/nct00567580/)) · trial-status · `status`
   - current: positive
   - proposed: completed
@@ -1809,244 +2398,44 @@ Review each line against its source. Apply by editing the file named; nothing in
   - proposed: 2028-03-24
   - evidence: Primary completion date moved from 2028-03-19 to 2028-03-24; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07476287))
   - file: `src/data/pipeline-trials-wave5.ts:1421`
-- [ ] **Study Of Entrectinib (Rxdx-101) in Children and Adolescents With Locally Advanced Or Metastatic Solid Or Primary CNS Tumors And/Or Who Have No Satisfactory Treatment Options** ([page](https://onco.cc/trials/nct02650401/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-06-30
-  - proposed: 2027-06-30
-  - evidence: Primary completion date moved from 2026-06-30 to 2027-06-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT02650401))
-  - file: `src/data/pipeline-trials-wave6.ts:5143`
-- [ ] **A Study to Find Out How Safe REGN5668 is and How Well it Works In Adult Women When Given With Either Cemiplimab, or Cemiplimab + Fianlimab, or Ubamata** ([page](https://onco.cc/trials/nct04590326/)) · trial-completion · `yearReported / calendar`
-  - current: 2027-03-25
-  - proposed: 2028-11-08
-  - evidence: Primary completion date moved from 2027-03-25 to 2028-11-08; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04590326))
-  - file: `src/data/pipeline-trials-wave5.ts:636`
-- [ ] **Substudy 03A: A Study of Immune and Targeted Combination Therapies in Participants With First Line (1L) Renal Cell Carcinoma (MK-3475-03A)** ([page](https://onco.cc/trials/nct04626479/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-08-21
-  - proposed: 2026-08-10
-  - evidence: Primary completion date moved from 2026-08-21 to 2026-08-10; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04626479))
-  - file: `src/data/pipeline-trials-wave6.ts:2198`
-- [ ] **Substudy 03B: A Study of Immune and Targeted Combination Therapies in Participants With Second Line Plus (2L+) Renal Cell Carcinoma (MK-3475-03B/KEYMAKER-U03)** ([page](https://onco.cc/trials/nct04626518/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-08-21
-  - proposed: 2026-07-23
-  - evidence: Primary completion date moved from 2026-08-21 to 2026-07-23; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04626518))
-  - file: `src/data/pipeline-trials-wave6.ts:5797`
-- [ ] **Study of BTK Inhibitor LOXO-305 Versus Approved BTK Inhibitor Drugs in Patients With Mantle Cell Lymphoma (MCL)** ([page](https://onco.cc/trials/nct04662255/)) · trial-completion · `yearReported / calendar`
-  - current: 2027-01
-  - proposed: 2027-11
-  - evidence: Primary completion date moved from 2027-01 to 2027-11; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04662255))
-  - file: `src/data/pipeline-trials-wave6.ts:7790`
-- [ ] **Belzutifan/MK-6482 for the Treatment of Advanced Pheochromocytoma/Paraganglioma (PPGL), Pancreatic Neuroendocrine Tumor (pNET), Von Hippel-Lindau (VHL** ([page](https://onco.cc/trials/nct04924075/)) · trial-completion · `yearReported / calendar`
-  - current: 2029-12-27
-  - proposed: 2032-11-18
-  - evidence: Primary completion date moved from 2029-12-27 to 2032-11-18; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04924075))
-  - file: `src/data/pipeline-trials-wave5.ts:1862`
-- [ ] **Study to Determine the Dose and Safety of Asciminib in Pediatric Patients With Chronic Myeloid Leukemia** ([page](https://onco.cc/trials/nct04925479/)) · trial-completion · `yearReported / calendar`
-  - current: 2027-09-21
-  - proposed: 2027-09-02
-  - evidence: Primary completion date moved from 2027-09-21 to 2027-09-02; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04925479))
-  - file: `src/data/pipeline-trials-wave6.ts:3561`
-- [ ] **MajesTEC-3** ([page](https://onco.cc/trials/majestec-3/)) · trial-completion · `yearReported / calendar`
-  - current: 2025-09-15
-  - proposed: 2025-08-01
-  - evidence: Primary completion date moved from 2025-09-15 to 2025-08-01; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05083169))
-  - file: `src/data/spikes/multiple-myeloma.ts:205`
-- [ ] **Study of JDQ443 in Comparison With Docetaxel in Participants With Locally Advanced or Metastatic KRAS G12C Mutant Non-small Cell Lung Cancer** ([page](https://onco.cc/trials/nct05132075/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-08-25
-  - proposed: 2026-09-03
-  - evidence: Primary completion date moved from 2026-08-25 to 2026-09-03; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05132075))
-  - file: `src/data/pipeline-trials-wave2.ts:374`
-- [ ] **HERIZON-GEA-01** ([page](https://onco.cc/trials/herizon-gea-01/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-09-30
-  - proposed: 2026-07-15
-  - evidence: Primary completion date moved from 2026-09-30 to 2026-07-15; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05152147))
-  - file: `src/data/spikes/gastric.ts:80`
-- [ ] **ROSELLA / GOG-3073** ([page](https://onco.cc/trials/rosella/)) · trial-completion · `yearReported / calendar`
-  - current: 2025-03-24
-  - proposed: 2025-03-31
-  - evidence: Primary completion date moved from 2025-03-24 to 2025-03-31; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05257408))
-  - file: `src/data/spikes/ovarian.ts:110`
-- [ ] **Genomically Guided Radiation Therapy in the Management of Triple Negative Breast Cancer** ([page](https://onco.cc/trials/nct05528133/)) · trial-completion · `yearReported / calendar`
-  - current: 2028-05
-  - proposed: 2029-09
-  - evidence: Primary completion date moved from 2028-05 to 2029-09; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05528133))
-  - file: `src/data/spikes/tnbc-registry-trials.ts:993`
-- [ ] **A Study to Evaluate Mezigdomide in Combination With Carfilzomib and Dexamethasone (MeziKD) Versus Carfilzomib and Dexamethasone (Kd) in Participants W** ([page](https://onco.cc/trials/nct05552976/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-07-18
-  - proposed: 2026-09-28
-  - evidence: Primary completion date moved from 2026-07-18 to 2026-09-28; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05552976))
-  - file: `src/data/pipeline-trials-wave4.ts:1468`
-- [ ] **A Study of RC48-ADC Combined With Pyrotinib For Treatment of Local Advanced or Metastasis NSCLC With HER2 Mutation** ([page](https://onco.cc/trials/nct05745740/)) · trial-completion · `yearReported / calendar`
-  - current: 2025-12
-  - proposed: 2027-12-01
-  - evidence: Primary completion date moved from 2025-12 to 2027-12-01; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05745740))
-  - file: `src/data/spikes/lung-registry-trials.ts:716`
-- [ ] **Preoperative Short-course Radiation Followed by Envafolimab Plus CAPEOX for MSS Locally Advanced Rectal Adenocarcinoma** ([page](https://onco.cc/trials/nct05752136/)) · trial-completion · `yearReported / calendar`
-  - current: 2025-04
-  - proposed: 2026-11-01
-  - evidence: Primary completion date moved from 2025-04 to 2026-11-01; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05752136))
-  - file: `src/data/spikes/colorectal-registry-trials.ts:3112`
-- [ ] **Study of AZD5863 in Adult Participants With Advanced or Metastatic Solid Tumors** ([page](https://onco.cc/trials/nct06005493/)) · trial-completion · `yearReported / calendar`
-  - current: 2027-07-16
-  - proposed: 2029-03-16
-  - evidence: Primary completion date moved from 2027-07-16 to 2029-03-16; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06005493))
-  - file: `src/data/pipeline-trials-wave5.ts:3573`
-- [ ] **A Platform Study of Novel Immunotherapy Combinations as First-Line Treatment in Participants With PD-L1 Positive Recurrent/Metastatic Squamous Cell Carcinoma of the Head and Neck- GALAXIES H&N-202** ([page](https://onco.cc/trials/nct06062420/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-09-01
-  - proposed: 2026-09-10
-  - evidence: Primary completion date moved from 2026-09-01 to 2026-09-10; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06062420))
-  - file: `src/data/pipeline-trials-wave6.ts:414`
-- [ ] **A Study to Assess the Dose, Adverse Events, and Change in Disease Activity of Livmoniplimab as an Intravenous (IV) Solution in Combination With Budigalimab as an IV Solution in Adult Participants With Hepatocellular Carcinoma (HCC)** ([page](https://onco.cc/trials/nct06109272/)) · trial-completion · `yearReported / calendar`
-  - current: 2030-09
-  - proposed: 2027-01
-  - evidence: Primary completion date moved from 2030-09 to 2027-01; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06109272))
-  - file: `src/data/pipeline-trials-wave2.ts:272`
-- [ ] **A Study of Repotrectinib Versus Crizotinib in Participants With Locally Advanced or Metastatic Tyrosine Kinase Inhibitor (TKI)-naïve ROS1-positive Non-Small Cell Lung Cancer (NSCLC) (TRIDENT-3)** ([page](https://onco.cc/trials/nct06140836/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-03-13
-  - proposed: 2027-02-16
-  - evidence: Primary completion date moved from 2026-03-13 to 2027-02-16; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06140836))
-  - file: `src/data/pipeline-trials-wave6.ts:9701`
-- [ ] **Beamion LUNG-2: A Study to Test Whether Zongertinib (BI 1810631) Helps People With Advanced Non-small Cell Lung Cancer With HER2 Mutations Compared With Standard Treatment** ([page](https://onco.cc/trials/nct06151574/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-09-02
-  - proposed: 2026-12-10
-  - evidence: Primary completion date moved from 2026-09-02 to 2026-12-10; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06151574))
-  - file: `src/data/pipeline-trials-wave6.ts:2833`
-- [ ] **LiGeR-HN1** ([page](https://onco.cc/trials/liger-hn1/)) · trial-status · `status`
-  - current: positive
-  - proposed: active
-  - evidence: Registry status moved from RECRUITING to ACTIVE_NOT_RECRUITING (detected 2026-09-28). ([source](https://clinicaltrials.gov/study/NCT06525220))
-  - file: `src/data/spikes/head-and-neck.ts:111`
-- [ ] **A Phase III, Randomised Study of Adjuvant Dato-DXd in Combination With Rilvegostomig or Rilvegostomig Monotherapy Versus Standard of Care, Following C** ([page](https://onco.cc/trials/nct06564844/)) · trial-completion · `yearReported / calendar`
-  - current: 2027-06-30
-  - proposed: 2026-07-10
-  - evidence: Primary completion date moved from 2027-06-30 to 2026-07-10; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06564844))
-  - file: `src/data/pipeline-trials-wave4.ts:730`
-- [ ] **Study of HMPL-760 Plus R-GemOx Versus Placebo Plus R-GemOx in Relapsed/Refractory DLBCL** ([page](https://onco.cc/trials/nct06601504/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-05-12
-  - proposed: 2026-05-23
-  - evidence: Primary completion date moved from 2026-05-12 to 2026-05-23; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06601504))
-  - file: `src/data/pipeline-trials-wave5.ts:162`
-- [ ] **A Study of Raludotatug Deruxtecan in Participants With Advanced/Metastatic Solid Tumors (REJOICE-PanTumor01)** ([page](https://onco.cc/trials/nct06660654/)) · trial-completion · `yearReported / calendar`
-  - current: 2027-09-30
-  - proposed: 2029-12-30
-  - evidence: Primary completion date moved from 2027-09-30 to 2029-12-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06660654))
-  - file: `src/data/pipeline-trials-wave6.ts:7987`
-- [ ] **Onvansertib in Combination With NALIRIFOX for First Line Treatment of Advanced Pancreatic Cancer** ([page](https://onco.cc/trials/nct06736717/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-07
-  - proposed: 2026-07-16
-  - evidence: Primary completion date moved from 2026-07 to 2026-07-16; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06736717))
-  - file: `src/data/spikes/pancreatic-registry-trials.ts:862`
-- [ ] **A Study to Learn About the Medicine Ponsegromab in Adults With Cancer of the Pancreas Which Has Spread and Caused Significant Body Weight Loss and Fatigue** ([page](https://onco.cc/trials/nct06989437/)) · trial-completion · `yearReported / calendar`
-  - current: 2028-01-17
-  - proposed: 2028-01-23
-  - evidence: Primary completion date moved from 2028-01-17 to 2028-01-23; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06989437))
-  - file: `src/data/pipeline-trials-wave6.ts:7951`
-- [ ] **A Study of Novel Agents or Combinations as Perioperative Treatment in Participants With Locally Advanced Resectable Gastroesophageal Adenocarcinoma** ([page](https://onco.cc/trials/nct07069712/)) · trial-completion · `yearReported / calendar`
-  - current: 2027-11-03
-  - proposed: 2027-11-09
-  - evidence: Primary completion date moved from 2027-11-03 to 2027-11-09; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07069712))
-  - file: `src/data/pipeline-trials-wave6.ts:6090`
-- [ ] **Extension Study for Participants in Studies That Include Belzutifan (MK-6482-043/LITESPARK-043)** ([page](https://onco.cc/trials/nct07405164/)) · trial-completion · `yearReported / calendar`
-  - current: 2034-01-14
-  - proposed: 2034-04-22
-  - evidence: Primary completion date moved from 2034-01-14 to 2034-04-22; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07405164))
-  - file: `src/data/pipeline-trials-wave6.ts:7862`
-- [ ] **Re-challenge Immunotherapy With Cromolyn, TQB2102, and Panpulimab in Immune-Refractory Triple Negative Breast Cancer** ([page](https://onco.cc/trials/nct07419880/)) · trial-completion · `yearReported / calendar`
-  - current: 2027-01-30
-  - proposed: 2027-12-31
-  - evidence: Primary completion date moved from 2027-01-30 to 2027-12-31; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07419880))
-  - file: `src/data/spikes/tnbc-registry-trials.ts:499`
-- [ ] **Testing the Combination of Anti-Cancer Drugs, Selumetinib and DS-8201a (Trastuzumab Deruxtecan), for Advanced Pancreatic Ductal Adenocarcinoma** ([page](https://onco.cc/trials/nct07619521/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-10-30
-  - proposed: 2028-09-08
-  - evidence: Primary completion date moved from 2026-10-30 to 2028-09-08; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07619521))
-  - file: `src/data/spikes/pancreatic-registry-trials.ts:1338`
-- [ ] **A Study to Assess Adverse Events and Change in Disease Activity With Treatment Combinations With Telisotuzumab Adizutecan in Adults Participants With Pancreatob** ([page](https://onco.cc/trials/nct07769502/)) · trial-completion · `yearReported / calendar`
-  - current: 2028-11
-  - proposed: 2028-09
-  - evidence: Primary completion date moved from 2028-11 to 2028-09; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07769502))
-  - file: `src/data/spikes/lung-trial-sponsors.ts:144`
-- [ ] **A Study of BGB-11417 in Participants With Myeloid Malignancies** ([page](https://onco.cc/trials/nct04771130/)) · trial-completion · `yearReported / calendar`
-  - current: 2028-02-08
-  - proposed: 2028-08-31
-  - evidence: Primary completion date moved from 2028-02-08 to 2028-08-31; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT04771130))
-  - file: `src/data/pipeline-trials-wave6.ts:2505`
-- [ ] **A Study to Learn About the Study Medicine (Called PF-07220060 in Combination With PF-07104091) In Participants With Breast Cancer and Solid Tumors** ([page](https://onco.cc/trials/nct05262400/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-08-23
-  - proposed: 2027-02-26
-  - evidence: Primary completion date moved from 2026-08-23 to 2027-02-26; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05262400))
-  - file: `src/data/pipeline-trials-wave6.ts:6258`
-- [ ] **GAIA-102 Intraperitoneal Administration in Patients With Advanced Gastrointestinal Cancer of Microsatellite Stable With Malignant Ascites** ([page](https://onco.cc/trials/nct05438459/)) · trial-completion · `yearReported / calendar`
-  - current: 2028-12-31
-  - proposed: 2032-03-31
-  - evidence: Primary completion date moved from 2028-12-31 to 2032-03-31; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05438459))
-  - file: `src/data/spikes/pancreatic-registry-trials.ts:747`
-- [ ] **A Study to Evaluate Efficacy and Safety of Giredestrant Compared With Fulvestrant (Plus a CDK4/6 Inhibitor), in Participants With ER-Positive, HER2-Negative Advanced Breast Cancer Resistant to Adjuvant Endocrine Therapy (pionERA Breast Cancer)** ([page](https://onco.cc/trials/nct06065748/)) · trial-completion · `yearReported / calendar`
-  - current: 2027-02-19
-  - proposed: 2028-04-20
-  - evidence: Primary completion date moved from 2027-02-19 to 2028-04-20; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06065748))
-  - file: `src/data/pipeline-trials-wave6.ts:1237`
-- [ ] **Study of Arlocabtagene Autoleucel (BMS-986393) a GPRC5D-directed CAR T Cell Therapy in Adult Participants With Relapsed or Refractory Multiple Myeloma** ([page](https://onco.cc/trials/nct06297226/)) · trial-completion · `yearReported / calendar`
-  - current: 2027-06-30
-  - proposed: 2026-07-31
-  - evidence: Primary completion date moved from 2027-06-30 to 2026-07-31; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06297226))
-  - file: `src/data/pipeline-trials-wave5.ts:2113`
-- [ ] **Study of Olverembatinib (HQP1351) in Patients With CML-CP** ([page](https://onco.cc/trials/nct06423911/)) · trial-completion · `yearReported / calendar`
-  - current: 2025-12
-  - proposed: 2027-06-30
-  - evidence: Primary completion date moved from 2025-12 to 2027-06-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06423911))
-  - file: `src/data/pipeline-trials-wave3.ts:12`
-- [ ] **A Study of Zolbetuximab Together With Pembrolizumab and Chemotherapy in Adults With Gastric Cancer** ([page](https://onco.cc/trials/nct06901531/)) · trial-completion · `yearReported / calendar`
-  - current: 2027-03-31
-  - proposed: 2028-09-30
-  - evidence: Primary completion date moved from 2027-03-31 to 2028-09-30; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT06901531))
-  - file: `src/data/pipeline-trials-wave6.ts:1773`
-- [ ] **A Biomarker Study in Men With Localized Prostate Cancer Treated With Aglatimagene Besadenovec** ([page](https://onco.cc/trials/nct07332000/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-08
-  - proposed: 2027-02
-  - evidence: Primary completion date moved from 2026-08 to 2027-02; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07332000))
-  - file: `src/data/pipeline-trials-wave5.ts:354`
-- [ ] **Clinical Trial Evaluating TQB6411 Injection in Participant s With Esophageal Cancer** ([page](https://onco.cc/trials/nct07367516/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-09
-  - proposed: 2027-02
-  - evidence: Primary completion date moved from 2026-09 to 2027-02; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07367516))
-  - file: `src/data/pipeline-trials-wave6.ts:6204`
-- [ ] **Testing the Combination of Anti-Cancer Drugs, Botensilimab (AGEN1181) and Balstilimab (AGEN2034), After Standard Treatment for Colorectal Cancer, Combat Trial** ([page](https://onco.cc/trials/nct07551596/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-09-30
-  - proposed: 2029-08-28
-  - evidence: Primary completion date moved from 2026-09-30 to 2029-08-28; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07551596))
-  - file: `src/data/spikes/colorectal-registry-trials.ts:2354`
-- [ ] **A Study to Assess Adverse Events and Change in Disease Activity When Intravenous (IV) Pivekimab Sunirine is Given in Combination With Oral Venetoclax and IV or Subcutaneous Azacitidine in Adult Participants With Acute Myeloid Leukemia (AML)** ([page](https://onco.cc/trials/nct07581002/)) · trial-completion · `yearReported / calendar`
-  - current: 2032-05
-  - proposed: 2032-06
-  - evidence: Primary completion date moved from 2032-05 to 2032-06; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07581002))
-  - file: `src/data/pipeline-trials-wave6.ts:5945`
-- [ ] **Study of Sacituzumab Govitecan Combinations in First-line Treatment of Participants With Advanced or Metastatic Non-Small-Cell Lung Cancer (NSCLC)** ([page](https://onco.cc/trials/nct05186974/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-09
-  - proposed: 2027-03
-  - evidence: Primary completion date moved from 2026-09 to 2027-03; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05186974))
-  - file: `src/data/pipeline-trials-wave5.ts:3645`
-- [ ] **A Study to Evaluate Adverse Events and Change in Disease Activity of Subcutaneous (SC) Epcoritamab As Monotherapy or Combined With Standard of Care Th** ([page](https://onco.cc/trials/nct05201248/)) · trial-completion · `yearReported / calendar`
-  - current: 2025-04
-  - proposed: 2026-09
-  - evidence: Primary completion date moved from 2025-04 to 2026-09; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05201248))
-  - file: `src/data/pipeline-trials-wave5.ts:1725`
-- [ ] **Pre-operative Targeted Treatments in Molecularly Selected Resectable Colorectal Cancer (UNICORN)** ([page](https://onco.cc/trials/nct05845450/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-05
-  - proposed: 2027-05
-  - evidence: Primary completion date moved from 2026-05 to 2027-05; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT05845450))
-  - file: `src/data/spikes/colorectal-registry-trials.ts:1017`
-- [ ] **A Study of Risvutatug Rezetecan in Combination With Ivonescimab in Participants With Advanced Solid Tumors (EMBOLD PanTumour-103)** ([page](https://onco.cc/trials/nct07602855/)) · trial-completion · `yearReported / calendar`
-  - current: 2029-07-05
-  - proposed: 2029-06-21
-  - evidence: Primary completion date moved from 2029-07-05 to 2029-06-21; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07602855))
-  - file: `src/data/spikes/lung-registry-trials.ts:1574`
-- [ ] **Study Investigating Tarlatamab (AMG 757) in Patients With Metastatic/Locally Advanced Small-Cell Lung Cancer (SCLC) and Other Poorly Differentiated Neuroendocri** ([page](https://onco.cc/trials/nct07016230/)) · trial-completion · `yearReported / calendar`
-  - current: 2026-10-18
-  - proposed: 2027-05-18
-  - evidence: Primary completion date moved from 2026-10-18 to 2027-05-18; check the readout calendar entry. ([source](https://clinicaltrials.gov/study/NCT07016230))
-  - file: `src/data/spikes/lung-registry-trials.ts:1748`
 
-## Low confidence (41)
+## Low confidence (61)
 
+- [ ] **A Clinical Study to Evaluate Injection TQB2102 for the Treatment of Patients With HER2 IHC3+ Advanced Colorectal Cancer Who Progressed After Treatment With Oxal** ([page](https://onco.cc/trials/nct07483684/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07483684))
+  - file: `src/data/spikes/colorectal-registry-trials.ts:2650`
+- [ ] **A Phase 1 Trial of KAN-001 With Pembrolizumab, With or Without Chemotherapy, in Participants With PD-L1-Positive Non-Small Cell Lung Cancer** ([page](https://onco.cc/trials/nct07910942/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07910942))
+  - file: `src/data/company-pipeline-gap.ts:2328`
+- [ ] **A Phase 3 Study of Sosimerasib in Combination With IN10018 Versus Standard Therapy for First Line Non-squamous Non-small Cell Lung Cancer With KRAS G12C Mutatio** ([page](https://onco.cc/trials/nct07833202/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07833202))
+  - file: `src/data/spikes/lung-registry-trials.ts:938`
+- [ ] **A Phase II Study of SKB264 + SKB118 in Nsq-NSCLC After EGFR-TKI Failure** ([page](https://onco.cc/trials/nct07854509/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07854509))
+  - file: `src/data/company-pipeline-gap.ts:1656`
+- [ ] **A Study of AK112 in Combination With VG2025 in Colorectal Cancer With Liver Metastases** ([page](https://onco.cc/trials/nct07357220/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07357220))
+  - file: `src/data/spikes/colorectal-registry-trials.ts:2476`
+- [ ] **A Study of IOV-5001 in Adults With Advanced Solid Tumors** ([page](https://onco.cc/trials/nct07743723/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07743723))
+  - file: `src/data/spikes/tnbc-registry-trials.ts:171`
+- [ ] **A Study of NST-628 in Recurrent Grade 4 Glioma** ([page](https://onco.cc/trials/nct07784985/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07784985))
+  - file: `src/data/company-pipeline-gap.ts:1632`
 - [ ] **A Study of Pirtobrutinib (LOXO-305) Versus Ibrutinib in Participants With Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Lymphoma (SLL)** ([page](https://onco.cc/trials/nct05254743/)) · trial-status · `status`
   - current: positive
   - proposed: recruiting
@@ -2067,31 +2456,86 @@ Review each line against its source. Apply by editing the file named; nothing in
   - proposed: recruiting
   - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded positive. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT04065399))
   - file: `src/data/spikes/aml.ts:338`
+- [ ] **Cryoablation Versus Lumpectomy in Early-Stage Breast Cancer** ([page](https://onco.cc/trials/nct07483996/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07483996))
+  - file: `src/data/trials-entities-wave5.ts:409`
 - [ ] **DNX-2440 for Resectable Colorectal Liver Metastasis** ([page](https://onco.cc/trials/nct04714983/)) · trial-status · `status`
   - current: historic
   - proposed: mixed
   - evidence: ClinicalTrials.gov overall status is SUSPENDED; recorded historic. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT04714983))
   - file: `src/data/company-pipeline-gap.ts:2556`
+- [ ] **EA2251: ivonescimab with gemcitabine and cisplatin versus standard chemo-immunotherapy in advanced biliary tract cancer** ([page](https://onco.cc/trials/ea2197-ivonescimab/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07765433))
+  - file: `src/data/spikes/gallbladder-treatment.ts:373`
 - [ ] **FIREFLY-1** ([page](https://onco.cc/trials/firefly-1/)) · trial-status · `status`
   - current: positive
   - proposed: recruiting
   - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded positive. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT04775485))
   - file: `src/data/paediatric-fronts.ts:31`
+- [ ] **Gene-edited T Regulatory Cells (CRG-150) for the Treatment of Relapsed/Refractory Malignancies** ([page](https://onco.cc/trials/nct07730125/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07730125))
+  - file: `src/data/spikes/tnbc-registry-trials.ts:439`
 - [ ] **LINKER-MM1** ([page](https://onco.cc/trials/linker-mm1/)) · trial-status · `status`
   - current: positive
   - proposed: recruiting
   - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded positive. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT03761108))
   - file: `src/data/spikes/multiple-myeloma.ts:226`
-- [ ] **MonumenTAL-1** ([page](https://onco.cc/trials/monumental-1/)) · trial-status · `status`
+- [ ] **MTX-531-001 Phase 1 Study in Advanced Solid Tumors** ([page](https://onco.cc/trials/nct07874880/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07874880))
+  - file: `src/data/company-pipeline-gap.ts:2682`
+- [ ] **Neoadjuvant Avutometinib/Defactinib and mFOLFIRINOX Combination Therapy in Pancreatic Adenocarcinoma** ([page](https://onco.cc/trials/nct07824960/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07824960))
+  - file: `src/data/spikes/pancreatic-registry-trials.ts:297`
+- [ ] **PDAC Regression and Intraoperative Surgical Margin With Neoadjuvant TAMP (PRISM-TAMP)** ([page](https://onco.cc/trials/nct07477418/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is ENROLLING_BY_INVITATION; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07477418))
+  - file: `src/data/spikes/pancreatic-registry-trials.ts:134`
+- [ ] **Phase III Trial of SYS6010 Versus Platinum-based Chemotherapy for EGFR-mutated NSCLC（SYNSTAR01）** ([page](https://onco.cc/trials/nct06927986/)) · trial-status · `status`
   - current: positive
   - proposed: recruiting
-  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded positive. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT04634552))
-  - file: `src/data/spikes/multiple-myeloma.ts:219`
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded positive. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT06927986))
+  - file: `src/data/pipeline-trials-wave2.ts:493`
+- [ ] **PHOENIX-ECP- Extracorporeal Photopheresis for Immune-related Colitis and/or Hepatitis in Advanced Melanoma With Inadequate Response to Steroid Exposure** ([page](https://onco.cc/trials/nct07619898/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07619898))
+  - file: `src/data/trials-entities-wave5.ts:191`
+- [ ] **QL1706 With Short-Course Radiotherapy and Chemotherapy for MSS Rectal Cancer** ([page](https://onco.cc/trials/nct07175636/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07175636))
+  - file: `src/data/spikes/colorectal-registry-trials.ts:2836`
+- [ ] **Retlirafusp Alfa Combined With Chemotherapy or Fuzuloparib for Triple-Negative Breast Cancer** ([page](https://onco.cc/trials/nct07752550/)) · trial-status · `status`
+  - current: planned
+  - proposed: active
+  - evidence: ClinicalTrials.gov overall status is ACTIVE_NOT_RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07752550))
+  - file: `src/data/spikes/tnbc-registry-trials.ts:243`
 - [ ] **Safety and Activity Study of HER2-Targeted Dual Switch CAR-T Cells (BPX-603) in Subjects With HER2-Positive Solid Tumors** ([page](https://onco.cc/trials/nct04650451/)) · trial-status · `status`
   - current: historic
   - proposed: mixed
   - evidence: ClinicalTrials.gov overall status is SUSPENDED; recorded historic. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT04650451))
   - file: `src/data/company-pipeline-gap.ts:2256`
+- [ ] **Study of TUB-040 in Participants With Unresectable or Metastatic Nonsquamous Non-small Cell Lung Cancer** ([page](https://onco.cc/trials/nct07806773/)) · trial-status · `status`
+  - current: planned
+  - proposed: recruiting
+  - evidence: ClinicalTrials.gov overall status is RECRUITING; recorded planned. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT07806773))
+  - file: `src/data/spikes/lung-registry-trials.ts:896`
+- [ ] **Tegavivint for the Treatment of Recurrent or Refractory Solid Tumors, Including Lymphomas and Desmoid Tumors** ([page](https://onco.cc/trials/nct04851119/)) · trial-status · `status`
+  - current: recruiting
+  - proposed: mixed
+  - evidence: ClinicalTrials.gov overall status is SUSPENDED; recorded recruiting. Editorial statuses (positive, negative, mixed) need the result, so this is a floor, not a verdict. ([source](https://clinicaltrials.gov/study/NCT04851119))
+  - file: `src/data/spikes/pancreatic-registry-trials.ts:1650`
 - [ ] **Nezglyal** · new-product · `new drug record`
   - current: (not in corpus)
   - proposed: add product leriglitazone (Nezglyal) with the EU status the register page shows
@@ -2142,6 +2586,18 @@ Review each line against its source. Apply by editing the file named; nothing in
   - proposed: add product filgrastim (Zefylti) with the EU status the register page shows
   - evidence: EMA register: Zefylti (filgrastim) Application withdrawn. Register page: "Application withdrawn: The application for this medicine has been withdrawn". ([source](https://www.ema.europa.eu/en/medicines/human/EPAR/zefylti-0))
   - why a person: no corpus product is named exactly filgrastim / filgrastim / Zefylti (the snapshot's nearest name was filgrastim, a partial match)
+- [ ] **Medico-economic Comparison of Four Strategies of Radioiodine Ablation in Thyroid Carcinoma Patients (NCT00435851)** ([page](https://onco.cc/drugs/thyrotropin-alfa/)) · trial-status · `new trial record`
+  - current: (not in corpus)
+  - proposed: add phase 3 trial NCT00435851 for Thyrotropin alfa with status completed
+  - evidence: A phase 3 study of Thyrotropin alfa moved from UNKNOWN to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT00435851))
+- [ ] **A Phase III Study to Evaluate the Efficacy and Safety of Penpulimab in the Relapsed and Refractory Classical Hodgkin's Lymphoma (NCT05244642)** ([page](https://onco.cc/drugs/penpulimab/)) · trial-status · `new trial record`
+  - current: (not in corpus)
+  - proposed: add phase 3 trial NCT05244642 for Penpulimab with status withdrawn
+  - evidence: A phase 3 study of Penpulimab moved from UNKNOWN to TERMINATED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT05244642))
+- [ ] **BCG + MMC: Adding Mitomycin C to BCG in High-risk, Non-muscle-invasive Bladder Cancer (NCT06462001)** ([page](https://onco.cc/drugs/bcg-intravesical/)) · trial-status · `new trial record`
+  - current: (not in corpus)
+  - proposed: add phase 3 trial NCT06462001 for Intravesical BCG with status completed
+  - evidence: A phase 3 study of Intravesical BCG moved from UNKNOWN to COMPLETED (detected 2026-12-28). ([source](https://clinicaltrials.gov/study/NCT06462001))
 - [ ] **Trial Comparing Irradiation Plus Long Term Adjuvant Androgen Deprivation With GnRH Antagonist Versus GnRH Agonist Plus Flare Protection in Patients With Very High Risk Localized or Locally Advanced Prostate Cancer (NCT02799706)** ([page](https://onco.cc/drugs/degarelix/)) · trial-status · `new trial record`
   - current: (not in corpus)
   - proposed: add phase 3 trial NCT02799706 for Degarelix with status completed
@@ -2226,10 +2682,6 @@ Review each line against its source. Apply by editing the file named; nothing in
   - current: (not in corpus)
   - proposed: add phase 3 trial NCT06736691 for Mebendazole with status completed
   - evidence: A phase 3 study of Mebendazole moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-10-12). ([source](https://clinicaltrials.gov/study/NCT06736691))
-- [ ] **A Study of Atezolizumab With or Without Tiragolumab in Participants With Unresectable Esophageal Squamous Cell Carcinoma Whose Cancers Have Not Progressed Following Definitive Concurrent Chemoradiotherapy (NCT04543617)** ([page](https://onco.cc/drugs/tiragolumab/)) · trial-status · `new trial record`
-  - current: (not in corpus)
-  - proposed: add phase 3 trial NCT04543617 for Tiragolumab with status completed
-  - evidence: A phase 3 study of Tiragolumab moved from ACTIVE_NOT_RECRUITING to COMPLETED (detected 2026-09-17). ([source](https://clinicaltrials.gov/study/NCT04543617))
 
 ## EMA rows decided without a person (0 written, 1 already on main)
 

@@ -286,7 +286,7 @@ export const deals: Deal[] = [
     assets: ["oncotype-dx"], assetText: "Cologuard, Oncotype DX, Cancerguard and Oncodetect", total: "$21bn", territories: "Company acquisition", refs: ["mrd-testing", "mced"],
     source: "https://investor.exactsciences.com/", status: "announced" },
   { id: "d-2026-lilly-orna", date: "2026-02-09", type: "acquisition", from: c("orna-therapeutics", "Orna Therapeutics"), to: c("eli-lilly", "Eli Lilly"),
-    assets: [], assetText: "Circular-RNA in vivo CAR platform (ORN-252 and a BCMA programme)", total: "about $2.4bn", territories: "Company acquisition", refs: ["in-vivo-car-t", "bcma", "cd19"],
+    assets: ["orn252"], assetText: "Circular-RNA in vivo CAR platform (ORN-252 and a BCMA programme)", total: "about $2.4bn", territories: "Company acquisition", refs: ["in-vivo-car-t", "bcma", "cd19"],
     source: "https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-orna-therapeutics-advance-cell-therapies", status: "announced" },
   { id: "d-2026-tempus-personalis", date: "2026-07", type: "acquisition", from: c("personalis", "Personalis"), to: c("tempus", "Tempus AI"),
     assets: ["next-personal"], assetText: "NeXT Personal tumour-informed MRD test", total: "about $1.5bn in stock ($16.25 per share)", territories: "Company acquisition; expected to close late 2026 or early 2027", refs: ["mrd-testing", "liquid-biopsy"],

@@ -198,7 +198,7 @@ export const prostateSubtypes: CancerInput[] = [
     links: [{ label: "Wikipedia", url: W("Castration-resistant_prostate_cancer") }, { label: "NCCN Guidelines: Prostate Cancer", url: "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1459" }] },
 
   { id: "prostate-nepc", related: ["prostate-mcrpc", "prostate-mhspc", "prostate-nmcrpc"], kind: "cancer", name: "Neuroendocrine and small-cell prostate cancer", group: "genitourinary", parent: "prostate", asOf, tags, wikipedia: W("Prostate_cancer"),
-    keyPapers: ["paper-beltran-nepc-divergent-evolution-nat-med-2016", "paper-aggarwal-t-sccpc-jco-2018", "paper-aparicio-aggressive-variant-ccr-2013"],
+    keyPapers: ["paper-beltran-nepc-divergent-evolution-nat-med-2016", "paper-aggarwal-t-sccpc-jco-2018", "paper-aparicio-aggressive-variant-ccr-2013", "paper-han-extracellular-matrix-yap-tead-prostate-lineage-science-2026"],
     aka: ["NEPC", "Treatment-emergent neuroendocrine prostate cancer", "t-NEPC", "Small-cell carcinoma of the prostate", "Aggressive variant prostate cancer"],
     burden: "Pure small-cell prostate cancer is under 1 percent of new diagnoses, but treatment-emergent small-cell neuroendocrine cancer was found in 17 percent of biopsies from men with metastatic castration-resistant disease in one prospective study; in a trial of platinum chemotherapy for aggressive variant disease, median survival was 16 months.",
     tldr: "Neuroendocrine prostate cancer is a form that has stopped depending on the androgen receptor, either from the start or after years of hormone therapy. It no longer shows up on PSA, spreads to the liver and brain, and is treated with the platinum chemotherapy used for small-cell lung cancer.",

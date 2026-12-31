@@ -108,7 +108,7 @@ const trials: TrialInput[] = [
 ];
 
 const drugs: DrugInput[] = [
-  d({ id: "bcg-intravesical", name: "Intravesical BCG", brand: "TICE BCG", modality: "Live bacterial immunotherapy (intravesical)", status: "standard-of-care", wikipedia: W("BCG_vaccine"),
+  d({ id: "bcg-intravesical", keyPapers: ["paper-swog-s1602-bcg-tokyo-strain-priming-bladder-jama-2026"], name: "Intravesical BCG", brand: "TICE BCG", modality: "Live bacterial immunotherapy (intravesical)", status: "standard-of-care", wikipedia: W("BCG_vaccine"),
     tldr: "A weakened tuberculosis vaccine put directly into the bladder. Since 1976 it has been the most effective treatment for early bladder cancer, and it remains in chronic short supply.",
     summary: "Induction (6 weekly instillations) plus 1-3 years of maintenance reduces recurrence and progression in high-risk NMIBC. Global shortages since 2012 (single US manufacturer, Merck) have forced dose-splitting and priority rules. New combinations: durvalumab + BCG (POTOMAC, approved 2026), N-803 + BCG (Anktiva, 2024), and recombinant BCG (VPM1002) in trials. In about 30 to 40% of patients the cancer returns or persists despite BCG.",
     mechanism: "Attaches to urothelium via fibronectin, is internalised, and triggers a Th1 innate and adaptive immune response with trained immunity.",

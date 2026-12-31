@@ -16,7 +16,7 @@ const NCCN_CNS = { version: "NCCN Guidelines: Central Nervous System Cancers", u
 
 export const cnsSubtypes: CancerInput[] = [
   { id: "idh-mutant-astrocytoma", kind: "cancer", name: "Astrocytoma, IDH-mutant (grades 2 to 4)", group: "central nervous system", parent: "glioblastoma", asOf, tags, wikipedia: W("Astrocytoma"),
-    keyPapers: ["paper-indigo-nejm-2023", "paper-who-2021-cns-louis-neuro-oncology-2021", "paper-rtog-9802-buckner-nejm-2016", "paper-catnon-lancet-2017"],
+    keyPapers: ["paper-indigo-nejm-2023", "paper-who-2021-cns-louis-neuro-oncology-2021", "paper-rtog-9802-buckner-nejm-2016", "paper-catnon-lancet-2017", "paper-xiao-mutant-idh-gsx2-gliomagenesis-science-2026"],
     aka: ["IDH-mutant astrocytoma", "Diffuse astrocytoma, IDH-mutant", "Anaplastic astrocytoma, IDH-mutant", "Lower-grade glioma", "Low-grade glioma (adult)"],
     burden: "A minority of adult diffuse gliomas, presenting mostly in people in their twenties to forties, often with a seizure; it grows slowly for years and then transforms, so patients live with it for a long time and treatment is timed as much as chosen.",
     tldr: "IDH-mutant astrocytoma is the slow-growing form of adult glioma, defined by a mutation in the IDH1 or IDH2 gene that makes the tumour produce a chemical which rewires its own cells. Surgery first, and then either watchful waiting, the new pill vorasidenib, or radiotherapy with chemotherapy, depending on grade and how much tumour is left.",
@@ -111,7 +111,7 @@ export const cnsSubtypes: CancerInput[] = [
     links: [{ label: "Wikipedia", url: W("Meningioma") }, { label: "EANO guideline on meningiomas (Neuro-Oncology 2021)", url: "https://doi.org/10.1093/neuonc/noab150" }, { label: "ROAM/EORTC 1308: radiotherapy versus observation after resection of grade 2 meningioma (Lancet 2026)", url: "https://doi.org/10.1016/S0140-6736(26)01804-0" }, { label: "Alliance A071401: abemaciclib arm (Nature Medicine 2026)", url: "https://doi.org/10.1038/s41591-025-04141-4" }, { label: "Alliance A071401: FAK inhibitor arm (JCO 2023)", url: "https://doi.org/10.1200/JCO.21.02371" }] },
 
   { id: "secondary-brain-tumours", kind: "cancer", name: "Brain metastases (secondary brain tumours)", group: "central nervous system", parent: "brain-tumours", asOf: "2026-11-11", tags, wikipedia: W("Brain_metastasis"),
-    keyPapers: ["paper-alliance-n0574-brown-jama-2016", "paper-n107c-brown-lancet-oncol-2017", "paper-nrg-cc001-brown-jco-2020", "paper-quartz-lancet-2016"],
+    keyPapers: ["paper-alliance-n0574-brown-jama-2016", "paper-n107c-brown-lancet-oncol-2017", "paper-nrg-cc001-brown-jco-2020", "paper-quartz-lancet-2016", "paper-zait-antigen-presenting-astrocytes-brain-metastasis-cancer-cell-2026"],
     aka: ["Brain metastases", "Secondary brain cancer", "Intracranial metastases", "Cerebral metastases", "Brain mets"],
     burden: "The commonest intracranial tumour in adults, many times more frequent than primary brain tumours; lung cancer, breast cancer, melanoma, kidney cancer and bowel cancer account for most, and incidence is rising as people live longer with systemic disease.",
     tldr: "Brain metastases are cancers that have spread to the brain from elsewhere, most often from the lung, breast or skin. Focused radiation aimed at each spot (radiosurgery) has largely replaced radiation to the whole brain, and for some cancers modern targeted drugs and immunotherapy reach the brain well enough to shrink the deposits on their own.",

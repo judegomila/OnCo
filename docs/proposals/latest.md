@@ -1,4 +1,4 @@
-# Change proposals 2026-12-31
+# Change proposals 2027-01-01
 
 Drafted by scripts/propose-updates.ts from: factcheck 2026-12-28, trialChanges 2026-12-28, fda 2026-12-23, regional 2026-12-30.
 

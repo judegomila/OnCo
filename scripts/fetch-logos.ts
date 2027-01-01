@@ -5,9 +5,7 @@
  *   1. Wikidata: search by name (or manual override QID), verify P31 is an organisation-like class and,
  *      when the item has P856 (official website), that its domain matches ours; take P154 (logo image)
  *      from Wikimedia Commons (SVG as-is, raster via Special:FilePath?width=512).
- *   2. Clearbit logo API by domain (PNG, 256px). Dead since the API was retired: logo.clearbit.com no longer resolves,
- *      the 2026-09-25 run returned 0 from it out of 1,692 entries, and every call is a wasted timeout. Kept only so
- *      the resolution order still reads as it was; the favicon step below carries the fallback on its own now.
+ *   2. LoadLogo API by domain (256px, zero-key drop-in replacement for retired logo.clearbit.com).
  *   3. Google favicon service at 256px (quality "favicon").
  *
  * Output: public/logos/<id>.<ext> and public/logos/index.json
@@ -283,7 +281,7 @@ async function wikidataLogo(id: string, name: string, website: string, strict = 
 
 async function clearbitLogo(id: string, website: string): Promise<Entry | null> {
   const d = domainOf(website); if (!d) return null;
-  const got = await getBytes(`https://logo.clearbit.com/${d}?size=256`);
+  const got = await getBytes(`https://img.loadlogo.com/${d}?size=256`);
   if (!got || got.buf.length < 200 || got.buf.length > MAX_BYTES || !got.type.startsWith("image/")) return null;
   const ext = got.type.includes("svg") ? "svg" : got.type.includes("jpeg") ? "jpg" : "png";
   const out = `${id}.${ext}`; writeFileSync(join(OUT, out), got.buf);
